@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T20:20:45.817Z",
+  "updated": "2026-11-28T21:20:46.757Z",
   "minLine": 7,
   "days": [
     "2026-11-27",
@@ -26,6 +26,50 @@
         "abbr": "MEM",
         "rank": null,
         "score": 31
+      }
+    },
+    {
+      "league": "cbb",
+      "date": "2026-11-28",
+      "id": "401919736",
+      "line": 13.5,
+      "details": "BRAD -13.5",
+      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401919736/chicago-st-bradley",
+      "winner": {
+        "id": "2130",
+        "name": "Chicago St",
+        "abbr": "CHST",
+        "rank": null,
+        "score": 57
+      },
+      "loser": {
+        "id": "71",
+        "name": "Bradley",
+        "abbr": "BRAD",
+        "rank": null,
+        "score": 49
+      }
+    },
+    {
+      "league": "cbb",
+      "date": "2026-11-28",
+      "id": "401922224",
+      "line": 12.5,
+      "details": "COLU -12.5",
+      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401922224/north-florida-columbia",
+      "winner": {
+        "id": "2454",
+        "name": "North Florida",
+        "abbr": "UNF",
+        "rank": null,
+        "score": 93
+      },
+      "loser": {
+        "id": "171",
+        "name": "Columbia",
+        "abbr": "COLU",
+        "rank": null,
+        "score": 89
       }
     },
     {
@@ -697,8 +741,8 @@
     "cfb:401856877": {
       "date": "2026-11-28",
       "fav": "197",
-      "line": 5.5,
-      "details": "OKST -5.5"
+      "line": 6,
+      "details": "OKST -6"
     },
     "cfb:401860929": {
       "date": "2026-11-28",
@@ -1151,6 +1195,21 @@
       "details": "LOU -6.5"
     },
     "cbb:401927379": {
+      "date": "2026-11-28",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401925710": {
+      "date": "2026-11-28",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401922241": {
+      "date": "2026-11-28",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401917920": {
       "date": "2026-11-28",
       "fav": null,
       "line": null
