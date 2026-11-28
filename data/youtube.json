@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T18:20:47.192Z",
+  "updated": "2026-11-28T19:20:47.164Z",
   "failed": [],
   "channels": [
     {
@@ -95,6 +95,13 @@
       "thumb": "https://yt3.ggpht.com/ytc/AIdro_nfDvwu14-iN5YZcaLIomwno1_3oFcYTmG5_kn7SMj_nec=s88-c-k-c0x00ffffff-no-rj",
       "videos": [
         {
+          "id": "fRTsQGcsnWI",
+          "title": "FRIENDLY NEIGHBORHOOD SNIPER | Sniper Dan",
+          "published": "2026-11-28T18:26:39Z",
+          "thumb": "https://i.ytimg.com/vi/fRTsQGcsnWI/mqdefault.jpg",
+          "seen": "2026-11-28T19:20:45.736Z"
+        },
+        {
           "id": "7J47xgnffeI",
           "title": "The FINAL Last Iron Lung Update",
           "published": "2026-11-26T21:33:49Z",
@@ -121,13 +128,6 @@
           "published": "2026-11-19T20:00:28Z",
           "thumb": "https://i.ytimg.com/vi/t0n0oHvPbu4/mqdefault.jpg",
           "seen": "2026-11-19T20:20:46.595Z"
-        },
-        {
-          "id": "30vlk0TqCVg",
-          "title": "FINAL WITNESS",
-          "published": "2026-11-18T21:35:57Z",
-          "thumb": "https://i.ytimg.com/vi/30vlk0TqCVg/mqdefault.jpg",
-          "seen": "2026-11-18T22:20:46.303Z"
         }
       ]
     },
