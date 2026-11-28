@@ -1,23 +1,9 @@
 {
-  "updated": "2026-11-28T17:20:47.763Z",
-  "from": "2026-11-28T17:20:47Z",
-  "to": "2026-12-12T17:20:47Z",
+  "updated": "2026-11-28T18:20:47.691Z",
+  "from": "2026-11-28T18:20:47Z",
+  "to": "2026-12-12T18:20:47Z",
   "radiusMiles": 25,
   "events": [
-    {
-      "id": "Z7r9jZ1A7-yFM",
-      "name": "Old Dominion Monarchs Football vs. Southern Miss Golden Eagles Football",
-      "date": "2026-11-28",
-      "time": "13:00",
-      "status": "onsale",
-      "kind": "Sports",
-      "genre": "Miscellaneous",
-      "venue": "Kornblau Field at S.B. Ballard Stadium",
-      "city": "Norfolk",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7-yFM",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/c/db5/5acfb9a3-4315-40c6-824f-e0fd31bd5db5_723691_RETINA_PORTRAIT_16_9.jpg"
-    },
     {
       "id": "Z7r9jZ1A70foY",
       "name": "Justin Silva",
