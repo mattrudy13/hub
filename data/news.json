@@ -1,11 +1,17 @@
 {
-  "updated": "2026-11-28T22:20:48.212Z",
+  "updated": "2026-11-28T23:20:44.432Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "After historic Macy's Parade postponement, marching bands fundraise to stay in New York",
+          "link": "https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york",
+          "source": "NPR",
+          "published": "2026-11-28T22:30:32.000Z"
+        },
         {
           "title": "Argentina's bid to stop Falklands oil drilling rejected",
           "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
@@ -17,12 +23,6 @@
           "link": "https://www.npr.org/2026/11/28/nx-s1-6056359/epa-results-iowa-lead-testing",
           "source": "NPR",
           "published": "2026-11-28T17:32:26.000Z"
-        },
-        {
-          "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-          "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-11-28T16:53:20.000Z"
         }
       ]
     },
