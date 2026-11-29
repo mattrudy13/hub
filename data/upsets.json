@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T22:20:45.222Z",
+  "updated": "2026-11-29T23:20:46.237Z",
   "minLine": 7,
   "days": [
     "2026-11-28",
@@ -136,6 +136,28 @@
         "abbr": "PITT",
         "rank": null,
         "score": 17
+      }
+    },
+    {
+      "league": "cbb",
+      "date": "2026-11-29",
+      "id": "401928390",
+      "line": 7.5,
+      "details": "USM -7.5",
+      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401928390/grambling-southern-miss",
+      "winner": {
+        "id": "2755",
+        "name": "Grambling",
+        "abbr": "GRAM",
+        "rank": null,
+        "score": 70
+      },
+      "loser": {
+        "id": "2572",
+        "name": "Southern Miss",
+        "abbr": "USM",
+        "rank": null,
+        "score": 59
       }
     },
     {
@@ -1228,8 +1250,8 @@
     "cbb:401925898": {
       "date": "2026-11-29",
       "fav": "264",
-      "line": 22.5,
-      "details": "WASH -22.5"
+      "line": 21.5,
+      "details": "WASH -21.5"
     },
     "cbb:401911348": {
       "date": "2026-11-29",
@@ -1243,6 +1265,11 @@
       "line": null
     },
     "cbb:401929389": {
+      "date": "2026-11-29",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401928842": {
       "date": "2026-11-29",
       "fav": null,
       "line": null
