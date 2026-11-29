@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T23:20:44.815Z",
+  "updated": "2026-11-29T00:20:44.654Z",
   "minLine": 7,
   "days": [
     "2026-11-27",
@@ -92,6 +92,50 @@
         "abbr": "ETSU",
         "rank": null,
         "score": 67
+      }
+    },
+    {
+      "league": "cfb",
+      "date": "2026-11-28",
+      "id": "401856764",
+      "line": 7,
+      "details": "SC -7",
+      "link": "https://www.espn.com/college-football/game/_/gameId/401856764/south-carolina-clemson",
+      "winner": {
+        "id": "228",
+        "name": "Clemson",
+        "abbr": "CLEM",
+        "rank": null,
+        "score": 21
+      },
+      "loser": {
+        "id": "2579",
+        "name": "South Carolina",
+        "abbr": "SC",
+        "rank": null,
+        "score": 17
+      }
+    },
+    {
+      "league": "cfb",
+      "date": "2026-11-28",
+      "id": "401858316",
+      "line": 7,
+      "details": "SMU -7",
+      "link": "https://www.espn.com/college-football/game/_/gameId/401858316/smu-stanford",
+      "winner": {
+        "id": "24",
+        "name": "Stanford",
+        "abbr": "STAN",
+        "rank": null,
+        "score": 35
+      },
+      "loser": {
+        "id": "2567",
+        "name": "SMU",
+        "abbr": "SMU",
+        "rank": null,
+        "score": 34
       }
     }
   ],
@@ -765,8 +809,8 @@
     "cfb:401856757": {
       "date": "2026-11-28",
       "fav": "333",
-      "line": 13.5,
-      "details": "ALA -13.5"
+      "line": 12.5,
+      "details": "ALA -12.5"
     },
     "cfb:401858541": {
       "date": "2026-11-28",
@@ -801,8 +845,8 @@
     "cfb:401860928": {
       "date": "2026-11-28",
       "fav": "326",
-      "line": 7.5,
-      "details": "TXST -7.5"
+      "line": 7,
+      "details": "TXST -7"
     },
     "cfb:401860927": {
       "date": "2026-11-28",
@@ -1173,8 +1217,8 @@
     "cbb:401919851": {
       "date": "2026-11-28",
       "fav": "87",
-      "line": 29.5,
-      "details": "ND -29.5"
+      "line": 28.5,
+      "details": "ND -28.5"
     },
     "cbb:401916308": {
       "date": "2026-11-28",
@@ -1225,6 +1269,16 @@
       "line": null
     },
     "cbb:401922024": {
+      "date": "2026-11-28",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401926778": {
+      "date": "2026-11-28",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401911459": {
       "date": "2026-11-28",
       "fav": null,
       "line": null
