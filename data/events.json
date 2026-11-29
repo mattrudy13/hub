@@ -1,7 +1,7 @@
 {
-  "updated": "2026-11-29T18:21:00.689Z",
-  "from": "2026-11-29T18:20:57Z",
-  "to": "2026-12-13T18:20:57Z",
+  "updated": "2026-11-29T19:20:53.050Z",
+  "from": "2026-11-29T19:20:52Z",
+  "to": "2026-12-13T19:20:52Z",
   "radiusMiles": 25,
   "events": [
     {
@@ -801,6 +801,20 @@
       "url": "https://www.ticketmaster.com/disney-on-ice-presents-magic-in-hampton-virginia-12-13-2026/event/010064E7BDEA2650",
       "priceMin": null,
       "image": "https://s1.ticketm.net/dam/a/654/b07e2979-e523-483b-a209-ba7c1c04a654_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "vv177Z_8Gkna_kqj",
+      "name": "Ballet Virginia : The Nutcracker",
+      "date": "2026-12-13",
+      "time": "14:00",
+      "status": "onsale",
+      "kind": "Arts",
+      "genre": "Dance",
+      "venue": "Sandler Center For The Performing Arts",
+      "city": "Virginia Beach",
+      "url": "https://www.ticketmaster.com/ballet-virginia-the-nutcracker-virginia-beach-virginia-12-13-2026/event/0100650A8964675C",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/e/ea4/a8c41bcb-d077-43c1-b54f-dfbc781f2ea4_RETINA_PORTRAIT_16_9.jpg"
     }
   ]
 }
