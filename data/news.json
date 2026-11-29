@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T05:20:45.703Z",
+  "updated": "2026-11-29T10:39:20.655Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
-          "link": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-11-29T04:12:53.000Z"
-        },
-        {
-          "title": "Google halts 'illegal construction' of Belgian AI data centre",
-          "link": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-11-29T02:28:05.000Z"
-        },
-        {
-          "title": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
-          "link": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
+          "title": "5 ways states could expand voting access after Democrats' election gains",
+          "link": "https://www.npr.org/2026/11/29/nx-s1-6047662/state-voting-changes-democrats",
           "source": "NPR",
-          "published": "2026-11-29T02:03:19.000Z"
+          "published": "2026-11-29T10:00:00.000Z"
+        },
+        {
+          "title": "Spaniards vote in contentious election that could see far-right gains",
+          "link": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez",
+          "source": "NPR",
+          "published": "2026-11-29T09:38:16.000Z"
+        },
+        {
+          "title": "Israeli leadership rivals begin talks to break election deadlock",
+          "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-11-29T09:15:55.000Z"
         }
       ]
     },

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T05:20:46.243Z",
+  "updated": "2026-11-29T10:39:21.084Z",
   "minLine": 7,
   "days": [
     "2026-11-28",
@@ -158,6 +158,28 @@
         "abbr": "SMU",
         "rank": null,
         "score": 34
+      }
+    },
+    {
+      "league": "cfb",
+      "date": "2026-11-28",
+      "id": "401860928",
+      "line": 7,
+      "details": "TXST -7",
+      "link": "https://www.espn.com/college-football/game/_/gameId/401860928/texas-st-utah-state",
+      "winner": {
+        "id": "328",
+        "name": "Utah State",
+        "abbr": "USU",
+        "rank": null,
+        "score": 37
+      },
+      "loser": {
+        "id": "326",
+        "name": "Texas St",
+        "abbr": "TXST",
+        "rank": null,
+        "score": 31
       }
     }
   ],
@@ -926,8 +948,8 @@
     "cbb:401923306": {
       "date": "2026-11-29",
       "fav": "311",
-      "line": 3.5,
-      "details": "ME -3.5"
+      "line": 2.5,
+      "details": "ME -2.5"
     },
     "cbb:401920776": {
       "date": "2026-11-29",
@@ -1022,8 +1044,8 @@
     "cbb:401920869": {
       "date": "2026-11-29",
       "fav": "2529",
-      "line": 8.5,
-      "details": "SHU -8.5"
+      "line": 7.5,
+      "details": "SHU -7.5"
     },
     "cbb:401917984": {
       "date": "2026-11-29",
@@ -1040,8 +1062,8 @@
     "cbb:401926869": {
       "date": "2026-11-29",
       "fav": "204",
-      "line": 19.5,
-      "details": "ORST -19.5"
+      "line": 18.5,
+      "details": "ORST -18.5"
     },
     "cbb:401924823": {
       "date": "2026-11-29",
@@ -1111,9 +1133,9 @@
     },
     "cbb:401926145": {
       "date": "2026-11-29",
-      "fav": "2636",
+      "fav": "2565",
       "line": 1.5,
-      "details": "UTSA -1.5"
+      "details": "SIUE -1.5"
     },
     "cbb:401925831": {
       "date": "2026-11-29",
@@ -1130,8 +1152,8 @@
     "cbb:401920965": {
       "date": "2026-11-29",
       "fav": "2193",
-      "line": 12.5,
-      "details": "ETSU -12.5"
+      "line": 13.5,
+      "details": "ETSU -13.5"
     },
     "cbb:401918456": {
       "date": "2026-11-29",
@@ -1142,8 +1164,8 @@
     "cbb:401917552": {
       "date": "2026-11-29",
       "fav": "24",
-      "line": 17.5,
-      "details": "STAN -17.5"
+      "line": 16.5,
+      "details": "STAN -16.5"
     },
     "cbb:401912215": {
       "date": "2026-11-29",
@@ -1184,8 +1206,8 @@
     "cbb:401925898": {
       "date": "2026-11-29",
       "fav": "264",
-      "line": 22.5,
-      "details": "WASH -22.5"
+      "line": 23.5,
+      "details": "WASH -23.5"
     },
     "cbb:401911348": {
       "date": "2026-11-29",
