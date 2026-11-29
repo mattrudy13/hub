@@ -1,7 +1,7 @@
 {
-  "updated": "2026-11-29T19:25:25.236Z",
-  "from": "2026-11-29T19:25:24Z",
-  "to": "2026-12-13T19:25:24Z",
+  "updated": "2026-11-29T20:20:48.271Z",
+  "from": "2026-11-29T20:20:47Z",
+  "to": "2026-12-13T20:20:47Z",
   "radiusMiles": 25,
   "events": [
     {
@@ -815,6 +815,76 @@
       "url": "https://www.ticketmaster.com/ballet-virginia-the-nutcracker-virginia-beach-virginia-12-13-2026/event/0100650A8964675C",
       "priceMin": null,
       "image": "https://s1.ticketm.net/dam/e/ea4/a8c41bcb-d077-43c1-b54f-dfbc781f2ea4_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "vv177Z_oGkSenGtJ",
+      "name": "Hampton Roads Philharmonic: Winter Classics & Holiday Favorites",
+      "date": "2026-12-13",
+      "time": "14:30",
+      "status": "onsale",
+      "kind": "Arts",
+      "genre": "Classical",
+      "venue": "American Theatre",
+      "city": "Hampton",
+      "url": "https://www.ticketmaster.com/hampton-roads-philharmonic-winter-classics-holiday-hampton-virginia-12-13-2026/event/0100651CC2A8CA66",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/c/f7b/ef64d601-8740-43cd-86ea-ed9b392e4f7b_105961_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "vvG17Z_2etZ2VI",
+      "name": "Virginia Symphony: Holiday Brass",
+      "date": "2026-12-13",
+      "time": "15:00",
+      "status": "onsale",
+      "kind": "Arts",
+      "genre": "Classical",
+      "venue": "Attucks Theatre",
+      "city": "Norfolk",
+      "url": "https://www.ticketmaster.com/virginia-symphony-holiday-brass-norfolk-virginia-12-13-2026/event/010064F0A900FD28",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/a/322/8a677df3-208a-4b11-8fbd-ac4965a62322_844551_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "vv177Z_oGkTlkhDw",
+      "name": "Sean Heely's Celtic Christmas",
+      "date": "2026-12-13",
+      "time": "15:00",
+      "status": "onsale",
+      "kind": "Arts",
+      "genre": "Cultural",
+      "venue": "Harrison Opera House",
+      "city": "Norfolk",
+      "url": "https://www.ticketmaster.com/sean-heelys-celtic-christmas-norfolk-virginia-12-13-2026/event/0100651FEB19BEF2",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/a/59e/03c8a32b-dd2d-4c58-8d41-4ba446f0f59e_1861191_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "vvG17Z_CrWHe_l",
+      "name": "Disney On Ice presents Magic in the Stars",
+      "date": "2026-12-13",
+      "time": "15:00",
+      "status": "onsale",
+      "kind": "Other",
+      "genre": "Ice Shows",
+      "venue": "Hampton Coliseum",
+      "city": "Hampton",
+      "url": "https://www.ticketmaster.com/disney-on-ice-presents-magic-in-hampton-virginia-12-13-2026/event/010064E7BDF0266B",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/a/654/b07e2979-e523-483b-a209-ba7c1c04a654_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "vv1AvZkfAGkdp3FE1",
+      "name": "Norfolk Admirals vs. Maine Mariners",
+      "date": "2026-12-13",
+      "time": "15:05",
+      "status": "onsale",
+      "kind": "Sports",
+      "genre": "Hockey",
+      "venue": "Scope Arena",
+      "city": "Norfolk",
+      "url": "https://www.ticketmaster.com/norfolk-admirals-vs-maine-mariners-norfolk-virginia-12-13-2026/event/01006505D64889CA",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/a/a82/1bbe9229-3e86-41b2-89a6-3f9ee9488a82_RETINA_PORTRAIT_16_9.jpg"
     }
   ]
 }
