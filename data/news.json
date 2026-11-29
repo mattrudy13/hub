@@ -1,11 +1,17 @@
 {
-  "updated": "2026-11-29T16:20:44.873Z",
+  "updated": "2026-11-29T17:20:45.074Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "College Board says hackers likely used AI to access student accounts",
+          "link": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts",
+          "source": "NPR",
+          "published": "2026-11-29T16:32:50.000Z"
+        },
         {
           "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
           "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
@@ -17,12 +23,6 @@
           "link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-11-29T14:09:46.000Z"
-        },
-        {
-          "title": "Thriftmas: Holiday shoppers are choosing second-hand stores to save money this year",
-          "link": "https://www.npr.org/2026/11/29/nx-s1-6054130/thriftmas-holiday-shoppers-are-choosing-second-hand-stores-to-save-money-this-year",
-          "source": "NPR",
-          "published": "2026-11-29T13:31:15.000Z"
         }
       ]
     },
@@ -55,16 +55,16 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Iran reportedly used Starlink in war with US",
-          "link": "https://www.theverge.com/science/1045688/iran-starlink-war",
+          "title": "How GoPro built a better action camera at the exact right time",
+          "link": "https://www.theverge.com/podcast/1045768/gopro-action-camera-version-history",
           "source": "The Verge",
-          "published": "2026-11-29T16:07:29.000Z"
+          "published": "2026-11-29T17:14:57.000Z"
         },
         {
-          "title": "The best Cyber Monday deals you can already shop",
-          "link": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
+          "title": "Disney Plus, Hulu, and HBO Max are all over 50 percent off for Cyber Monday",
+          "link": "https://www.theverge.com/gadgets/1041762/best-black-friday-streaming-deals-2026",
           "source": "The Verge",
-          "published": "2026-11-29T15:14:23.000Z"
+          "published": "2026-11-29T17:12:12.000Z"
         },
         {
           "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
