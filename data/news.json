@@ -1,11 +1,17 @@
 {
-  "updated": "2026-11-29T17:20:45.074Z",
+  "updated": "2026-11-29T18:20:55.108Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+          "link": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-11-29T17:36:28.000Z"
+        },
         {
           "title": "College Board says hackers likely used AI to access student accounts",
           "link": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts",
@@ -17,12 +23,6 @@
           "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-11-29T14:47:03.000Z"
-        },
-        {
-          "title": "Switzerland votes to ease strict arms export rules",
-          "link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-11-29T14:09:46.000Z"
         }
       ]
     },
@@ -55,16 +55,16 @@
       "name": "Tech",
       "items": [
         {
-          "title": "How GoPro built a better action camera at the exact right time",
-          "link": "https://www.theverge.com/podcast/1045768/gopro-action-camera-version-history",
+          "title": "These Cyber Monday deals help take some of the sting out of buying a laptop",
+          "link": "https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026",
           "source": "The Verge",
-          "published": "2026-11-29T17:14:57.000Z"
+          "published": "2026-11-29T17:53:06.000Z"
         },
         {
-          "title": "Disney Plus, Hulu, and HBO Max are all over 50 percent off for Cyber Monday",
-          "link": "https://www.theverge.com/gadgets/1041762/best-black-friday-streaming-deals-2026",
+          "title": "Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday",
+          "link": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
           "source": "The Verge",
-          "published": "2026-11-29T17:12:12.000Z"
+          "published": "2026-11-29T17:46:36.000Z"
         },
         {
           "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
