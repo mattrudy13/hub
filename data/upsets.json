@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T03:20:45.791Z",
+  "updated": "2026-11-29T04:20:46.266Z",
   "minLine": 7,
   "days": [
     "2026-11-27",
@@ -51,6 +51,28 @@
       }
     },
     {
+      "league": "cfb",
+      "date": "2026-11-28",
+      "id": "401856757",
+      "line": 12.5,
+      "details": "ALA -12.5",
+      "link": "https://www.espn.com/college-football/game/_/gameId/401856757/auburn-alabama",
+      "winner": {
+        "id": "2",
+        "name": "Auburn",
+        "abbr": "AUB",
+        "rank": null,
+        "score": 30
+      },
+      "loser": {
+        "id": "333",
+        "name": "Alabama",
+        "abbr": "ALA",
+        "rank": 6,
+        "score": 23
+      }
+    },
+    {
       "league": "cbb",
       "date": "2026-11-28",
       "id": "401922224",
@@ -70,6 +92,28 @@
         "abbr": "COLU",
         "rank": null,
         "score": 89
+      }
+    },
+    {
+      "league": "cfb",
+      "date": "2026-11-28",
+      "id": "401858315",
+      "line": 9.5,
+      "details": "PITT -9.5",
+      "link": "https://www.espn.com/college-football/game/_/gameId/401858315/pitt-california",
+      "winner": {
+        "id": "25",
+        "name": "California",
+        "abbr": "CAL",
+        "rank": null,
+        "score": 41
+      },
+      "loser": {
+        "id": "221",
+        "name": "Pitt",
+        "abbr": "PITT",
+        "rank": null,
+        "score": 17
       }
     },
     {
