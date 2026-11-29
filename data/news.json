@@ -1,11 +1,17 @@
 {
-  "updated": "2026-11-29T13:20:44.772Z",
+  "updated": "2026-11-29T14:20:45.252Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "Switzerland votes to ease strict arms export rules, exit polls suggest",
+          "link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-11-29T14:09:46.000Z"
+        },
         {
           "title": "Israeli leadership rivals seek to 'bridge substantial differences' in talks",
           "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
@@ -17,12 +23,6 @@
           "link": "https://www.npr.org/2026/11/29/nx-s1-6053126/gov-gavin-newsom-homelessness-californias-crisis",
           "source": "NPR",
           "published": "2026-11-29T12:00:00.000Z"
-        },
-        {
-          "title": "Israel's Netanyahu and Eisenkot meet to discuss forming unity government",
-          "link": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
-          "source": "NPR",
-          "published": "2026-11-29T11:46:08.000Z"
         }
       ]
     },
@@ -30,6 +30,12 @@
       "key": "business",
       "name": "Business",
       "items": [
+        {
+          "title": "A stock-market bottom may be forming. The Fed remains a wild card.",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=edd115cc-c3e9-45cf-885e-0687fd1b5b9d&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-11-29T14:08:58.000Z"
+        },
         {
           "title": "Netflix's gaming strategy is maturing. Will it pay off?",
           "link": "https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html",
@@ -41,12 +47,6 @@
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e2c5b1c4-3da2-4a87-923e-a80dd280bd48&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-11-28T14:13:16.000Z"
-        },
-        {
-          "title": "Inflation has shoppers hunting for value. That bodes well for Black Friday",
-          "link": "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html",
-          "source": "CNBC",
-          "published": "2026-11-27T22:00:57.000Z"
         }
       ]
     },
@@ -55,16 +55,16 @@
       "name": "Tech",
       "items": [
         {
-          "title": "The AO3 outage that threw the fanfic world into chaos",
-          "link": "https://www.theverge.com/column/1042107/ao3-outage-fanfic",
+          "title": "The tech blogger’s portable espresso grinder of choice is on sale",
+          "link": "https://www.theverge.com/gadgets/1045326/outin-fino-portable-espresso-grinder-cyber-monday-2026",
           "source": "The Verge",
-          "published": "2026-11-29T13:00:00.000Z"
+          "published": "2026-11-29T14:15:00.000Z"
         },
         {
-          "title": "The best Cyber Monday deals you can already shop",
-          "link": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
+          "title": "GTA VI’s Instagram clone is a time waster that’s worth your time",
+          "link": "https://www.theverge.com/games/1043287/gta-6-instagram-snapmatic-doomscrolling-memes-quests",
           "source": "The Verge",
-          "published": "2026-11-29T12:21:28.000Z"
+          "published": "2026-11-29T14:00:00.000Z"
         },
         {
           "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
