@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T15:20:54.335Z",
+  "updated": "2026-11-29T16:20:44.873Z",
   "failed": [],
   "sections": [
     {
@@ -13,7 +13,7 @@
           "published": "2026-11-29T14:47:03.000Z"
         },
         {
-          "title": "Switzerland votes to ease strict arms export rules, exit polls suggest",
+          "title": "Switzerland votes to ease strict arms export rules",
           "link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-11-29T14:09:46.000Z"
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
+          "title": "The stock-market warning signs just beneath the surface of last week’s rebound",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2aabae71-3630-4ebb-8d98-07bfe08321bd&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-11-29T16:18:25.000Z"
+        },
+        {
           "title": "Economic calendar: It’s a big week for job-market data",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=95c0ea13-8ad2-4f4d-96f3-a0d06fd565d2&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-11-29T14:37:47.000Z"
-        },
-        {
-          "title": "A stock-market bottom may be forming. The Fed remains a wild card.",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=edd115cc-c3e9-45cf-885e-0687fd1b5b9d&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-11-29T14:08:58.000Z"
         },
         {
           "title": "Netflix's gaming strategy is maturing. Will it pay off?",
@@ -55,16 +55,16 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Iran reportedly used Starlink in war with US",
+          "link": "https://www.theverge.com/science/1045688/iran-starlink-war",
+          "source": "The Verge",
+          "published": "2026-11-29T16:07:29.000Z"
+        },
+        {
           "title": "The best Cyber Monday deals you can already shop",
           "link": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
           "source": "The Verge",
           "published": "2026-11-29T15:14:23.000Z"
-        },
-        {
-          "title": "The best Cyber Monday deals on our favorite smart home gear",
-          "link": "https://www.theverge.com/gadgets/1043912/best-smart-home-deals-black-friday",
-          "source": "The Verge",
-          "published": "2026-11-29T14:50:36.000Z"
         },
         {
           "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
