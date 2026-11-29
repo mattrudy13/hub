@@ -1,11 +1,17 @@
 {
-  "updated": "2026-11-29T12:20:44.169Z",
+  "updated": "2026-11-29T13:20:44.772Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "Israeli leadership rivals seek to 'bridge substantial differences' in talks",
+          "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-11-29T12:51:56.000Z"
+        },
         {
           "title": "Gov. Gavin Newsom took on homelessness. As he exits, California's crisis remains",
           "link": "https://www.npr.org/2026/11/29/nx-s1-6053126/gov-gavin-newsom-homelessness-californias-crisis",
@@ -17,12 +23,6 @@
           "link": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
           "source": "NPR",
           "published": "2026-11-29T11:46:08.000Z"
-        },
-        {
-          "title": "Israeli leadership rivals hold talks to break election deadlock",
-          "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-11-29T09:15:55.000Z"
         }
       ]
     },
@@ -30,6 +30,12 @@
       "key": "business",
       "name": "Business",
       "items": [
+        {
+          "title": "Netflix's gaming strategy is maturing. Will it pay off?",
+          "link": "https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html",
+          "source": "CNBC",
+          "published": "2026-11-29T13:00:01.000Z"
+        },
         {
           "title": "These tech stocks may let you play defense without giving up on AI",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e2c5b1c4-3da2-4a87-923e-a80dd280bd48&mod=mw_rss_bulletins",
@@ -41,12 +47,6 @@
           "link": "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html",
           "source": "CNBC",
           "published": "2026-11-27T22:00:57.000Z"
-        },
-        {
-          "title": "These stocks soared the most during the wild week on Wall Street",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d9baf9af-37f0-4df3-8934-42c904ceaf6a&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-11-27T21:26:25.000Z"
         }
       ]
     },
@@ -55,16 +55,16 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Almost every great Black Friday deal is still available",
-          "link": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
+          "title": "The AO3 outage that threw the fanfic world into chaos",
+          "link": "https://www.theverge.com/column/1042107/ao3-outage-fanfic",
           "source": "The Verge",
-          "published": "2026-11-29T00:29:18.000Z"
+          "published": "2026-11-29T13:00:00.000Z"
         },
         {
-          "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
-          "link": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
+          "title": "The best Cyber Monday deals you can already shop",
+          "link": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
           "source": "The Verge",
-          "published": "2026-11-28T21:15:00.000Z"
+          "published": "2026-11-29T12:21:28.000Z"
         },
         {
           "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
