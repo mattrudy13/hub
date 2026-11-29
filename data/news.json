@@ -1,11 +1,17 @@
 {
-  "updated": "2026-11-29T01:27:14.492Z",
+  "updated": "2026-11-29T02:20:46.027Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
+          "link": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
+          "source": "NPR",
+          "published": "2026-11-29T02:03:19.000Z"
+        },
         {
           "title": "After historic Macy's Parade postponement, marching bands fundraise to stay in New York",
           "link": "https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york",
@@ -17,12 +23,6 @@
           "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-11-28T18:01:05.000Z"
-        },
-        {
-          "title": "EPA says initial tests show no toxic lead contamination in Iowa following detonation",
-          "link": "https://www.npr.org/2026/11/28/nx-s1-6056359/epa-results-iowa-lead-testing",
-          "source": "NPR",
-          "published": "2026-11-28T17:32:26.000Z"
         }
       ]
     },
