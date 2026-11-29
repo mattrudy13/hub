@@ -1,23 +1,9 @@
 {
-  "updated": "2026-11-29T00:20:46.567Z",
-  "from": "2026-11-29T00:20:46Z",
-  "to": "2026-12-13T00:20:46Z",
+  "updated": "2026-11-29T01:20:47.199Z",
+  "from": "2026-11-29T01:20:46Z",
+  "to": "2026-12-13T01:20:46Z",
   "radiusMiles": 25,
   "events": [
-    {
-      "id": "vv1AvZkfIGkdp6GUL",
-      "name": "Wilder Horses: A Tribute To The Rolling Stones",
-      "date": "2026-11-28",
-      "time": "20:00",
-      "status": "onsale",
-      "kind": "Music",
-      "genre": "Rock",
-      "venue": "Elevation 27",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/wilder-horses-a-tribute-to-the-virginia-beach-virginia-11-28-2026/event/01006528D61CCD9F",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/e/921/39f99cd3-f4fc-4460-8636-3f4db6085921_RETINA_PORTRAIT_16_9.jpg"
-    },
     {
       "id": "Z7r9jZ1AAe3pZ",
       "name": "Emo Nite",
@@ -787,6 +773,48 @@
       "url": "https://www.ticketmaster.com/norfolk-admirals-vs-maine-mariners-norfolk-virginia-12-12-2026/event/01006505D64689B7",
       "priceMin": null,
       "image": "https://s1.ticketm.net/dam/a/a82/1bbe9229-3e86-41b2-89a6-3f9ee9488a82_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "vv177Z_8GknabJqf",
+      "name": "Ballet Virginia: The Nutcracker",
+      "date": "2026-12-12",
+      "time": "19:30",
+      "status": "onsale",
+      "kind": "Arts",
+      "genre": "Dance",
+      "venue": "Sandler Center For The Performing Arts",
+      "city": "Virginia Beach",
+      "url": "https://www.ticketmaster.com/ballet-virginia-the-nutcracker-virginia-beach-virginia-12-12-2026/event/0100650A89626754",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/e/090/fa1a88d0-56a5-4ec3-81e8-c21db4d1b090_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "vv1A8v0fOGA53s52",
+      "name": "A Jazzy Christmas Show feat. Marion Meadows-Brian Simpson-Althea Rene",
+      "date": "2026-12-12",
+      "time": "20:00",
+      "status": "onsale",
+      "kind": "Music",
+      "genre": "Jazz",
+      "venue": "Attucks Theatre",
+      "city": "Norfolk",
+      "url": "https://www.ticketmaster.com/a-jazzy-christmas-show-feat-marion-norfolk-virginia-12-12-2026/event/010064520B4B12CF",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/c/bea/03d47f66-d37b-4aca-aa17-0135be64dbea_105801_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "vv168vP1ZaZZ726F7",
+      "name": "Beach Floyd: Dark Side Of Oz",
+      "date": "2026-12-12",
+      "time": "20:00",
+      "status": "rescheduled",
+      "kind": "Music",
+      "genre": "Rock",
+      "venue": "Elevation 27",
+      "city": "Virginia Beach",
+      "url": "https://www.ticketmaster.com/beach-floyd-dark-side-of-oz-virginia-beach-virginia-12-12-2026/event/010065280240E673",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/e/ff8/d4483294-0e6f-4794-b702-5f8c00ad4ff8_RETINA_PORTRAIT_16_9.jpg"
     }
   ]
 }
