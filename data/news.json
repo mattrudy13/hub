@@ -1,11 +1,17 @@
 {
-  "updated": "2026-11-29T20:20:45.836Z",
+  "updated": "2026-11-29T21:20:46.553Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "Harry Styles fan injured after falling from balcony at concert",
+          "link": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-11-29T21:00:57.000Z"
+        },
         {
           "title": "Storms expected to affect travel for some as millions head home after Thanksgiving",
           "link": "https://www.npr.org/2026/11/29/nx-s1-6057169/storms-post-thanksgiving-holiday-travel-weather",
@@ -17,12 +23,6 @@
           "link": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-11-29T17:36:28.000Z"
-        },
-        {
-          "title": "College Board says hackers likely used AI to access student accounts",
-          "link": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts",
-          "source": "NPR",
-          "published": "2026-11-29T16:32:50.000Z"
         }
       ]
     },
@@ -55,16 +55,16 @@
       "name": "Tech",
       "items": [
         {
-          "title": "RuneScape breached, dev says change your password ASAP",
-          "link": "https://www.theverge.com/tech/1045947/runescape-breach",
+          "title": "Lip Critic’s Theft World is a thrilling blast of electro-punk",
+          "link": "https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review",
           "source": "The Verge",
-          "published": "2026-11-29T20:02:26.000Z"
+          "published": "2026-11-29T21:01:01.000Z"
         },
         {
-          "title": "Qobuz is my streaming service of choice and it’s on sale during Cyber Monday",
-          "link": "https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale",
+          "title": "My Frame TV died on Black Friday, so I bought a Hisense instead",
+          "link": "https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday",
           "source": "The Verge",
-          "published": "2026-11-29T20:00:00.000Z"
+          "published": "2026-11-29T20:30:00.000Z"
         },
         {
           "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy",

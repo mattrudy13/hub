@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T20:20:46.215Z",
+  "updated": "2026-11-29T21:20:47.208Z",
   "minLine": 7,
   "days": [
     "2026-11-28",
@@ -92,6 +92,28 @@
         "abbr": "COLU",
         "rank": null,
         "score": 89
+      }
+    },
+    {
+      "league": "cbb",
+      "date": "2026-11-29",
+      "id": "401928808",
+      "line": 10.5,
+      "details": "GB -10.5",
+      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401928808/north-dakota-green-bay",
+      "winner": {
+        "id": "155",
+        "name": "North Dakota",
+        "abbr": "UND",
+        "rank": null,
+        "score": 75
+      },
+      "loser": {
+        "id": "2739",
+        "name": "Green Bay",
+        "abbr": "GB",
+        "rank": null,
+        "score": 67
       }
     },
     {
@@ -1182,14 +1204,14 @@
     "cbb:401922213": {
       "date": "2026-11-29",
       "fav": "526",
-      "line": 3.5,
-      "details": "FGCU -3.5"
+      "line": 2.5,
+      "details": "FGCU -2.5"
     },
     "cbb:401916320": {
       "date": "2026-11-29",
       "fav": "194",
-      "line": 25.5,
-      "details": "OSU -25.5"
+      "line": 24.5,
+      "details": "OSU -24.5"
     },
     "cbb:401929182": {
       "date": "2026-11-29",
@@ -1216,6 +1238,11 @@
       "details": "GCU -30.5"
     },
     "cbb:401929036": {
+      "date": "2026-11-29",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401929389": {
       "date": "2026-11-29",
       "fav": null,
       "line": null
