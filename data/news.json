@@ -1,11 +1,17 @@
 {
-  "updated": "2026-11-29T21:20:46.553Z",
+  "updated": "2026-11-29T22:20:44.827Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+          "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-11-29T21:25:49.000Z"
+        },
         {
           "title": "Harry Styles fan injured after falling from balcony at concert",
           "link": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
@@ -17,12 +23,6 @@
           "link": "https://www.npr.org/2026/11/29/nx-s1-6057169/storms-post-thanksgiving-holiday-travel-weather",
           "source": "NPR",
           "published": "2026-11-29T18:18:29.000Z"
-        },
-        {
-          "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
-          "link": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-11-29T17:36:28.000Z"
         }
       ]
     },
@@ -55,16 +55,16 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Jensen Huang scheduled to testify before Congress this week",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+          "source": "The Verge",
+          "published": "2026-11-29T21:43:48.000Z"
+        },
+        {
           "title": "Lip Critic’s Theft World is a thrilling blast of electro-punk",
           "link": "https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review",
           "source": "The Verge",
           "published": "2026-11-29T21:01:01.000Z"
-        },
-        {
-          "title": "My Frame TV died on Black Friday, so I bought a Hisense instead",
-          "link": "https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday",
-          "source": "The Verge",
-          "published": "2026-11-29T20:30:00.000Z"
         },
         {
           "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
