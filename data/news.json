@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T20:20:46.146Z",
+  "updated": "2026-11-30T21:20:45.464Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Anthropic has found a theoretical way to crack advanced encryption",
-          "link": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
+          "title": "Former Syrian general wanted for crimes against humanity arrested in Lebanon",
+          "link": "https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice",
           "source": "NPR",
-          "published": "2026-11-30T20:10:35.000Z"
+          "published": "2026-11-30T20:46:16.000Z"
         },
         {
-          "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
-          "link": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-11-30T19:37:09.000Z"
+          "title": "These identical twins are making history, with one replacing the other in Congress",
+          "link": "https://www.npr.org/2026/11/30/nx-s1-6043189/trever-nehls-troy-nehls-congress-twins",
+          "source": "NPR",
+          "published": "2026-11-30T20:45:23.000Z"
         },
         {
-          "title": "What Spain's election means for Europe",
-          "link": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
+          "title": "Rihanna speaks about 'terrifying' drive-by shooting at her home for first time",
+          "link": "https://www.bbc.co.uk/news/articles/cr0jxd6w5zevo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-11-30T19:23:04.000Z"
+          "published": "2026-11-30T20:25:07.000Z"
         }
       ]
     },
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
-          "title": "Bond traders are betting on more Fed rate hikes beyond December",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a6a19530-42e6-42db-b0fa-0e90446aad66&mod=mw_rss_bulletins",
+          "title": "Dow logs modest gain Monday; S&P 500, Nasdaq mark worst Novembers since 2008",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d4497cb4-0951-49a4-aae7-d7c69b030136&mod=mw_rss_bulletins",
           "source": "MarketWatch",
-          "published": "2026-11-30T20:07:36.000Z"
-        },
-        {
-          "title": "New proposal ‘would fundamentally change Medicare as we now know it’",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=4c5c87d7-81ab-4221-be60-964b826de0f6&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-11-30T19:25:37.000Z"
+          "published": "2026-11-30T21:13:15.000Z"
         },
         {
           "title": "Netflix taps seasoned WBD execs for new film label",
           "link": "https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html",
           "source": "CNBC",
-          "published": "2026-11-30T18:42:50.000Z"
+          "published": "2026-11-30T20:58:36.000Z"
+        },
+        {
+          "title": "Bond traders are betting on more Fed rate hikes beyond December",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a6a19530-42e6-42db-b0fa-0e90446aad66&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-11-30T20:07:36.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
+          "title": "These gaming laptop Cyber Monday deals offer much better prices for the latest Nvidia GPUs",
+          "link": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
+          "source": "The Verge",
+          "published": "2026-11-30T20:38:00.000Z"
+        },
+        {
+          "title": "The College Board says SAT test taker data was breached with help from AI",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+          "source": "The Verge",
+          "published": "2026-11-30T20:32:52.000Z"
+        },
+        {
           "title": "Amazon takes another shot at productivity software, this time with AI agents",
           "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
           "source": "Ars Technica",
           "published": "2026-11-30T20:13:36.000Z"
-        },
-        {
-          "title": "The best Black Friday deals Ars could find, updated for Cyber Monday",
-          "link": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/",
-          "source": "Ars Technica",
-          "published": "2026-11-30T19:45:37.000Z"
-        },
-        {
-          "title": "My favorite Govee lamps are more than 30 percent off today",
-          "link": "https://www.theverge.com/gadgets/1046688/govee-table-lamp-2-cyber-monday-2026-deal-sale",
-          "source": "The Verge",
-          "published": "2026-11-30T19:15:00.000Z"
         }
       ]
     }
