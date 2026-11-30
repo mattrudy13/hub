@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T19:20:51.603Z",
+  "updated": "2026-11-30T20:20:46.146Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
-          "link": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss",
+          "title": "Anthropic has found a theoretical way to crack advanced encryption",
+          "link": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
+          "source": "NPR",
+          "published": "2026-11-30T20:10:35.000Z"
+        },
+        {
+          "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+          "link": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-11-30T18:41:40.000Z"
+          "published": "2026-11-30T19:37:09.000Z"
         },
         {
-          "title": "What does a Senate majority leader actually do anyway?",
-          "link": "https://www.npr.org/2026/11/30/nx-s1-6045928/senate-majority-leader-chuck-schumer-chris-van-hollen",
-          "source": "NPR",
-          "published": "2026-11-30T17:00:38.000Z"
-        },
-        {
-          "title": "Prabowo alleges Indonesia's former police chief wanted to kill him in a treason plot",
-          "link": "https://www.npr.org/2026/11/30/g-s1-156174/prabowo-alleges-indonesias-former-police-chief-wanted-to-kill-him-in-a-treason-plot",
-          "source": "NPR",
-          "published": "2026-11-30T15:52:50.000Z"
+          "title": "What Spain's election means for Europe",
+          "link": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-11-30T19:23:04.000Z"
         }
       ]
     },
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
+          "title": "Bond traders are betting on more Fed rate hikes beyond December",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a6a19530-42e6-42db-b0fa-0e90446aad66&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-11-30T20:07:36.000Z"
+        },
+        {
+          "title": "New proposal ‘would fundamentally change Medicare as we now know it’",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=4c5c87d7-81ab-4221-be60-964b826de0f6&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-11-30T19:25:37.000Z"
+        },
+        {
           "title": "Netflix taps seasoned WBD execs for new film label",
           "link": "https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html",
           "source": "CNBC",
           "published": "2026-11-30T18:42:50.000Z"
-        },
-        {
-          "title": "Dads are using paternity leave to save their families thousands of dollars",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=642c396f-ae6f-43f3-8e7a-e57860feca68&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-11-30T18:34:34.000Z"
-        },
-        {
-          "title": "This chip stock is Morgan Stanley’s new top pick — after Nvidia got the boot",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2f5c2f8e-2c4c-42de-aab1-fbae774e599e&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-11-30T18:10:34.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
-          "source": "The Verge",
-          "published": "2026-11-30T19:14:07.000Z"
-        },
-        {
-          "title": "Nintendo’s Switch 2 console is $50 off for Cyber Monday",
-          "link": "https://www.theverge.com/gadgets/1038181/nintendo-switch-2-black-friday-deal-mario-kart-world-bundle-2026-sale",
-          "source": "The Verge",
-          "published": "2026-11-30T19:00:00.000Z"
-        },
-        {
-          "title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
-          "link": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
+          "title": "Amazon takes another shot at productivity software, this time with AI agents",
+          "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
           "source": "Ars Technica",
-          "published": "2026-11-30T18:28:09.000Z"
+          "published": "2026-11-30T20:13:36.000Z"
+        },
+        {
+          "title": "The best Black Friday deals Ars could find, updated for Cyber Monday",
+          "link": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/",
+          "source": "Ars Technica",
+          "published": "2026-11-30T19:45:37.000Z"
+        },
+        {
+          "title": "My favorite Govee lamps are more than 30 percent off today",
+          "link": "https://www.theverge.com/gadgets/1046688/govee-table-lamp-2-cyber-monday-2026-deal-sale",
+          "source": "The Verge",
+          "published": "2026-11-30T19:15:00.000Z"
         }
       ]
     }
