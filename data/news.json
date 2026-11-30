@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T14:20:47.855Z",
+  "updated": "2026-11-30T15:20:53.698Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
+          "title": "Ukraine curbing of news reports on Russian strikes criticised by press freedom group",
+          "link": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-11-30T14:28:39.000Z"
+        },
+        {
+          "title": "Spain's right wing heads for power as Sánchez resigns as Socialist Party leader",
+          "link": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-11-30T14:00:16.000Z"
+        },
+        {
           "title": "The Supreme Court case that could change America's gun laws",
           "link": "https://www.npr.org/2026/11/30/g-s1-155272/supreme-court-gun-laws",
           "source": "NPR",
           "published": "2026-11-30T13:38:52.000Z"
-        },
-        {
-          "title": "Ghana limits bank withdrawals over cyber-attack targeting financial system",
-          "link": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-11-30T12:45:13.000Z"
-        },
-        {
-          "title": "Unpacking BAAJA, the permitting reform bill that both sides say will reshape the U.S.",
-          "link": "https://www.npr.org/2026/11/30/nx-s1-6054091/baaja-permitting-reform-bill-controversy",
-          "source": "NPR",
-          "published": "2026-11-30T12:29:59.000Z"
         }
       ]
     },
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
-          "title": "The stock-market warning signs just beneath the surface of last week’s rebound",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2aabae71-3630-4ebb-8d98-07bfe08321bd&mod=mw_rss_bulletins",
+          "title": "Dow, S&P 500 and Nasdaq open higher as tech gains offset Nvidia weakness",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=cd38e4a0-6b58-4d7f-845b-9da986e8a4f2&mod=mw_rss_bulletins",
           "source": "MarketWatch",
-          "published": "2026-11-29T16:18:25.000Z"
+          "published": "2026-11-30T14:30:48.000Z"
         },
         {
-          "title": "Economic calendar: It’s a big week for job-market data",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=95c0ea13-8ad2-4f4d-96f3-a0d06fd565d2&mod=mw_rss_bulletins",
+          "title": "Economic calendar: Jobs data takes center stage this week",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=8b2fccc7-34be-4301-9345-89c88fc7417b&mod=mw_rss_bulletins",
           "source": "MarketWatch",
-          "published": "2026-11-29T14:37:47.000Z"
+          "published": "2026-11-30T14:20:18.000Z"
         },
         {
           "title": "Netflix's gaming strategy is maturing. Will it pay off?",
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "The Project Hail Mary Lego set is $30 off and I can’t wait to build it with my son",
-          "link": "https://www.theverge.com/gadgets/1045985/project-hail-mary-lego-set-cyber-monday-deal-sale",
+          "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
           "source": "The Verge",
-          "published": "2026-11-30T14:15:00.000Z"
+          "published": "2026-11-30T15:10:04.000Z"
         },
         {
-          "title": "The best Cyber Monday deals we’ve found so far",
-          "link": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
+          "title": "Cyber Monday is your last chance to save big on Hulu, Disney Plus, and HBO Max",
+          "link": "https://www.theverge.com/gadgets/1046404/best-cyber-monday-streaming-deals-2026",
           "source": "The Verge",
-          "published": "2026-11-30T14:13:44.000Z"
+          "published": "2026-11-30T15:03:42.000Z"
         },
         {
-          "title": "After 15 months with GrapheneOS, I won't go back to stock Android",
-          "link": "https://arstechnica.com/gadgets/2026/11/after-15-months-with-grapheneos-i-wont-go-back-to-stock-android/",
+          "title": "OpenAI says Apple is trying to crush its hardware ambitions",
+          "link": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
           "source": "Ars Technica",
-          "published": "2026-11-30T12:00:18.000Z"
+          "published": "2026-11-30T14:40:03.000Z"
         }
       ]
     }
