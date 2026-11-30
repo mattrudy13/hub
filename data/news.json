@@ -1,11 +1,17 @@
 {
-  "updated": "2026-11-30T16:20:47.270Z",
+  "updated": "2026-11-30T17:20:47.058Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "What does a Senate majority leader actually do anyway?",
+          "link": "https://www.npr.org/2026/11/30/nx-s1-6045928/senate-majority-leader-chuck-schumer-chris-van-hollen",
+          "source": "NPR",
+          "published": "2026-11-30T17:00:38.000Z"
+        },
         {
           "title": "Prabowo alleges Indonesia's former police chief wanted to kill him in a treason plot",
           "link": "https://www.npr.org/2026/11/30/g-s1-156174/prabowo-alleges-indonesias-former-police-chief-wanted-to-kill-him-in-a-treason-plot",
@@ -17,12 +23,6 @@
           "link": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-11-30T15:46:43.000Z"
-        },
-        {
-          "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
-          "link": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-11-30T15:42:06.000Z"
         }
       ]
     },
@@ -43,10 +43,10 @@
           "published": "2026-11-30T14:30:48.000Z"
         },
         {
-          "title": "Netflix's gaming strategy is maturing. Will it pay off?",
-          "link": "https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html",
+          "title": "'Hunger Games' feasts at lackluster Thanksgiving box office",
+          "link": "https://www.cnbc.com/2026/11/29/hunger-games-thanksgiving-box-office-2026.html",
           "source": "CNBC",
-          "published": "2026-11-29T13:00:01.000Z"
+          "published": "2026-11-29T19:55:37.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Apple Music Replay 2026 arrives with a look at your entire listening history",
-          "link": "https://www.theverge.com/tech/1046601/apple-music-replay-2026-all-time",
+          "title": "We found 50-ish Cyber Monday deals you can snag for $30 or less",
+          "link": "https://www.theverge.com/gadgets/1039645/black-friday-best-cheap-tech-deals-under-30-2026",
           "source": "The Verge",
-          "published": "2026-11-30T16:02:48.000Z"
+          "published": "2026-11-30T17:01:53.000Z"
         },
         {
-          "title": "These Cyber Monday deals make current laptop prices suck a bit less",
-          "link": "https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026",
+          "title": "iFixit’s teardown of the revised Switch 2 reveals how easy battery swaps will be for some",
+          "link": "https://www.theverge.com/tech/1046647/ifixit-nintendo-switch-2-joy-con-teardown-battery-swap",
           "source": "The Verge",
-          "published": "2026-11-30T16:00:00.000Z"
+          "published": "2026-11-30T16:42:41.000Z"
         },
         {
-          "title": "OpenAI says Apple is trying to crush its hardware ambitions",
-          "link": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+          "title": "F1 in Qatar: You can tell this track was made for motorbikes",
+          "link": "https://arstechnica.com/cars/2026/11/f1-in-qatar-you-can-tell-this-track-was-made-for-motorbikes/",
           "source": "Ars Technica",
-          "published": "2026-11-30T14:40:03.000Z"
+          "published": "2026-11-30T16:31:39.000Z"
         }
       ]
     }
