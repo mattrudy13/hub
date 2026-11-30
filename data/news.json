@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T21:20:45.464Z",
+  "updated": "2026-11-30T22:20:44.994Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
+          "title": "Kim Jong Un to visit China, says state media",
+          "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-11-30T22:11:04.000Z"
+        },
+        {
+          "title": "Estonia's border shutdown with Russia poses dilemma for families",
+          "link": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-11-30T22:03:24.000Z"
+        },
+        {
           "title": "Former Syrian general wanted for crimes against humanity arrested in Lebanon",
           "link": "https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice",
           "source": "NPR",
           "published": "2026-11-30T20:46:16.000Z"
-        },
-        {
-          "title": "These identical twins are making history, with one replacing the other in Congress",
-          "link": "https://www.npr.org/2026/11/30/nx-s1-6043189/trever-nehls-troy-nehls-congress-twins",
-          "source": "NPR",
-          "published": "2026-11-30T20:45:23.000Z"
-        },
-        {
-          "title": "Rihanna speaks about 'terrifying' drive-by shooting at her home for first time",
-          "link": "https://www.bbc.co.uk/news/articles/cr0jxd6w5zevo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-11-30T20:25:07.000Z"
         }
       ]
     },
@@ -30,6 +30,12 @@
       "key": "business",
       "name": "Business",
       "items": [
+        {
+          "title": "A SpaceX-Tesla merger would finally give Elon Musk the control he seeks",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=62da2977-c706-4cd6-bfaf-24494f97aa3c&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-11-30T21:26:41.000Z"
+        },
         {
           "title": "Dow logs modest gain Monday; S&P 500, Nasdaq mark worst Novembers since 2008",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d4497cb4-0951-49a4-aae7-d7c69b030136&mod=mw_rss_bulletins",
@@ -41,12 +47,6 @@
           "link": "https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html",
           "source": "CNBC",
           "published": "2026-11-30T20:58:36.000Z"
-        },
-        {
-          "title": "Bond traders are betting on more Fed rate hikes beyond December",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a6a19530-42e6-42db-b0fa-0e90446aad66&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-11-30T20:07:36.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "These gaming laptop Cyber Monday deals offer much better prices for the latest Nvidia GPUs",
-          "link": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
-          "source": "The Verge",
-          "published": "2026-11-30T20:38:00.000Z"
-        },
-        {
-          "title": "The College Board says SAT test taker data was breached with help from AI",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
-          "source": "The Verge",
-          "published": "2026-11-30T20:32:52.000Z"
-        },
-        {
-          "title": "Amazon takes another shot at productivity software, this time with AI agents",
-          "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+          "title": "China’s new export rules may block US access to robotics hardware",
+          "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
           "source": "Ars Technica",
-          "published": "2026-11-30T20:13:36.000Z"
+          "published": "2026-11-30T22:07:30.000Z"
+        },
+        {
+          "title": "The best Cyber Monday deals we’ve found so far",
+          "link": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
+          "source": "The Verge",
+          "published": "2026-11-30T21:58:49.000Z"
+        },
+        {
+          "title": "Ugreen’s 240W USB-C cable with a built-in screen is a Cyber Monday bargain at $16",
+          "link": "https://www.theverge.com/gadgets/1046974/ugreen-usb-c-cable-with-screen-240w-cyber-monday-2026-deal-sale",
+          "source": "The Verge",
+          "published": "2026-11-30T21:30:00.000Z"
         }
       ]
     }
