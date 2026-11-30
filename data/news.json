@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T11:53:07.447Z",
+  "updated": "2026-11-30T12:20:46.046Z",
   "failed": [],
   "sections": [
     {
@@ -7,20 +7,20 @@
       "name": "US & World",
       "items": [
         {
+          "title": "Why Senegal's president is threatening to dissolve parliament",
+          "link": "https://www.bbc.co.uk/news/articles/ckge3rzjv0wvo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-11-30T11:35:34.000Z"
+        },
+        {
           "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
           "link": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-11-30T10:37:42.000Z"
         },
         {
-          "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-          "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-11-30T10:17:10.000Z"
-        },
-        {
-          "title": "Democrats won big in Texas. Could they loosen the state's strict bans on abortion?",
-          "link": "https://www.npr.org/2026/11/30/nx-s1-6039272/democrats-texas-midterm-abortion-ban-gina-hinojosa-nathan-johnson",
+          "title": "Could today's AI data centers become tomorrow's abandoned eyesores?",
+          "link": "https://www.npr.org/2026/11/30/nx-s1-6022346/ai-data-centers-bankrupt",
           "source": "NPR",
           "published": "2026-11-30T10:00:00.000Z"
         }
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
+          "title": "The very fun Nex Playground is 30 percent off during Cyber Monday",
+          "link": "https://www.theverge.com/gadgets/1045983/nex-playground-console-bundle-cyber-monday-deal-2026",
+          "source": "The Verge",
+          "published": "2026-11-30T12:15:00.000Z"
+        },
+        {
+          "title": "After 15 months with GrapheneOS, I won't go back to stock Android",
+          "link": "https://arstechnica.com/gadgets/2026/11/after-15-months-with-grapheneos-i-wont-go-back-to-stock-android/",
+          "source": "Ars Technica",
+          "published": "2026-11-30T12:00:18.000Z"
+        },
+        {
           "title": "The best Cyber Monday deals we’ve found so far",
           "link": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
           "source": "The Verge",
           "published": "2026-11-30T11:27:20.000Z"
-        },
-        {
-          "title": "Apple’s trusty USB-C EarPods are half off during Cyber Monday",
-          "link": "https://www.theverge.com/gadgets/1046222/apple-usbc-earpods-wired-earbuds-cyber-monday-deal-sale",
-          "source": "The Verge",
-          "published": "2026-11-30T11:15:00.000Z"
-        },
-        {
-          "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
-          "link": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/",
-          "source": "Ars Technica",
-          "published": "2026-11-29T18:23:27.000Z"
         }
       ]
     }
