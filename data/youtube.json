@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T15:20:55.749Z",
+  "updated": "2026-11-30T16:20:51.533Z",
   "failed": [],
   "channels": [
     {
@@ -52,6 +52,13 @@
       "thumb": "https://yt3.ggpht.com/ytc/AIdro_kuXNVNDCc9eo0GH_AXQcDfAGPJuph3Mny_EcLfsUHzCkc=s88-c-k-c0x00ffffff-no-rj",
       "videos": [
         {
+          "id": "9PcpSOXgxbE",
+          "title": "GTA 6 Blew My Mind! (Spoiler Free)",
+          "published": "2026-11-30T16:00:06Z",
+          "thumb": "https://i.ytimg.com/vi/9PcpSOXgxbE/mqdefault.jpg",
+          "seen": "2026-11-30T16:20:47.582Z"
+        },
+        {
           "id": "zLhoYgAwK2o",
           "title": "Three of a Klein in GTA RP",
           "published": "2026-11-13T16:00:31Z",
@@ -78,13 +85,6 @@
           "published": "2026-10-23T15:00:23Z",
           "thumb": "https://i.ytimg.com/vi/JZRzmyfO2A0/mqdefault.jpg",
           "seen": "2026-10-23T15:12:12.357Z"
-        },
-        {
-          "id": "dIJzbIwvBXc",
-          "title": "The Neighbors Final Fight in GTA RP",
-          "published": "2026-10-16T15:00:02Z",
-          "thumb": "https://i.ytimg.com/vi/dIJzbIwvBXc/mqdefault.jpg",
-          "seen": "2026-10-16T15:00:02Z"
         }
       ]
     },
