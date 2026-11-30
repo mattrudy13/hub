@@ -1,11 +1,17 @@
 {
-  "updated": "2026-11-29T23:20:45.857Z",
+  "updated": "2026-11-30T00:20:44.829Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "Voters in Spain cast ballots in hotly contested elections",
+          "link": "https://www.npr.org/2026/11/29/nx-s1-6054932/spain-elections",
+          "source": "NPR",
+          "published": "2026-11-29T22:23:49.000Z"
+        },
         {
           "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
           "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
@@ -17,12 +23,6 @@
           "link": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-11-29T21:00:57.000Z"
-        },
-        {
-          "title": "Storms expected to affect travel for some as millions head home after Thanksgiving",
-          "link": "https://www.npr.org/2026/11/29/nx-s1-6057169/storms-post-thanksgiving-holiday-travel-weather",
-          "source": "NPR",
-          "published": "2026-11-29T18:18:29.000Z"
         }
       ]
     },
