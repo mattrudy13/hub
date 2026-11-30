@@ -1,11 +1,17 @@
 {
-  "updated": "2026-11-30T18:20:50.149Z",
+  "updated": "2026-11-30T19:20:51.603Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
+          "link": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-11-30T18:41:40.000Z"
+        },
         {
           "title": "What does a Senate majority leader actually do anyway?",
           "link": "https://www.npr.org/2026/11/30/nx-s1-6045928/senate-majority-leader-chuck-schumer-chris-van-hollen",
@@ -17,12 +23,6 @@
           "link": "https://www.npr.org/2026/11/30/g-s1-156174/prabowo-alleges-indonesias-former-police-chief-wanted-to-kill-him-in-a-treason-plot",
           "source": "NPR",
           "published": "2026-11-30T15:52:50.000Z"
-        },
-        {
-          "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
-          "link": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-11-30T15:46:43.000Z"
         }
       ]
     },
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
+          "title": "Netflix taps seasoned WBD execs for new film label",
+          "link": "https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html",
+          "source": "CNBC",
+          "published": "2026-11-30T18:42:50.000Z"
+        },
+        {
+          "title": "Dads are using paternity leave to save their families thousands of dollars",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=642c396f-ae6f-43f3-8e7a-e57860feca68&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-11-30T18:34:34.000Z"
+        },
+        {
           "title": "This chip stock is Morgan Stanley’s new top pick — after Nvidia got the boot",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2f5c2f8e-2c4c-42de-aab1-fbae774e599e&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-11-30T18:10:34.000Z"
-        },
-        {
-          "title": "These AI stocks have risen the most since ChatGPT’s launch four years ago",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=8f0f544b-a87e-4559-82e1-f2fa738701b6&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-11-30T17:29:31.000Z"
-        },
-        {
-          "title": "'Hunger Games' feasts at lackluster Thanksgiving box office",
-          "link": "https://www.cnbc.com/2026/11/29/hunger-games-thanksgiving-box-office-2026.html",
-          "source": "CNBC",
-          "published": "2026-11-29T19:55:37.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "The Star Wars: Starfighter teaser is finally here",
-          "link": "https://arstechnica.com/culture/2026/11/the-star-wars-starfighter-teaser-is-finally-here/",
-          "source": "Ars Technica",
-          "published": "2026-11-30T18:18:28.000Z"
-        },
-        {
-          "title": "Google announces expansion of SMS verification to unlock suspended accounts",
-          "link": "https://arstechnica.com/google/2026/11/google-announces-expansion-of-sms-verification-to-unlock-suspended-accounts/",
-          "source": "Ars Technica",
-          "published": "2026-11-30T17:39:34.000Z"
-        },
-        {
-          "title": "The best Cyber Monday Apple deals on watches, iPads, and other gear",
-          "link": "https://www.theverge.com/gadgets/1046473/apple-cyber-monday-deals-2026",
+          "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
           "source": "The Verge",
-          "published": "2026-11-30T17:21:28.000Z"
+          "published": "2026-11-30T19:14:07.000Z"
+        },
+        {
+          "title": "Nintendo’s Switch 2 console is $50 off for Cyber Monday",
+          "link": "https://www.theverge.com/gadgets/1038181/nintendo-switch-2-black-friday-deal-mario-kart-world-bundle-2026-sale",
+          "source": "The Verge",
+          "published": "2026-11-30T19:00:00.000Z"
+        },
+        {
+          "title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
+          "link": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
+          "source": "Ars Technica",
+          "published": "2026-11-30T18:28:09.000Z"
         }
       ]
     }
