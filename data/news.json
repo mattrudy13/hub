@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T21:20:51.722Z",
+  "updated": "2026-12-01T21:33:43.254Z",
   "failed": [],
   "sections": [
     {
@@ -55,6 +55,12 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Germany's Isar Aerospace unveils plan for Europe's first super heavy rocket",
+          "link": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/",
+          "source": "Ars Technica",
+          "published": "2026-12-01T21:21:33.000Z"
+        },
+        {
           "title": "Xerox printers’ QR codes send UK users to Chinese porn",
           "link": "https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/",
           "source": "Ars Technica",
@@ -65,12 +71,6 @@
           "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
           "source": "The Verge",
           "published": "2026-12-01T21:07:43.000Z"
-        },
-        {
-          "title": "Making cement in seconds just needs a really big microwave",
-          "link": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
-          "source": "Ars Technica",
-          "published": "2026-12-01T21:01:18.000Z"
         }
       ]
     }
