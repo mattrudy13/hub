@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T11:20:50.073Z",
+  "updated": "2026-12-01T12:20:56.679Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
-          "link": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
+          "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+          "link": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-01T11:19:10.000Z"
+          "published": "2026-12-01T12:13:15.000Z"
         },
         {
-          "title": "North Korea's Kim Jong Un meets Xi Jinping on state visit to Beijing",
-          "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-01T10:46:38.000Z"
-        },
-        {
-          "title": "U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
-          "link": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon",
+          "title": "Senate Dems to pick majority leader. And, SCOTUS to weigh gun law case",
+          "link": "https://www.npr.org/2026/12/01/g-s1-156305/up-first-newsletter-senate-democrats-schumer-van-hollen-jensen-huang-faa-gun-control",
           "source": "NPR",
-          "published": "2026-12-01T10:38:36.000Z"
+          "published": "2026-12-01T12:12:59.000Z"
+        },
+        {
+          "title": "How NPR's journalism sparked real-world impact in 2026",
+          "link": "https://www.npr.org/2026/12/01/nx-s1-6054057/npr-journalism-impact-stories",
+          "source": "NPR",
+          "published": "2026-12-01T12:07:11.000Z"
         }
       ]
     },
@@ -55,16 +55,16 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Is this working?",
-          "link": "https://www.theverge.com/cs/features/1038425/human-resources-conference-hr",
+          "title": "This car really sucks",
+          "link": "https://www.theverge.com/transportation/1046365/mcmurtry-speirling-pure-tesla-roadster-fan-car-suction-downforce",
           "source": "The Verge",
-          "published": "2026-12-01T11:00:02.000Z"
+          "published": "2026-12-01T12:00:00.000Z"
         },
         {
-          "title": "Ikea’s new Bluetooth speaker looks like a curvy sculpture wrapped in shiny chrome",
-          "link": "https://www.theverge.com/tech/1046778/ikea-kulturell-bluetooth-speaker-billy-kallax-shelf",
+          "title": "Valve cancels indie game showcase amid a deluge of AI slop",
+          "link": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
           "source": "The Verge",
-          "published": "2026-12-01T10:00:00.000Z"
+          "published": "2026-12-01T11:48:41.000Z"
         },
         {
           "title": "VMware migration reduces Romanoff Renovations IT costs by 40 percent",
