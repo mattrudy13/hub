@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T14:20:47.189Z",
+  "updated": "2026-12-01T15:20:47.168Z",
   "failed": [],
   "sections": [
     {
@@ -7,16 +7,16 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Ex-president Duterte defence dismiss death squad accusations as 'folklore'",
-          "link": "https://www.bbc.co.uk/news/articles/ckjwjy312ql3o?at_medium=RSS&at_campaign=rss",
+          "title": "Jensen Huang tells lawmakers he doesn't believe he gave sensitive information to alleged China spy",
+          "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-01T14:11:21.000Z"
+          "published": "2026-12-01T15:20:04.000Z"
         },
         {
-          "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
-          "link": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
+          "title": "'People made it seem like an El Dorado already': Why content creators are visiting Burkina Faso",
+          "link": "https://www.bbc.co.uk/news/articles/cv1j6wlneg4yo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-01T13:46:27.000Z"
+          "published": "2026-12-01T15:17:25.000Z"
         },
         {
           "title": "Senate Dems to pick majority leader. And, SCOTUS to weigh gun law case",
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
+          "title": "Trump reportedly wants a U.S. stake in Nvidia. How past bets have paid off.",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a83b4f9c-5a06-4745-b489-532b2afe27c4&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-01T15:13:31.000Z"
+        },
+        {
           "title": "Ford to end vehicle production in Germany, take up to $2.2 billion in charges",
           "link": "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html",
           "source": "CNBC",
-          "published": "2026-12-01T13:11:51.000Z"
+          "published": "2026-12-01T15:07:46.000Z"
         },
         {
-          "title": "Economic report: manufacturing and construction data, plus \"JOLTS\"",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=460cfdb5-fff4-4271-a6a8-a28ae4f9461b&mod=mw_rss_bulletins",
+          "title": "Nvidia’s Huang says government didn’t warn him of Chinese spy suspicion",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=7df7b52f-0270-49ad-89c2-b6ee34fb6c8c&mod=mw_rss_bulletins",
           "source": "MarketWatch",
-          "published": "2026-12-01T12:33:27.000Z"
-        },
-        {
-          "title": "This new $1,000 tax break is another great reason to donate on Giving Tuesday",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=16981973-d841-4a5a-b1c3-81eed4e31651&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-01T00:48:03.000Z"
+          "published": "2026-12-01T14:38:12.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Earth just spent a full week above 2° C of warming for the first time",
-          "link": "https://arstechnica.com/science/2026/12/earth-just-spent-a-full-week-above-2-c-of-warming-for-the-first-time/",
+          "title": "Is accountability coming for Trump administration's war on science?",
+          "link": "https://arstechnica.com/science/2026/12/is-accountability-coming-for-trump-administrations-war-on-science/",
           "source": "Ars Technica",
-          "published": "2026-12-01T14:15:12.000Z"
+          "published": "2026-12-01T15:14:44.000Z"
         },
         {
-          "title": "GTA VI is so big that I keep discovering new things even after beating it",
-          "link": "https://www.theverge.com/entertainment/1047215/gta-6-size-secrets",
+          "title": "Cyber Monday is over, but some great deals haven’t ended yet",
+          "link": "https://www.theverge.com/gadgets/1047572/best-cyber-monday-deal-sale-still-available-2026",
           "source": "The Verge",
-          "published": "2026-12-01T14:15:00.000Z"
+          "published": "2026-12-01T15:14:16.000Z"
         },
         {
-          "title": "YouTube’s yearly video Recap lets you look all the way back to 2020",
-          "link": "https://www.theverge.com/streaming/1047902/youtube-video-recap-2026-features",
+          "title": "Insta360’s new 8K action cam has autofocus, swappable lenses, and a variable aperture",
+          "link": "https://www.theverge.com/tech/1047893/insta360-ace-pro-3-action-camera-autofocus-lens-mods-variable-aperture",
           "source": "The Verge",
-          "published": "2026-12-01T14:00:00.000Z"
+          "published": "2026-12-01T15:07:39.000Z"
         }
       ]
     }
