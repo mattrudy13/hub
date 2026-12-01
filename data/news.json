@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T23:20:47.183Z",
+  "updated": "2026-12-01T00:20:45.428Z",
   "failed": [],
   "sections": [
     {
@@ -7,16 +7,16 @@
       "name": "US & World",
       "items": [
         {
+          "title": "North Korea's Kim Jong Un heads to China for state visit",
+          "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-01T00:16:30.000Z"
+        },
+        {
           "title": "School buses, hazmats wouldn't have to stop at many rail crossings under DOT plan",
           "link": "https://www.npr.org/2026/11/30/nx-s1-6051020-e1/school-buses-hazmats-wouldnt-have-to-stop-at-many-rail-crossings-under-dot-plan",
           "source": "NPR",
           "published": "2026-11-30T22:12:15.000Z"
-        },
-        {
-          "title": "Kim Jong Un to visit China, says state media",
-          "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-11-30T22:11:04.000Z"
         },
         {
           "title": "Estonia's border shutdown with Russia poses dilemma for families",
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
-          "link": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
-          "source": "Ars Technica",
-          "published": "2026-11-30T22:19:21.000Z"
-        },
-        {
-          "title": "China’s new export rules may block US access to robotics hardware",
-          "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-          "source": "Ars Technica",
-          "published": "2026-11-30T22:07:30.000Z"
-        },
-        {
-          "title": "The best Cyber Monday deals we’ve found so far",
+          "title": "The best deals and discounts to grab before Cyber Monday ends",
           "link": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
           "source": "The Verge",
-          "published": "2026-11-30T21:58:49.000Z"
+          "published": "2026-12-01T00:14:35.000Z"
+        },
+        {
+          "title": "8BitDo’s Ultimate 2 is a Verge-favorite controller that’s rarely under $50 dollars",
+          "link": "https://www.theverge.com/gadgets/1046779/8bitdo-ultimate-2-bluetooth-controller-cyber-monday-2026-deal-sale",
+          "source": "The Verge",
+          "published": "2026-12-01T00:00:00.000Z"
+        },
+        {
+          "title": "VMware migration reduces Romanoff Renovations IT costs by 40 percent",
+          "link": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
+          "source": "Ars Technica",
+          "published": "2026-11-30T23:29:26.000Z"
         }
       ]
     }
