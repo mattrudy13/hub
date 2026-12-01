@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T13:20:48.757Z",
+  "updated": "2026-12-01T14:20:49.218Z",
   "failed": [],
   "channels": [
     {
@@ -8,6 +8,20 @@
       "name": "Squeex VODs",
       "thumb": "https://yt3.ggpht.com/wKlKj0Xf1dGiQX6cdNQ4GYlTi_Mkkq-fT3s3Pqd2Qy_PKAKB2V6hROocAQHfLtXsI8puC_Aorg=s88-c-k-c0x00ffffff-no-rj",
       "videos": [
+        {
+          "id": "MJpzO905LQk",
+          "title": "I got so scared I ended stream (Squeex plays From the Fog: Minecraft Horror Mod)",
+          "published": "2026-12-01T13:56:48Z",
+          "thumb": "https://i.ytimg.com/vi/MJpzO905LQk/mqdefault.jpg",
+          "seen": "2026-12-01T14:20:47.620Z"
+        },
+        {
+          "id": "eFxwGAuD-CM",
+          "title": "Squeex makes chat angry with his Best Games of All Time...",
+          "published": "2026-12-01T13:54:49Z",
+          "thumb": "https://i.ytimg.com/vi/eFxwGAuD-CM/mqdefault.jpg",
+          "seen": "2026-12-01T14:20:47.620Z"
+        },
         {
           "id": "u3BEPL1AQtU",
           "title": "GTA VI is completely absurd and I love it (Squeex plays Grand Theft Auto VI) [4]",
@@ -28,20 +42,6 @@
           "published": "2026-11-20T15:33:57Z",
           "thumb": "https://i.ytimg.com/vi/quBHZyzLwDs/mqdefault.jpg",
           "seen": "2026-11-20T16:20:47.355Z"
-        },
-        {
-          "id": "wYCrpMKyzTQ",
-          "title": "I didn't understand the GTA 6 hype... until now",
-          "published": "2026-11-19T13:08:20Z",
-          "thumb": "https://i.ytimg.com/vi/wYCrpMKyzTQ/mqdefault.jpg",
-          "seen": "2026-11-19T13:20:48.166Z"
-        },
-        {
-          "id": "rY_G-gux5hg",
-          "title": "I tried making $1,000,000 running a farm. We all starved",
-          "published": "2026-11-19T12:30:11Z",
-          "thumb": "https://i.ytimg.com/vi/rY_G-gux5hg/mqdefault.jpg",
-          "seen": "2026-11-19T13:20:48.166Z"
         }
       ]
     },
