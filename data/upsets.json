@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T02:37:05.092Z",
+  "updated": "2026-12-01T03:20:46.793Z",
   "minLine": 7,
   "days": [
     "2026-11-29",
@@ -26,6 +26,28 @@
         "abbr": "GB",
         "rank": null,
         "score": 67
+      }
+    },
+    {
+      "league": "cbb",
+      "date": "2026-11-30",
+      "id": "401928625",
+      "line": 8.5,
+      "details": "MOST -8.5",
+      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401928625/lindenwood-missouri-st",
+      "winner": {
+        "id": "2815",
+        "name": "Lindenwood",
+        "abbr": "LIN",
+        "rank": null,
+        "score": 84
+      },
+      "loser": {
+        "id": "2623",
+        "name": "Missouri St",
+        "abbr": "MOST",
+        "rank": null,
+        "score": 61
       }
     },
     {
@@ -423,6 +445,11 @@
       "line": null
     },
     "cbb:401929596": {
+      "date": "2026-11-30",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401921010": {
       "date": "2026-11-30",
       "fav": null,
       "line": null
