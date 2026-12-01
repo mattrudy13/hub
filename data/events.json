@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-01T00:20:48.214Z",
-  "from": "2026-12-01T00:20:47Z",
-  "to": "2026-12-15T00:20:47Z",
+  "updated": "2026-12-01T01:20:49.011Z",
+  "from": "2026-12-01T01:20:48Z",
+  "to": "2026-12-15T01:20:48Z",
   "radiusMiles": 25,
   "events": [
     {
@@ -899,6 +899,20 @@
       "url": "https://www.ticketmaster.com/bayport-credit-union-holiday-trail-of-virginia-beach-virginia-12-13-2026/event/01006536940AAD9C",
       "priceMin": null,
       "image": "https://s1.ticketm.net/dam/a/cfd/a9f98386-edad-4051-94f7-f1d811ea1cfd_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "vv1AvZkffGkeEHXlm",
+      "name": "Tidewater Winds: Holiday Classics",
+      "date": "2026-12-14",
+      "time": "19:30",
+      "status": "onsale",
+      "kind": "Music",
+      "genre": null,
+      "venue": "Sandler Center For The Performing Arts",
+      "city": "Virginia Beach",
+      "url": "https://www.ticketmaster.com/tidewater-winds-holiday-classics-virginia-beach-virginia-12-14-2026/event/01006514A7F3EAEE",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/e/1cd/52271408-b625-479d-b5bf-87aab6cfa1cd_RETINA_PORTRAIT_16_9.jpg"
     }
   ]
 }
