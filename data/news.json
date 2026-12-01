@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T21:33:43.254Z",
+  "updated": "2026-12-01T22:20:47.040Z",
   "failed": [],
   "sections": [
     {
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
-          "title": "Dow clinches 6th straight day of gains as tech rally boosts Nasdaq, S&P 500",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=631ccda6-6b36-4c0f-ba80-f9d75eac98cb&mod=mw_rss_bulletins",
+          "title": "Trump reportedly wants U.S. stake in Nvidia. Here’s how past bets have paid off.",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=4fb5fe09-5c87-49e1-ad41-1dcddaf4ff3f&mod=mw_rss_bulletins",
           "source": "MarketWatch",
-          "published": "2026-12-01T21:03:19.000Z"
+          "published": "2026-12-01T22:18:05.000Z"
         },
         {
-          "title": "Amazon turns to a dot-com-era financing move to fund its AI push",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=81e30737-6642-4a71-830f-67ac70428b8a&mod=mw_rss_bulletins",
+          "title": "Marvell’s stock falls as pending Lumentum deal clouds over upbeat earnings",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2620beb2-bebd-41d7-80bc-8029f36203fa&mod=mw_rss_bulletins",
           "source": "MarketWatch",
-          "published": "2026-12-01T20:43:11.000Z"
+          "published": "2026-12-01T21:49:57.000Z"
         },
         {
           "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Germany's Isar Aerospace unveils plan for Europe's first super heavy rocket",
+          "title": "Google will allow you to opt out of AI training without losing your search history",
+          "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+          "source": "The Verge",
+          "published": "2026-12-01T22:15:33.000Z"
+        },
+        {
+          "title": "Best Buy is selling physical movies in stores again",
+          "link": "https://www.theverge.com/entertainment/1048429/best-buy-physical-movies-films-stores",
+          "source": "The Verge",
+          "published": "2026-12-01T21:33:49.000Z"
+        },
+        {
+          "title": "German company sets its sights on super heavy rocket after historic launch",
           "link": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/",
           "source": "Ars Technica",
           "published": "2026-12-01T21:21:33.000Z"
-        },
-        {
-          "title": "Xerox printers’ QR codes send UK users to Chinese porn",
-          "link": "https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/",
-          "source": "Ars Technica",
-          "published": "2026-12-01T21:10:04.000Z"
-        },
-        {
-          "title": "Anthropic seemed poised to end privacy — then its research dropped",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
-          "source": "The Verge",
-          "published": "2026-12-01T21:07:43.000Z"
         }
       ]
     }
