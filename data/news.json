@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T22:20:47.040Z",
+  "updated": "2026-12-01T23:20:49.836Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
+          "title": "House sends sweeping permitting bill that's split environmentalists to Trump's desk",
+          "link": "https://www.npr.org/2026/12/01/nx-s1-6060144/house-permitting-reform-bill-baaja",
+          "source": "NPR",
+          "published": "2026-12-01T23:06:41.000Z"
+        },
+        {
+          "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
+          "link": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-01T22:32:29.000Z"
+        },
+        {
           "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
           "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-01T21:10:26.000Z"
-        },
-        {
-          "title": "UN tells BBC it's ending support for third country migrants deported from US to Cameroon",
-          "link": "https://www.bbc.co.uk/news/articles/crgqxz05zz1jo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-01T19:24:34.000Z"
-        },
-        {
-          "title": "Michael Caine has died at 93. The British star beguiled audiences for decades",
-          "link": "https://www.npr.org/2026/12/01/1112030692/michael-caine-dead",
-          "source": "NPR",
-          "published": "2026-12-01T19:23:43.000Z"
         }
       ]
     },
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
+          "title": "Treasury yields, oil prices are surging: Is that finally good news for economy?",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f20532d7-7a5f-4319-833f-e7f12a2844b4&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-01T22:37:14.000Z"
+        },
+        {
           "title": "Trump reportedly wants U.S. stake in Nvidia. Here’s how past bets have paid off.",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=4fb5fe09-5c87-49e1-ad41-1dcddaf4ff3f&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-01T22:18:05.000Z"
-        },
-        {
-          "title": "Marvell’s stock falls as pending Lumentum deal clouds over upbeat earnings",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2620beb2-bebd-41d7-80bc-8029f36203fa&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-01T21:49:57.000Z"
         },
         {
           "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Google will allow you to opt out of AI training without losing your search history",
-          "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+          "title": "Congress passed a giant infrastructure bill",
+          "link": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers",
           "source": "The Verge",
-          "published": "2026-12-01T22:15:33.000Z"
+          "published": "2026-12-01T22:59:01.000Z"
         },
         {
-          "title": "Best Buy is selling physical movies in stores again",
-          "link": "https://www.theverge.com/entertainment/1048429/best-buy-physical-movies-films-stores",
+          "title": "Jensen Huang’s congressional gauntlet is just getting started",
+          "link": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill",
           "source": "The Verge",
-          "published": "2026-12-01T21:33:49.000Z"
+          "published": "2026-12-01T22:53:54.000Z"
         },
         {
-          "title": "German company sets its sights on super heavy rocket after historic launch",
-          "link": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/",
+          "title": "FAA's root cause analysis of nationwide ground stop may neglect bigger problem",
+          "link": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/",
           "source": "Ars Technica",
-          "published": "2026-12-01T21:21:33.000Z"
+          "published": "2026-12-01T22:51:08.000Z"
         }
       ]
     }
