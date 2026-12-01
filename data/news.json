@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T20:20:46.638Z",
+  "updated": "2026-12-01T21:20:51.722Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
+          "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+          "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-01T21:10:26.000Z"
+        },
+        {
           "title": "UN tells BBC it's ending support for third country migrants deported from US to Cameroon",
           "link": "https://www.bbc.co.uk/news/articles/crgqxz05zz1jo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-01T19:24:34.000Z"
         },
         {
-          "title": "Michael Caine has died at the age of 93. The British star beguiled audiences for decades",
+          "title": "Michael Caine has died at 93. The British star beguiled audiences for decades",
           "link": "https://www.npr.org/2026/12/01/1112030692/michael-caine-dead",
           "source": "NPR",
           "published": "2026-12-01T19:23:43.000Z"
-        },
-        {
-          "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-          "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-01T19:04:12.000Z"
         }
       ]
     },
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
-          "title": "How I’m saving $1,300 on my health insurance next year",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=95bd9ab1-182a-4fc9-9630-2532ced85611&mod=mw_rss_bulletins",
+          "title": "Dow clinches 6th straight day of gains as tech rally boosts Nasdaq, S&P 500",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=631ccda6-6b36-4c0f-ba80-f9d75eac98cb&mod=mw_rss_bulletins",
           "source": "MarketWatch",
-          "published": "2026-12-01T19:14:43.000Z"
+          "published": "2026-12-01T21:03:19.000Z"
+        },
+        {
+          "title": "Amazon turns to a dot-com-era financing move to fund its AI push",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=81e30737-6642-4a71-830f-67ac70428b8a&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-01T20:43:11.000Z"
         },
         {
           "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
           "link": "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html",
           "source": "CNBC",
           "published": "2026-12-01T18:16:10.000Z"
-        },
-        {
-          "title": "Anthropic’s stock keeps rising. This analyst says it’s time to ‘own the leader.’",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=0c0ceff5-5902-4337-87f9-14d4cedcf3cb&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-01T18:02:42.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Meta is launching a new app to help you find local events",
-          "link": "https://www.theverge.com/tech/1048365/meta-irl-local-events-app",
-          "source": "The Verge",
-          "published": "2026-12-01T20:18:03.000Z"
-        },
-        {
-          "title": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
-          "link": "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale",
-          "source": "The Verge",
-          "published": "2026-12-01T19:39:34.000Z"
-        },
-        {
-          "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
-          "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+          "title": "Xerox printers’ QR codes send UK users to Chinese porn",
+          "link": "https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/",
           "source": "Ars Technica",
-          "published": "2026-12-01T19:17:08.000Z"
+          "published": "2026-12-01T21:10:04.000Z"
+        },
+        {
+          "title": "Anthropic seemed poised to end privacy — then its research dropped",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+          "source": "The Verge",
+          "published": "2026-12-01T21:07:43.000Z"
+        },
+        {
+          "title": "Making cement in seconds just needs a really big microwave",
+          "link": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
+          "source": "Ars Technica",
+          "published": "2026-12-01T21:01:18.000Z"
         }
       ]
     }
