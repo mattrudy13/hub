@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T15:20:47.168Z",
+  "updated": "2026-12-01T16:20:50.965Z",
   "failed": [],
   "sections": [
     {
@@ -7,16 +7,16 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Jensen Huang tells lawmakers he doesn't believe he gave sensitive information to alleged China spy",
-          "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+          "title": "Russia strikes key Ukrainian bridge in major daytime attack",
+          "link": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-01T15:20:04.000Z"
+          "published": "2026-12-01T15:58:01.000Z"
         },
         {
-          "title": "'People made it seem like an El Dorado already': Why content creators are visiting Burkina Faso",
-          "link": "https://www.bbc.co.uk/news/articles/cv1j6wlneg4yo?at_medium=RSS&at_campaign=rss",
+          "title": "Man accused of Washington crime spree claimed to be GTA character, police say",
+          "link": "https://www.bbc.co.uk/news/articles/cq5y1j0z8xplo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-01T15:17:25.000Z"
+          "published": "2026-12-01T15:53:52.000Z"
         },
         {
           "title": "Senate Dems to pick majority leader. And, SCOTUS to weigh gun law case",
@@ -31,6 +31,12 @@
       "name": "Business",
       "items": [
         {
+          "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
+          "link": "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html",
+          "source": "CNBC",
+          "published": "2026-12-01T16:04:12.000Z"
+        },
+        {
           "title": "Trump reportedly wants a U.S. stake in Nvidia. How past bets have paid off.",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a83b4f9c-5a06-4745-b489-532b2afe27c4&mod=mw_rss_bulletins",
           "source": "MarketWatch",
@@ -41,12 +47,6 @@
           "link": "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html",
           "source": "CNBC",
           "published": "2026-12-01T15:07:46.000Z"
-        },
-        {
-          "title": "Nvidia’s Huang says government didn’t warn him of Chinese spy suspicion",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=7df7b52f-0270-49ad-89c2-b6ee34fb6c8c&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-01T14:38:12.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Threads will let you suggest and vote for new communities",
+          "link": "https://www.theverge.com/tech/1048128/threads-vote-new-communities",
+          "source": "The Verge",
+          "published": "2026-12-01T16:10:38.000Z"
+        },
+        {
+          "title": "Disney Plus finishes adding Hulu’s biggest features",
+          "link": "https://www.theverge.com/streaming/1048107/disney-plus-hulu-combined-app-launch",
+          "source": "The Verge",
+          "published": "2026-12-01T16:00:00.000Z"
+        },
+        {
           "title": "Is accountability coming for Trump administration's war on science?",
           "link": "https://arstechnica.com/science/2026/12/is-accountability-coming-for-trump-administrations-war-on-science/",
           "source": "Ars Technica",
           "published": "2026-12-01T15:14:44.000Z"
-        },
-        {
-          "title": "Cyber Monday is over, but some great deals haven’t ended yet",
-          "link": "https://www.theverge.com/gadgets/1047572/best-cyber-monday-deal-sale-still-available-2026",
-          "source": "The Verge",
-          "published": "2026-12-01T15:14:16.000Z"
-        },
-        {
-          "title": "Insta360’s new 8K action cam has autofocus, swappable lenses, and a variable aperture",
-          "link": "https://www.theverge.com/tech/1047893/insta360-ace-pro-3-action-camera-autofocus-lens-mods-variable-aperture",
-          "source": "The Verge",
-          "published": "2026-12-01T15:07:39.000Z"
         }
       ]
     }
