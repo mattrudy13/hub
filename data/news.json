@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-01T18:20:46.045Z",
+  "updated": "2026-12-01T19:20:46.576Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+          "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-01T19:04:12.000Z"
+        },
         {
           "title": "Why Scott Bessent is seen as a 'transformational' Treasury Secretary",
           "link": "https://www.npr.org/2026/12/01/nx-s1-6059522/why-scott-bessent-is-seen-as-a-transformational-treasury-secretary",
@@ -17,12 +23,6 @@
           "link": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-01T17:47:29.000Z"
-        },
-        {
-          "title": "More than 220 migrants die after boat capsizes off Mauritania, official says",
-          "link": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-01T17:24:49.000Z"
         }
       ]
     },
@@ -30,6 +30,12 @@
       "key": "business",
       "name": "Business",
       "items": [
+        {
+          "title": "How I’m saving $1,300 on my health insurance next year",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=95bd9ab1-182a-4fc9-9630-2532ced85611&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-01T19:14:43.000Z"
+        },
         {
           "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
           "link": "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html",
@@ -41,12 +47,6 @@
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=0c0ceff5-5902-4337-87f9-14d4cedcf3cb&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-01T18:02:42.000Z"
-        },
-        {
-          "title": "These small-cap stocks are relatively cheap and expected to soar",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=44bcdbf3-b506-42f0-a379-abeba57e7210&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-01T16:46:31.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Behold, the trailer for Amazon MGM's live-action Voltron",
-          "link": "https://arstechnica.com/culture/2026/12/behold-the-trailer-for-amazon-mgms-live-action-voltron/",
+          "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+          "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
           "source": "Ars Technica",
-          "published": "2026-12-01T18:07:21.000Z"
+          "published": "2026-12-01T19:17:08.000Z"
         },
         {
-          "title": "Beats’ fitness-focused Powerbeats Pro 2 are still at their Cyber Monday low",
-          "link": "https://www.theverge.com/gadgets/1048189/beats-powerbeats-pro-2-earbuds-cyber-monday-2026-deal-sale",
-          "source": "The Verge",
-          "published": "2026-12-01T17:58:48.000Z"
+          "title": "New Android drop makes it easier to multitask, share photos, and keep up with email",
+          "link": "https://arstechnica.com/gadgets/2026/12/december-android-drop-brings-expanded-theme-colors-family-link-improvements-and-more/",
+          "source": "Ars Technica",
+          "published": "2026-12-01T19:00:41.000Z"
         },
         {
-          "title": "Muse Charm launches this week, and it’s going on sale today",
-          "link": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+          "title": "Android’s December update can tap to share Google Photos and turn ASL into text",
+          "link": "https://www.theverge.com/tech/1048174/google-android-17-december-update-drop-sign-to-text-asl",
           "source": "The Verge",
-          "published": "2026-12-01T17:34:13.000Z"
+          "published": "2026-12-01T19:00:00.000Z"
         }
       ]
     }
