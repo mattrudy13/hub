@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T05:20:46.007Z",
+  "updated": "2026-12-02T11:20:50.296Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-          "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+          "title": "UK to sanction 'Russia's answer' to Starlink satellite system",
+          "link": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-02T04:40:45.000Z"
+          "published": "2026-12-02T11:20:30.000Z"
         },
         {
-          "title": "FAA head details causes behind November national ground stop",
-          "link": "https://www.npr.org/2026/12/01/nx-s1-6060121/faa-administrator-bedford-house-committee-air-traffic-control",
-          "source": "NPR",
-          "published": "2026-12-02T00:05:37.000Z"
+          "title": "China tested a new space-based weapon, Pentagon says",
+          "link": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-02T11:10:28.000Z"
         },
         {
-          "title": "Supreme Court justices seem split over fine for a beer-carrying plane in Alaska",
-          "link": "https://www.npr.org/2026/12/01/nx-s1-6060224/supreme-court-alaska-beer-plane-fine",
+          "title": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
+          "link": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea",
           "source": "NPR",
-          "published": "2026-12-01T23:33:52.000Z"
+          "published": "2026-12-02T10:22:26.000Z"
         }
       ]
     },
@@ -30,6 +30,12 @@
       "key": "business",
       "name": "Business",
       "items": [
+        {
+          "title": "Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet",
+          "link": "https://www.cnbc.com/2026/12/02/allegiant-air-amazon-leo-wifi.html",
+          "source": "CNBC",
+          "published": "2026-12-02T06:00:01.000Z"
+        },
         {
           "title": "Don’t cross this Medicare income threshold: It can cost you thousands of dollars",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=aa7ee21f-cd71-4bed-9823-14f50ac10719&mod=mw_rss_bulletins",
@@ -41,12 +47,6 @@
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c7b91474-6bcd-4d64-815f-18b956602ba8&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-01T23:54:22.000Z"
-        },
-        {
-          "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
-          "link": "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html",
-          "source": "CNBC",
-          "published": "2026-12-01T18:16:10.000Z"
         }
       ]
     },
@@ -55,16 +55,16 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Fujifilm’s new X-T6 has an upgraded sensor with white pixels that improve autofocus",
+          "link": "https://www.theverge.com/tech/1048338/fujifilm-xt6-mirrorless-camera-price-specs-features-white-pixel-sensor",
+          "source": "The Verge",
+          "published": "2026-12-02T10:00:00.000Z"
+        },
+        {
           "title": "Congress passed a giant infrastructure bill",
           "link": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers",
           "source": "The Verge",
           "published": "2026-12-01T22:59:01.000Z"
-        },
-        {
-          "title": "Jensen Huang’s congressional gauntlet is just getting started",
-          "link": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill",
-          "source": "The Verge",
-          "published": "2026-12-01T22:53:54.000Z"
         },
         {
           "title": "FAA's root cause analysis of nationwide ground stop may neglect bigger problem",
