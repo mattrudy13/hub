@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-02T00:20:47.358Z",
-  "from": "2026-12-02T00:20:46Z",
-  "to": "2026-12-16T00:20:46Z",
+  "updated": "2026-12-02T01:20:59.410Z",
+  "from": "2026-12-02T01:20:59Z",
+  "to": "2026-12-16T01:20:59Z",
   "radiusMiles": 25,
   "events": [
     {
@@ -927,6 +927,20 @@
       "url": "https://www.ticketmaster.com/the-nutcracker-symphony-of-lights-norfolk-virginia-12-15-2026/event/010064FCA9725398",
       "priceMin": null,
       "image": "https://s1.ticketm.net/dam/a/d68/5db5128e-deed-4f6e-83af-999673807d68_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "vv177Z_oGkTdGxtx",
+      "name": "Vienna Boys' Choir",
+      "date": "2026-12-15",
+      "time": "19:30",
+      "status": "onsale",
+      "kind": "Arts",
+      "genre": "Classical",
+      "venue": "Sandler Center For The Performing Arts",
+      "city": "Virginia Beach",
+      "url": "https://www.ticketmaster.com/vienna-boys-choir-virginia-beach-virginia-12-15-2026/event/0100651FC3322A62",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/a/dd5/d18b3744-c688-495c-a9d7-efb69821ddd5_1861131_RETINA_PORTRAIT_16_9.jpg"
     }
   ]
 }
