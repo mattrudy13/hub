@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-02T04:20:45.588Z",
+  "updated": "2026-12-02T05:20:46.007Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+          "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-02T04:40:45.000Z"
+        },
         {
           "title": "FAA head details causes behind November national ground stop",
           "link": "https://www.npr.org/2026/12/01/nx-s1-6060121/faa-administrator-bedford-house-committee-air-traffic-control",
@@ -17,12 +23,6 @@
           "link": "https://www.npr.org/2026/12/01/nx-s1-6060224/supreme-court-alaska-beer-plane-fine",
           "source": "NPR",
           "published": "2026-12-01T23:33:52.000Z"
-        },
-        {
-          "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
-          "link": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-01T22:32:29.000Z"
         }
       ]
     },

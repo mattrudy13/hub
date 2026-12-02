@@ -1,23 +1,9 @@
 {
-  "updated": "2026-12-02T04:20:48.760Z",
-  "from": "2026-12-02T04:20:48Z",
-  "to": "2026-12-16T04:20:48Z",
+  "updated": "2026-12-02T05:20:48.777Z",
+  "from": "2026-12-02T05:20:48Z",
+  "to": "2026-12-16T05:20:48Z",
   "radiusMiles": 25,
   "events": [
-    {
-      "id": "vv1AvZkfgGkdbVFwl",
-      "name": "BayPort Credit Union Holiday Trail of Lights",
-      "date": "2026-12-01",
-      "time": null,
-      "status": "offsale",
-      "kind": "Other",
-      "genre": "Holiday",
-      "venue": "Virginia Aquarium",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/bayport-credit-union-holiday-trail-of-virginia-beach-virginia-12-01-2026/event/01006535D8D08CAB",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/a/cfd/a9f98386-edad-4051-94f7-f1d811ea1cfd_RETINA_PORTRAIT_16_9.jpg"
-    },
     {
       "id": "vv177Z_fGkVpDV-F",
       "name": "Crazy Chester: Tribute To The Band & The Last Waltz 50th Anniversary",
@@ -941,6 +927,20 @@
       "url": "https://www.ticketmaster.com/vienna-boys-choir-virginia-beach-virginia-12-15-2026/event/0100651FC3322A62",
       "priceMin": null,
       "image": "https://s1.ticketm.net/dam/a/dd5/d18b3744-c688-495c-a9d7-efb69821ddd5_1861131_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "vv1AvZkfgGkdbyIVP",
+      "name": "BayPort Credit Union Holiday Trail of Lights",
+      "date": "2026-12-15",
+      "time": null,
+      "status": "onsale",
+      "kind": "Other",
+      "genre": "Holiday",
+      "venue": "Virginia Aquarium",
+      "city": "Virginia Beach",
+      "url": "https://www.ticketmaster.com/bayport-credit-union-holiday-trail-of-virginia-beach-virginia-12-15-2026/event/01006535D8E68D25",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/a/cfd/a9f98386-edad-4051-94f7-f1d811ea1cfd_RETINA_PORTRAIT_16_9.jpg"
     }
   ]
 }
