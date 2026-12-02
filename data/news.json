@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T11:20:50.296Z",
+  "updated": "2026-12-02T12:20:54.089Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "UK to sanction 'Russia's answer' to Starlink satellite system",
-          "link": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss",
+          "title": "Why a campaign for children to pray at dawn is dividing Algeria",
+          "link": "https://www.bbc.co.uk/news/articles/cq8j4w3xn3k2o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-02T11:20:30.000Z"
+          "published": "2026-12-02T12:19:47.000Z"
         },
         {
-          "title": "China tested a new space-based weapon, Pentagon says",
-          "link": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-02T11:10:28.000Z"
-        },
-        {
-          "title": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
-          "link": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea",
+          "title": "Takeaways from Nvidia CEO's closed-door questioning. And, remembering Warren Buffett",
+          "link": "https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader",
           "source": "NPR",
-          "published": "2026-12-02T10:22:26.000Z"
+          "published": "2026-12-02T12:06:30.000Z"
+        },
+        {
+          "title": "Several injured in fire at Central African Republic facility housing US-deported migrants",
+          "link": "https://www.bbc.co.uk/news/articles/cme8766k31l5o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-02T11:26:40.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
+          "title": "The quick guide for protecting yourself against measles now that it's back",
+          "link": "https://arstechnica.com/health/2026/12/the-quick-guide-for-protecting-yourself-against-measles-now-that-its-back/",
+          "source": "Ars Technica",
+          "published": "2026-12-02T12:00:02.000Z"
+        },
+        {
+          "title": "Will Congress hunt Jensen Huang for sport?",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
+          "source": "The Verge",
+          "published": "2026-12-02T12:00:00.000Z"
+        },
+        {
           "title": "Fujifilm’s new X-T6 has an upgraded sensor with white pixels that improve autofocus",
           "link": "https://www.theverge.com/tech/1048338/fujifilm-xt6-mirrorless-camera-price-specs-features-white-pixel-sensor",
           "source": "The Verge",
           "published": "2026-12-02T10:00:00.000Z"
-        },
-        {
-          "title": "Congress passed a giant infrastructure bill",
-          "link": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers",
-          "source": "The Verge",
-          "published": "2026-12-01T22:59:01.000Z"
-        },
-        {
-          "title": "FAA's root cause analysis of nationwide ground stop may neglect bigger problem",
-          "link": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/",
-          "source": "Ars Technica",
-          "published": "2026-12-01T22:51:08.000Z"
         }
       ]
     }
