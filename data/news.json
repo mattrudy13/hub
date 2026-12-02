@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T19:20:51.939Z",
+  "updated": "2026-12-02T20:20:47.030Z",
   "failed": [],
   "sections": [
     {
@@ -31,6 +31,12 @@
       "name": "Business",
       "items": [
         {
+          "title": "Could Berkshire finally offer a dividend following Warren Buffett’s death?",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c49f32b8-36b0-4ba9-a650-6c9c72ca9fa3&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-02T20:13:27.000Z"
+        },
+        {
           "title": "Jensen Huang makes surprise appearance at Nvidia panel in display of confidence",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=60e744ba-0835-4a32-ba9a-3f0d10f804c6&mod=mw_rss_bulletins",
           "source": "MarketWatch",
@@ -41,12 +47,6 @@
           "link": "https://www.cnbc.com/2026/12/02/allegiant-air-amazon-leo-wifi.html",
           "source": "CNBC",
           "published": "2026-12-02T19:07:17.000Z"
-        },
-        {
-          "title": "Transportation stocks are having a banner year. These 11 stocks get high marks.",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f185a30a-b6e6-4e84-bb00-4a24357c0965&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-02T18:55:10.000Z"
         }
       ]
     },
@@ -54,6 +54,12 @@
       "key": "tech",
       "name": "Tech",
       "items": [
+        {
+          "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+          "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+          "source": "Ars Technica",
+          "published": "2026-12-02T19:21:36.000Z"
+        },
         {
           "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
           "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
@@ -65,12 +71,6 @@
           "link": "https://www.theverge.com/games/1048934/xbox-achievement-stacking-playtest-review",
           "source": "The Verge",
           "published": "2026-12-02T19:00:00.000Z"
-        },
-        {
-          "title": "How new materials can beat copper for internal chip wiring",
-          "link": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/",
-          "source": "Ars Technica",
-          "published": "2026-12-02T17:05:18.000Z"
         }
       ]
     }
