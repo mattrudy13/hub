@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-02T13:20:46.829Z",
+  "updated": "2026-12-02T14:20:46.826Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
+          "link": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-02T13:50:57.000Z"
+        },
         {
           "title": "Where will Warren Buffett's billions go?",
           "link": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
@@ -17,12 +23,6 @@
           "link": "https://www.npr.org/2026/12/02/g-s1-156571/a-bigger-parliament-redrawn-districts-what-modis-plan-could-mean-for-india",
           "source": "NPR",
           "published": "2026-12-02T12:59:13.000Z"
-        },
-        {
-          "title": "California officials vote to strip John Wayne's name from airport",
-          "link": "https://www.bbc.co.uk/news/articles/cqe85ngn8g7mo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-02T12:26:33.000Z"
         }
       ]
     },
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
+          "title": "ADP says businesses created a mild 76,000 new jobs in November",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=aa10ff36-f949-4e8e-a0cb-5e05e4091e82&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-02T13:39:09.000Z"
+        },
+        {
           "title": "Even a government watchdog is worried about private-equity risks to your 401(k)",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d1c3d0a5-4db4-4170-930d-2e3266d0e4fe&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-02T12:57:09.000Z"
-        },
-        {
-          "title": "Economic calendar: ADP employment report gives clues to the U.S. job market",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=0ce40395-d8d6-4308-b55d-60e304af1525&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-02T12:19:11.000Z"
         },
         {
           "title": "Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet",
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Professor says West Point fired him for challenging climate science censorship",
+          "link": "https://arstechnica.com/tech-policy/2026/12/professor-says-west-point-fired-him-for-challenging-climate-science-censorship/",
+          "source": "Ars Technica",
+          "published": "2026-12-02T14:01:21.000Z"
+        },
+        {
+          "title": "The Kindle Scribe will clean up your handwriting with a new update",
+          "link": "https://www.theverge.com/tech/1048444/amazon-kindle-scribe-update-2025-clean-up-handwriting-voice-dictation",
+          "source": "The Verge",
+          "published": "2026-12-02T14:00:00.000Z"
+        },
+        {
           "title": "You can now hail a robotaxi through Uber in Las Vegas",
           "link": "https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/",
           "source": "Ars Technica",
           "published": "2026-12-02T13:00:22.000Z"
-        },
-        {
-          "title": "Lego will soon let you buy a single Smart Brick for $30",
-          "link": "https://www.theverge.com/gadgets/1048578/lego-smart-brick-standalone-all-in-one-activator",
-          "source": "The Verge",
-          "published": "2026-12-02T12:44:16.000Z"
-        },
-        {
-          "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
-          "link": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
-          "source": "The Verge",
-          "published": "2026-12-02T12:27:57.000Z"
         }
       ]
     }

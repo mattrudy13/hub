@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T13:20:50.133Z",
+  "updated": "2026-12-02T14:20:49.036Z",
   "failed": [],
   "channels": [
     {
@@ -8,6 +8,20 @@
       "name": "Squeex VODs",
       "thumb": "https://yt3.ggpht.com/wKlKj0Xf1dGiQX6cdNQ4GYlTi_Mkkq-fT3s3Pqd2Qy_PKAKB2V6hROocAQHfLtXsI8puC_Aorg=s88-c-k-c0x00ffffff-no-rj",
       "videos": [
+        {
+          "id": "VSjoi7DwPz0",
+          "title": "The Gingerbread Man isn't a nice guy (Squeex plays Last Bake)",
+          "published": "2026-12-02T13:49:33Z",
+          "thumb": "https://i.ytimg.com/vi/VSjoi7DwPz0/mqdefault.jpg",
+          "seen": "2026-12-02T14:20:47.224Z"
+        },
+        {
+          "id": "pRpt3bxk_nc",
+          "title": "If I Drop the Cake, I Die (Squeex plays Don't Drop The Cake)",
+          "published": "2026-12-02T13:21:55Z",
+          "thumb": "https://i.ytimg.com/vi/pRpt3bxk_nc/mqdefault.jpg",
+          "seen": "2026-12-02T14:20:47.224Z"
+        },
         {
           "id": "RlxNqGOQm5o",
           "title": "My stalker can hear me breathing (Squeex plays Cold Shelter)",
@@ -28,20 +42,6 @@
           "published": "2026-12-01T13:56:48Z",
           "thumb": "https://i.ytimg.com/vi/MJpzO905LQk/mqdefault.jpg",
           "seen": "2026-12-01T14:20:47.620Z"
-        },
-        {
-          "id": "eFxwGAuD-CM",
-          "title": "Squeex makes chat angry with his Best Games of All Time...",
-          "published": "2026-12-01T13:54:49Z",
-          "thumb": "https://i.ytimg.com/vi/eFxwGAuD-CM/mqdefault.jpg",
-          "seen": "2026-12-01T14:20:47.620Z"
-        },
-        {
-          "id": "u3BEPL1AQtU",
-          "title": "GTA VI is completely absurd and I love it (Squeex plays Grand Theft Auto VI) [4]",
-          "published": "2026-11-23T22:00:18Z",
-          "thumb": "https://i.ytimg.com/vi/u3BEPL1AQtU/mqdefault.jpg",
-          "seen": "2026-11-23T22:05:47.246Z"
         }
       ]
     },
