@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T22:20:47.614Z",
+  "updated": "2026-12-02T23:20:53.263Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
+          "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
+          "link": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-02T23:01:50.000Z"
+        },
+        {
+          "title": "'No parent should have to fight this hard' says Nolan Wells' mother",
+          "link": "https://www.npr.org/2026/12/02/nx-s1-6060762/nolan-wells-parents-elmore-wonsley-christine-wonsley-death-congress-investigation",
+          "source": "NPR",
+          "published": "2026-12-02T22:32:14.000Z"
+        },
+        {
           "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
           "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-02T21:41:44.000Z"
-        },
-        {
-          "title": "Confusion as hundreds feared dead in boat incident off Mauritania",
-          "link": "https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-02T20:42:41.000Z"
-        },
-        {
-          "title": "Second Epstein transparency bill heads to Trump after a unanimous Senate vote",
-          "link": "https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress",
-          "source": "NPR",
-          "published": "2026-12-02T19:11:42.000Z"
+          "published": "2026-12-02T22:23:32.000Z"
         }
       ]
     },
@@ -30,6 +30,12 @@
       "key": "business",
       "name": "Business",
       "items": [
+        {
+          "title": "What’s at stake as Nvidia CEO Jensen Huang faces public Senate grilling",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=fd0c49e9-28e2-479c-ae5e-67715eb6c5f0&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-02T23:16:55.000Z"
+        },
         {
           "title": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
           "link": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
@@ -41,12 +47,6 @@
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=73831bcb-4a9c-4fbd-97c5-b7f161a449f1&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-02T22:00:54.000Z"
-        },
-        {
-          "title": "Salesforce’s stock sinks as earnings stoke Wall Street’s fears about AI growth",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e12f7304-73c5-4f99-899d-dc9a078a42f9&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-02T21:37:53.000Z"
         }
       ]
     },
@@ -54,6 +54,12 @@
       "key": "tech",
       "name": "Tech",
       "items": [
+        {
+          "title": "The iPhone Duo might have more hinge issues",
+          "link": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs",
+          "source": "The Verge",
+          "published": "2026-12-02T23:04:30.000Z"
+        },
         {
           "title": "Google Meet’s new ‘Capturing’ badge shows a call is being recorded",
           "link": "https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed",
@@ -65,12 +71,6 @@
           "link": "https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/",
           "source": "Ars Technica",
           "published": "2026-12-02T21:59:12.000Z"
-        },
-        {
-          "title": "Independent testing shows Army detonation didn’t spread lead through Iowa",
-          "link": "https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation/",
-          "source": "Ars Technica",
-          "published": "2026-12-02T21:41:40.000Z"
         }
       ]
     }
