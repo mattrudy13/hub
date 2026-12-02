@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T16:20:55.511Z",
+  "updated": "2026-12-02T17:20:47.111Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
-          "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+          "title": "Rubio warns Ukraine war risks spreading into other countries",
+          "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-02T16:12:07.000Z"
+          "published": "2026-12-02T17:18:34.000Z"
         },
         {
-          "title": "Two children and police officer killed by man in New Jersey",
-          "link": "https://www.bbc.co.uk/news/articles/c8qlqkpr4n0wo?at_medium=RSS&at_campaign=rss",
+          "title": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
+          "link": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-02T16:11:27.000Z"
+          "published": "2026-12-02T17:17:36.000Z"
         },
         {
-          "title": "Photos: A deluge of rain triggers flooding and mudslides in Southern California",
-          "link": "https://www.npr.org/sections/the-picture-show/2026/12/02/nx-s1-6061788/photos-southern-california-storm",
+          "title": "'The Havana Syndrome' authors detail mysterious attacks on U.S. diplomats and spies",
+          "link": "https://www.npr.org/2026/12/02/nx-s1-6054029/the-havana-syndrome-authors-detail-mysterious-attacks-on-u-s-diplomats-and-spies",
           "source": "NPR",
-          "published": "2026-12-02T16:07:21.000Z"
+          "published": "2026-12-02T17:16:12.000Z"
         }
       ]
     },
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
+          "title": "Frustrated over Huang’s evasiveness, lawmakers question Nvidia’s top lawyer",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=121380d7-3a63-4608-869e-fac4c49316fa&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-02T16:51:32.000Z"
+        },
+        {
           "title": "Berkshire Hathaway’s stock falls. Buffett thought it would rise after his death.",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=25a21c98-b362-4995-8d1d-c96c544d31f5&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-02T15:31:32.000Z"
-        },
-        {
-          "title": "Nasdaq opens lower; Dow and S&P 500 set to continue to rally",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a11b2abf-d038-4e36-bfe6-dde3dace6ac0&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-02T14:31:22.000Z"
         },
         {
           "title": "Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet",
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Building nanowires that conduct better as they get thinner",
+          "link": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/",
+          "source": "Ars Technica",
+          "published": "2026-12-02T17:05:18.000Z"
+        },
+        {
+          "title": "Amazon agrees to stop dumping hazardous waste in California, pay $20M in fines",
+          "link": "https://arstechnica.com/tech-policy/2026/12/amazon-to-pay-20m-to-settle-california-fight-over-hazardous-waste-dumping/",
+          "source": "Ars Technica",
+          "published": "2026-12-02T16:32:33.000Z"
+        },
+        {
           "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
           "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
           "source": "The Verge",
           "published": "2026-12-02T16:00:00.000Z"
-        },
-        {
-          "title": "The latest iPads deals have erased their price increases",
-          "link": "https://www.theverge.com/gadgets/1048676/ipad-pro-air-mini-deal-sale-apple",
-          "source": "The Verge",
-          "published": "2026-12-02T15:55:28.000Z"
-        },
-        {
-          "title": "Professor says West Point fired him for challenging climate science censorship",
-          "link": "https://arstechnica.com/tech-policy/2026/12/professor-says-west-point-fired-him-for-challenging-climate-science-censorship/",
-          "source": "Ars Technica",
-          "published": "2026-12-02T14:01:21.000Z"
         }
       ]
     }
