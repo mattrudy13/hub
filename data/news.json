@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T17:35:50.802Z",
+  "updated": "2026-12-02T18:20:47.101Z",
   "failed": [],
   "sections": [
     {
@@ -7,16 +7,16 @@
       "name": "US & World",
       "items": [
         {
+          "title": "Trump condemns decision to strip John Wayne's name from California airport",
+          "link": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-02T17:59:24.000Z"
+        },
+        {
           "title": "Rubio warns Ukraine war risks spreading into other countries",
           "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-02T17:18:34.000Z"
-        },
-        {
-          "title": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
-          "link": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-02T17:17:36.000Z"
+          "published": "2026-12-02T17:43:20.000Z"
         },
         {
           "title": "'The Havana Syndrome' authors detail mysterious attacks on U.S. diplomats and spies",
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Want to do your own peptide research? There’s a data problem",
+          "link": "https://www.theverge.com/column/1048823/optimizer-gray-market-peptide-data-gap",
+          "source": "The Verge",
+          "published": "2026-12-02T18:00:00.000Z"
+        },
+        {
+          "title": "Twitch’s CEO is stepping down",
+          "link": "https://www.theverge.com/tech/1048855/twitch-ceo-dan-clancy-stepping-down",
+          "source": "The Verge",
+          "published": "2026-12-02T17:47:21.000Z"
+        },
+        {
           "title": "How new materials can beat copper for internal chip wiring",
           "link": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/",
           "source": "Ars Technica",
           "published": "2026-12-02T17:05:18.000Z"
-        },
-        {
-          "title": "Amazon agrees to stop dumping hazardous waste in California, pay $20M in fines",
-          "link": "https://arstechnica.com/tech-policy/2026/12/amazon-to-pay-20m-to-settle-california-fight-over-hazardous-waste-dumping/",
-          "source": "Ars Technica",
-          "published": "2026-12-02T16:32:33.000Z"
-        },
-        {
-          "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
-          "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-          "source": "The Verge",
-          "published": "2026-12-02T16:00:00.000Z"
         }
       ]
     }
