@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T18:20:47.101Z",
+  "updated": "2026-12-02T19:20:51.939Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
+          "title": "Second Epstein transparency bill heads to Trump after a unanimous Senate vote",
+          "link": "https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress",
+          "source": "NPR",
+          "published": "2026-12-02T19:11:42.000Z"
+        },
+        {
+          "title": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
+          "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-02T19:01:39.000Z"
+        },
+        {
           "title": "Trump condemns decision to strip John Wayne's name from California airport",
           "link": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-02T17:59:24.000Z"
-        },
-        {
-          "title": "Rubio warns Ukraine war risks spreading into other countries",
-          "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-02T17:43:20.000Z"
-        },
-        {
-          "title": "'The Havana Syndrome' authors detail mysterious attacks on U.S. diplomats and spies",
-          "link": "https://www.npr.org/2026/12/02/nx-s1-6054029/the-havana-syndrome-authors-detail-mysterious-attacks-on-u-s-diplomats-and-spies",
-          "source": "NPR",
-          "published": "2026-12-02T17:16:12.000Z"
         }
       ]
     },
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
-          "title": "Mortgage rates blamed as jeweler laments slowdown in engagement-ring sales",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=06d8c531-cdaf-4c1a-9b08-ed6e02f70492&mod=mw_rss_bulletins",
+          "title": "Jensen Huang makes surprise appearance at Nvidia panel in display of confidence",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=60e744ba-0835-4a32-ba9a-3f0d10f804c6&mod=mw_rss_bulletins",
           "source": "MarketWatch",
-          "published": "2026-12-02T17:26:45.000Z"
-        },
-        {
-          "title": "Frustrated over Huang’s evasiveness, lawmakers question Nvidia’s top lawyer",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=121380d7-3a63-4608-869e-fac4c49316fa&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-02T16:51:32.000Z"
+          "published": "2026-12-02T19:17:10.000Z"
         },
         {
           "title": "Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet",
           "link": "https://www.cnbc.com/2026/12/02/allegiant-air-amazon-leo-wifi.html",
           "source": "CNBC",
-          "published": "2026-12-02T06:00:01.000Z"
+          "published": "2026-12-02T19:07:17.000Z"
+        },
+        {
+          "title": "Transportation stocks are having a banner year. These 11 stocks get high marks.",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f185a30a-b6e6-4e84-bb00-4a24357c0965&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-02T18:55:10.000Z"
         }
       ]
     },
@@ -55,16 +55,16 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Want to do your own peptide research? There’s a data problem",
-          "link": "https://www.theverge.com/column/1048823/optimizer-gray-market-peptide-data-gap",
+          "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+          "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
           "source": "The Verge",
-          "published": "2026-12-02T18:00:00.000Z"
+          "published": "2026-12-02T19:01:43.000Z"
         },
         {
-          "title": "Twitch’s CEO is stepping down",
-          "link": "https://www.theverge.com/tech/1048855/twitch-ceo-dan-clancy-stepping-down",
+          "title": "Xbox is cracking down on achievement stacking",
+          "link": "https://www.theverge.com/games/1048934/xbox-achievement-stacking-playtest-review",
           "source": "The Verge",
-          "published": "2026-12-02T17:47:21.000Z"
+          "published": "2026-12-02T19:00:00.000Z"
         },
         {
           "title": "How new materials can beat copper for internal chip wiring",
