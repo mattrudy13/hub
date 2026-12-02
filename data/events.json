@@ -1,29 +1,15 @@
 {
-  "updated": "2026-12-01T23:20:55.085Z",
-  "from": "2026-12-01T23:20:54Z",
-  "to": "2026-12-15T23:20:54Z",
+  "updated": "2026-12-02T00:20:47.358Z",
+  "from": "2026-12-02T00:20:46Z",
+  "to": "2026-12-16T00:20:46Z",
   "radiusMiles": 25,
   "events": [
-    {
-      "id": "Z7r9jZ1AA7d8z",
-      "name": "Old Dominion Monarchs Mens Basketball vs. Drexel Dragons Mens Basketball",
-      "date": "2026-12-01",
-      "time": "19:00",
-      "status": "onsale",
-      "kind": "Sports",
-      "genre": "Basketball",
-      "venue": "Chartway Arena at Ted Constant Convocation Center",
-      "city": "Norfolk",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7d8z",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/c/8d5/f95bdd17-1d94-4e98-9295-641e4db558d5_105621_RETINA_PORTRAIT_16_9.jpg"
-    },
     {
       "id": "vv1AvZkfgGkdbVFwl",
       "name": "BayPort Credit Union Holiday Trail of Lights",
       "date": "2026-12-01",
       "time": null,
-      "status": "onsale",
+      "status": "offsale",
       "kind": "Other",
       "genre": "Holiday",
       "venue": "Virginia Aquarium",
@@ -913,6 +899,34 @@
       "url": "https://www.ticketmaster.com/bayport-credit-union-holiday-trail-of-virginia-beach-virginia-12-14-2026/event/01006536940EADA0",
       "priceMin": null,
       "image": "https://s1.ticketm.net/dam/a/cfd/a9f98386-edad-4051-94f7-f1d811ea1cfd_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "Z7r9jZ1AA7-1a",
+      "name": "Old Dominion Monarchs Womens Basketball vs. Virginia Union Panthers Womens Basketball",
+      "date": "2026-12-15",
+      "time": "18:30",
+      "status": "onsale",
+      "kind": "Sports",
+      "genre": "Miscellaneous",
+      "venue": "Chartway Arena at Ted Constant Convocation Center",
+      "city": "Norfolk",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7-1a",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/c/093/c74cfd95-af21-4e64-9f85-47677b951093_105651_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "vvG17Z_2wtjPCb",
+      "name": "The Nutcracker: Symphony Of Lights",
+      "date": "2026-12-15",
+      "time": "19:00",
+      "status": "onsale",
+      "kind": "Arts",
+      "genre": "Dance",
+      "venue": "Attucks Theatre",
+      "city": "Norfolk",
+      "url": "https://www.ticketmaster.com/the-nutcracker-symphony-of-lights-norfolk-virginia-12-15-2026/event/010064FCA9725398",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/a/d68/5db5128e-deed-4f6e-83af-999673807d68_RETINA_PORTRAIT_16_9.jpg"
     }
   ]
 }

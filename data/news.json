@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T23:20:49.836Z",
+  "updated": "2026-12-02T00:20:45.251Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "House sends sweeping permitting bill that's split environmentalists to Trump's desk",
-          "link": "https://www.npr.org/2026/12/01/nx-s1-6060144/house-permitting-reform-bill-baaja",
+          "title": "FAA head details causes behind November national ground stop",
+          "link": "https://www.npr.org/2026/12/01/nx-s1-6060121/faa-administrator-bedford-house-committee-air-traffic-control",
           "source": "NPR",
-          "published": "2026-12-01T23:06:41.000Z"
+          "published": "2026-12-02T00:05:37.000Z"
+        },
+        {
+          "title": "Supreme Court justices seem split over fine for a beer-carrying plane in Alaska",
+          "link": "https://www.npr.org/2026/12/01/nx-s1-6060224/supreme-court-alaska-beer-plane-fine",
+          "source": "NPR",
+          "published": "2026-12-01T23:33:52.000Z"
         },
         {
           "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
           "link": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-01T22:32:29.000Z"
-        },
-        {
-          "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-          "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-01T21:10:26.000Z"
         }
       ]
     },
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
+          "title": "Warren Buffett, legendary investor and former chairman of Berkshire, dies at 96",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c7b91474-6bcd-4d64-815f-18b956602ba8&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-01T23:54:22.000Z"
+        },
+        {
           "title": "Treasury yields, oil prices are surging: Is that finally good news for economy?",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f20532d7-7a5f-4319-833f-e7f12a2844b4&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-01T22:37:14.000Z"
-        },
-        {
-          "title": "Trump reportedly wants U.S. stake in Nvidia. Here’s how past bets have paid off.",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=4fb5fe09-5c87-49e1-ad41-1dcddaf4ff3f&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-01T22:18:05.000Z"
         },
         {
           "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
