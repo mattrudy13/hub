@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T12:20:54.089Z",
+  "updated": "2026-12-02T13:20:46.829Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Why a campaign for children to pray at dawn is dividing Algeria",
-          "link": "https://www.bbc.co.uk/news/articles/cq8j4w3xn3k2o?at_medium=RSS&at_campaign=rss",
+          "title": "Where will Warren Buffett's billions go?",
+          "link": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-02T12:19:47.000Z"
+          "published": "2026-12-02T13:11:25.000Z"
         },
         {
-          "title": "Takeaways from Nvidia CEO's closed-door questioning. And, remembering Warren Buffett",
-          "link": "https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader",
+          "title": "A bigger Parliament, redrawn districts: What Modi's plan could mean for India",
+          "link": "https://www.npr.org/2026/12/02/g-s1-156571/a-bigger-parliament-redrawn-districts-what-modis-plan-could-mean-for-india",
           "source": "NPR",
-          "published": "2026-12-02T12:06:30.000Z"
+          "published": "2026-12-02T12:59:13.000Z"
         },
         {
-          "title": "Several injured in fire at Central African Republic facility housing US-deported migrants",
-          "link": "https://www.bbc.co.uk/news/articles/cme8766k31l5o?at_medium=RSS&at_campaign=rss",
+          "title": "California officials vote to strip John Wayne's name from airport",
+          "link": "https://www.bbc.co.uk/news/articles/cqe85ngn8g7mo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-02T11:26:40.000Z"
+          "published": "2026-12-02T12:26:33.000Z"
         }
       ]
     },
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
+          "title": "Even a government watchdog is worried about private-equity risks to your 401(k)",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d1c3d0a5-4db4-4170-930d-2e3266d0e4fe&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-02T12:57:09.000Z"
+        },
+        {
+          "title": "Economic calendar: ADP employment report gives clues to the U.S. job market",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=0ce40395-d8d6-4308-b55d-60e304af1525&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-02T12:19:11.000Z"
+        },
+        {
           "title": "Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet",
           "link": "https://www.cnbc.com/2026/12/02/allegiant-air-amazon-leo-wifi.html",
           "source": "CNBC",
           "published": "2026-12-02T06:00:01.000Z"
-        },
-        {
-          "title": "Don’t cross this Medicare income threshold: It can cost you thousands of dollars",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=aa7ee21f-cd71-4bed-9823-14f50ac10719&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-02T01:09:28.000Z"
-        },
-        {
-          "title": "Warren Buffett, legendary investor and former chairman of Berkshire, dies at 96",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c7b91474-6bcd-4d64-815f-18b956602ba8&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-01T23:54:22.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "The quick guide for protecting yourself against measles now that it's back",
-          "link": "https://arstechnica.com/health/2026/12/the-quick-guide-for-protecting-yourself-against-measles-now-that-its-back/",
+          "title": "You can now hail a robotaxi through Uber in Las Vegas",
+          "link": "https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/",
           "source": "Ars Technica",
-          "published": "2026-12-02T12:00:02.000Z"
+          "published": "2026-12-02T13:00:22.000Z"
         },
         {
-          "title": "Will Congress hunt Jensen Huang for sport?",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
+          "title": "Lego will soon let you buy a single Smart Brick for $30",
+          "link": "https://www.theverge.com/gadgets/1048578/lego-smart-brick-standalone-all-in-one-activator",
           "source": "The Verge",
-          "published": "2026-12-02T12:00:00.000Z"
+          "published": "2026-12-02T12:44:16.000Z"
         },
         {
-          "title": "Fujifilm’s new X-T6 has an upgraded sensor with white pixels that improve autofocus",
-          "link": "https://www.theverge.com/tech/1048338/fujifilm-xt6-mirrorless-camera-price-specs-features-white-pixel-sensor",
+          "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+          "link": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
           "source": "The Verge",
-          "published": "2026-12-02T10:00:00.000Z"
+          "published": "2026-12-02T12:27:57.000Z"
         }
       ]
     }
