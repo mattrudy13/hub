@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T20:20:47.030Z",
+  "updated": "2026-12-02T21:20:49.261Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
+          "title": "German embassy in Kyiv damaged as 24 killed in Russian attacks across Ukraine, officials say",
+          "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-02T21:09:42.000Z"
+        },
+        {
+          "title": "Confusion as hundreds feared dead in boat incident off Mauritania",
+          "link": "https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-02T20:42:41.000Z"
+        },
+        {
           "title": "Second Epstein transparency bill heads to Trump after a unanimous Senate vote",
           "link": "https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress",
           "source": "NPR",
           "published": "2026-12-02T19:11:42.000Z"
-        },
-        {
-          "title": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
-          "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-02T19:01:39.000Z"
-        },
-        {
-          "title": "Trump condemns decision to strip John Wayne's name from California airport",
-          "link": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-02T17:59:24.000Z"
         }
       ]
     },
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
-          "title": "Could Berkshire finally offer a dividend following Warren Buffett’s death?",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c49f32b8-36b0-4ba9-a650-6c9c72ca9fa3&mod=mw_rss_bulletins",
+          "title": "Dow logs 7th straight gain, longest win streak in over a year; tech stocks lag",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=571a18a0-0754-4bf9-931c-146f16fcefb3&mod=mw_rss_bulletins",
           "source": "MarketWatch",
-          "published": "2026-12-02T20:13:27.000Z"
+          "published": "2026-12-02T21:06:33.000Z"
         },
         {
-          "title": "Jensen Huang makes surprise appearance at Nvidia panel in display of confidence",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=60e744ba-0835-4a32-ba9a-3f0d10f804c6&mod=mw_rss_bulletins",
+          "title": "What’s at stake as Nvidia CEO Jensen Huang faces public Senate grilling Thursday",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=7bcccfbc-4f67-42a4-977b-fb3fa1aa9c54&mod=mw_rss_bulletins",
           "source": "MarketWatch",
-          "published": "2026-12-02T19:17:10.000Z"
+          "published": "2026-12-02T20:39:29.000Z"
         },
         {
           "title": "Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet",
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Cricut’s Joy 2 is $60 off and comes with enough supplies for 150 projects",
+          "link": "https://www.theverge.com/gadgets/1048894/cricut-joy-2-bundle-cyber-monday-2026-deal-sale",
+          "source": "The Verge",
+          "published": "2026-12-02T21:00:00.000Z"
+        },
+        {
+          "title": "Court forces Kalshi to stop offering underage sports gambling in New York",
+          "link": "https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/",
+          "source": "Ars Technica",
+          "published": "2026-12-02T20:35:19.000Z"
+        },
+        {
           "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
           "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
           "source": "Ars Technica",
           "published": "2026-12-02T19:21:36.000Z"
-        },
-        {
-          "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-          "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-          "source": "The Verge",
-          "published": "2026-12-02T19:01:43.000Z"
-        },
-        {
-          "title": "Xbox is cracking down on achievement stacking",
-          "link": "https://www.theverge.com/games/1048934/xbox-achievement-stacking-playtest-review",
-          "source": "The Verge",
-          "published": "2026-12-02T19:00:00.000Z"
         }
       ]
     }
