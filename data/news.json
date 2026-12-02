@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T17:20:47.111Z",
+  "updated": "2026-12-02T17:35:50.802Z",
   "failed": [],
   "sections": [
     {
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
+          "title": "Mortgage rates blamed as jeweler laments slowdown in engagement-ring sales",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=06d8c531-cdaf-4c1a-9b08-ed6e02f70492&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-02T17:26:45.000Z"
+        },
+        {
           "title": "Frustrated over Huang’s evasiveness, lawmakers question Nvidia’s top lawyer",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=121380d7-3a63-4608-869e-fac4c49316fa&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-02T16:51:32.000Z"
-        },
-        {
-          "title": "Berkshire Hathaway’s stock falls. Buffett thought it would rise after his death.",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=25a21c98-b362-4995-8d1d-c96c544d31f5&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-02T15:31:32.000Z"
         },
         {
           "title": "Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet",
@@ -55,7 +55,7 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Building nanowires that conduct better as they get thinner",
+          "title": "How new materials can beat copper for internal chip wiring",
           "link": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/",
           "source": "Ars Technica",
           "published": "2026-12-02T17:05:18.000Z"
