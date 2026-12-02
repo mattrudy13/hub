@@ -1,11 +1,55 @@
 {
-  "updated": "2026-12-02T01:20:57.441Z",
+  "updated": "2026-12-02T02:20:47.893Z",
   "minLine": 7,
   "days": [
     "2026-11-30",
     "2026-12-01"
   ],
   "upsets": [
+    {
+      "league": "cbb",
+      "date": "2026-12-01",
+      "id": "401920978",
+      "line": 11.5,
+      "details": "UTC -11.5",
+      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920978/alabama-am-chattanooga",
+      "winner": {
+        "id": "2010",
+        "name": "Alabama A&M",
+        "abbr": "AAMU",
+        "rank": null,
+        "score": 85
+      },
+      "loser": {
+        "id": "236",
+        "name": "Chattanooga",
+        "abbr": "UTC",
+        "rank": null,
+        "score": 74
+      }
+    },
+    {
+      "league": "cbb",
+      "date": "2026-12-01",
+      "id": "401918962",
+      "line": 8.5,
+      "details": "NCSU -8.5",
+      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401918962/south-carolina-nc-state",
+      "winner": {
+        "id": "2579",
+        "name": "South Carolina",
+        "abbr": "SC",
+        "rank": null,
+        "score": 72
+      },
+      "loser": {
+        "id": "152",
+        "name": "NC State",
+        "abbr": "NCSU",
+        "rank": null,
+        "score": 68
+      }
+    },
     {
       "league": "cbb",
       "date": "2026-11-30",
@@ -24,6 +68,28 @@
         "id": "2623",
         "name": "Missouri St",
         "abbr": "MOST",
+        "rank": null,
+        "score": 61
+      }
+    },
+    {
+      "league": "cbb",
+      "date": "2026-12-01",
+      "id": "401909710",
+      "line": 7.5,
+      "details": "MIZ -7.5",
+      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401909710/pitt-missouri",
+      "winner": {
+        "id": "221",
+        "name": "Pitt",
+        "abbr": "PITT",
+        "rank": 25,
+        "score": 74
+      },
+      "loser": {
+        "id": "142",
+        "name": "Missouri",
+        "abbr": "MIZ",
         "rank": null,
         "score": 61
       }
@@ -406,8 +472,8 @@
     "cbb:401917554": {
       "date": "2026-12-01",
       "fav": "2608",
-      "line": 22.5,
-      "details": "SMC -22.5"
+      "line": 23.5,
+      "details": "SMC -23.5"
     },
     "cbb:401921875": {
       "date": "2026-12-01",
@@ -418,8 +484,8 @@
     "cbb:401917553": {
       "date": "2026-12-01",
       "fav": "2547",
-      "line": 20.5,
-      "details": "SEA -20.5"
+      "line": 21.5,
+      "details": "SEA -21.5"
     },
     "cbb:401911243": {
       "date": "2026-12-01",
@@ -448,6 +514,31 @@
       "line": null
     },
     "cbb:401929440": {
+      "date": "2026-12-01",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401927354": {
+      "date": "2026-12-01",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401926107": {
+      "date": "2026-12-01",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401921187": {
+      "date": "2026-12-01",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401918457": {
+      "date": "2026-12-01",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401925081": {
       "date": "2026-12-01",
       "fav": null,
       "line": null
