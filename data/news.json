@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T11:20:46.388Z",
+  "updated": "2026-12-03T12:20:47.714Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
-          "link": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-03T11:04:20.000Z"
-        },
-        {
-          "title": "Tech companies issue urgent call for advanced security over AI threat",
-          "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-03T10:52:23.000Z"
-        },
-        {
-          "title": "Nvidia's Huang to tell Senate he 'did not see clearly' China's geopolitical risks",
-          "link": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
+          "title": "Ready to find a new life purpose? Here's a tool to map your next chapter",
+          "link": "https://www.npr.org/2026/12/03/nx-s1-5996690/life-purpose-find-goals-midlife",
           "source": "NPR",
-          "published": "2026-12-03T10:00:00.000Z"
+          "published": "2026-12-03T12:01:00.000Z"
+        },
+        {
+          "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+          "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-03T11:58:48.000Z"
+        },
+        {
+          "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
+          "link": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-03T11:58:17.000Z"
         }
       ]
     },
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
+          "title": "Gold, silver advance as investors seek crypto alternative: live updates",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=07fb44fe-6158-4676-ac22-92a95c81e076&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-03T11:28:11.000Z"
+        },
+        {
           "title": "Cybersecurity stocks jump, crypto tumbles on encryption concerns",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=8a6b1df7-cdb3-46d5-9cfe-715d9be910ec&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-03T11:11:32.000Z"
-        },
-        {
-          "title": "Social Security’s new name for age 62 comes with a warning",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=fef3c7eb-8653-4f2d-b665-f2875de34f2a&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-03T00:45:23.000Z"
         },
         {
           "title": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
+          "title": "AMD gives Ryzen 8000 lineup a second run with 7 new variants",
+          "link": "https://arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants/",
+          "source": "Ars Technica",
+          "published": "2026-12-03T12:15:38.000Z"
+        },
+        {
+          "title": "2026 showed that Windows cannot be Xbox",
+          "link": "https://www.theverge.com/games/1048947/windows-is-not-future-of-xbox-editorial-2026-helix-ally",
+          "source": "The Verge",
+          "published": "2026-12-03T12:00:00.000Z"
+        },
+        {
           "title": "Amazon just broke its own record for the largest launch contract in history",
           "link": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/",
           "source": "Ars Technica",
           "published": "2026-12-03T10:31:08.000Z"
-        },
-        {
-          "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
-          "source": "The Verge",
-          "published": "2026-12-03T10:28:30.000Z"
-        },
-        {
-          "title": "Nvidia’s head lawyer just made Jensen Huang look even worse",
-          "link": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
-          "source": "The Verge",
-          "published": "2026-12-03T02:27:25.000Z"
         }
       ]
     }
