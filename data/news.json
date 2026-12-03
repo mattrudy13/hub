@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-03T20:20:45.321Z",
+  "updated": "2026-12-03T21:20:47.373Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+          "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-03T21:15:15.000Z"
+        },
         {
           "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
           "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
@@ -17,12 +23,6 @@
           "link": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
           "source": "NPR",
           "published": "2026-12-03T19:17:02.000Z"
-        },
-        {
-          "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-          "link": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-03T19:10:57.000Z"
         }
       ]
     },
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
-          "title": "As volatility around AI rises, here’s how exposed the S&P 500 really is",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=48a1561b-d8d8-44d5-81b5-730c030af4cd&mod=mw_rss_bulletins",
+          "title": "Dow snaps 7-day win streak, Nasdaq and S&P 500 end higher",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=668040fd-23bd-40b3-8fb7-34ce7d91266c&mod=mw_rss_bulletins",
           "source": "MarketWatch",
-          "published": "2026-12-03T20:04:53.000Z"
+          "published": "2026-12-03T21:07:33.000Z"
         },
         {
-          "title": "Why Big Tech’s encryption warning sent bitcoin down over 10%",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f2ae0aad-07bc-48d3-8277-50abc34d8562&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-03T19:25:19.000Z"
-        },
-        {
-          "title": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
-          "link": "https://www.cnbc.com/2026/12/03/toyota-rav4-sales-2027.html",
+          "title": "Robot soldier startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+          "link": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
           "source": "CNBC",
-          "published": "2026-12-03T17:12:30.000Z"
+          "published": "2026-12-03T21:03:24.000Z"
+        },
+        {
+          "title": "Should you worry about AI cracking the encryption on your bank account?",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=7cf4f4b7-5009-4535-bfbe-1dec44a82aa3&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-03T20:41:28.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Sony is selling preorders for refurbished PS5s — this is where we’re at",
-          "link": "https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders",
+          "title": "Two intact royal tombs discovered in Guatemalan jungle",
+          "link": "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/",
+          "source": "Ars Technica",
+          "published": "2026-12-03T20:35:00.000Z"
+        },
+        {
+          "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
           "source": "The Verge",
-          "published": "2026-12-03T20:13:23.000Z"
+          "published": "2026-12-03T20:22:46.000Z"
         },
         {
-          "title": "Google gives Googlebook OS some much-needed attention in big December update",
-          "link": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+          "title": "The Apollo 11 memorabilia hiding in Rocky for 50 years",
+          "link": "https://arstechnica.com/space/2026/12/the-apollo-11-memorabilia-hiding-in-rocky-for-50-years/",
           "source": "Ars Technica",
-          "published": "2026-12-03T20:01:42.000Z"
-        },
-        {
-          "title": "Ukraine’s robot missions and Russian war casualties both reach record highs",
-          "link": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/",
-          "source": "Ars Technica",
-          "published": "2026-12-03T19:50:34.000Z"
+          "published": "2026-12-03T20:22:32.000Z"
         }
       ]
     }
