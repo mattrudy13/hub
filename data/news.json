@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-03T19:40:51.545Z",
+  "updated": "2026-12-03T20:20:45.321Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+          "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-03T20:08:37.000Z"
+        },
         {
           "title": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
           "link": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
@@ -17,12 +23,6 @@
           "link": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-03T19:10:57.000Z"
-        },
-        {
-          "title": "China seeks to regulate relationships between humans and robots",
-          "link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-03T18:53:03.000Z"
         }
       ]
     },
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
+          "title": "As volatility around AI rises, here’s how exposed the S&P 500 really is",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=48a1561b-d8d8-44d5-81b5-730c030af4cd&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-03T20:04:53.000Z"
+        },
+        {
           "title": "Why Big Tech’s encryption warning sent bitcoin down over 10%",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f2ae0aad-07bc-48d3-8277-50abc34d8562&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-03T19:25:19.000Z"
-        },
-        {
-          "title": "Dow and S&P 500 dip, Nasdaq pares gains as tech gains stall",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=da4f46da-8bac-43db-8883-6564fd35e855&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-03T18:55:33.000Z"
         },
         {
           "title": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
-          "link": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
-          "source": "Ars Technica",
-          "published": "2026-12-03T19:28:02.000Z"
-        },
-        {
-          "title": "Republican senator disrupts Ted Cruz attempt to stack FCC with Republicans",
-          "link": "https://arstechnica.com/tech-policy/2026/12/republican-senator-disrupts-ted-cruz-attempt-to-stack-fcc-with-republicans/",
-          "source": "Ars Technica",
-          "published": "2026-12-03T19:17:46.000Z"
-        },
-        {
-          "title": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
-          "link": "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale",
+          "title": "Sony is selling preorders for refurbished PS5s — this is where we’re at",
+          "link": "https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders",
           "source": "The Verge",
-          "published": "2026-12-03T18:42:42.000Z"
+          "published": "2026-12-03T20:13:23.000Z"
+        },
+        {
+          "title": "Google gives Googlebook OS some much-needed attention in big December update",
+          "link": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+          "source": "Ars Technica",
+          "published": "2026-12-03T20:01:42.000Z"
+        },
+        {
+          "title": "Ukraine’s robot missions and Russian war casualties both reach record highs",
+          "link": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/",
+          "source": "Ars Technica",
+          "published": "2026-12-03T19:50:34.000Z"
         }
       ]
     }
