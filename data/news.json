@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T02:20:48.077Z",
+  "updated": "2026-12-03T03:20:49.565Z",
   "failed": [],
   "sections": [
     {
@@ -55,6 +55,12 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Nvidia’s head lawyer just made Jensen Huang look even worse",
+          "link": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
+          "source": "The Verge",
+          "published": "2026-12-03T02:27:25.000Z"
+        },
+        {
           "title": "Here's what we know about China's recent test of a space weapon",
           "link": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
           "source": "Ars Technica",
@@ -65,12 +71,6 @@
           "link": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
           "source": "The Verge",
           "published": "2026-12-02T23:27:44.000Z"
-        },
-        {
-          "title": "The iPhone Duo might have more hinge issues",
-          "link": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs",
-          "source": "The Verge",
-          "published": "2026-12-02T23:04:30.000Z"
         }
       ]
     }

@@ -1,11 +1,33 @@
 {
-  "updated": "2026-12-03T02:20:48.832Z",
+  "updated": "2026-12-03T03:20:50.641Z",
   "minLine": 7,
   "days": [
     "2026-12-01",
     "2026-12-02"
   ],
   "upsets": [
+    {
+      "league": "cbb",
+      "date": "2026-12-02",
+      "id": "401920430",
+      "line": 13.5,
+      "details": "UVA -13.5",
+      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920430/kentucky-virginia",
+      "winner": {
+        "id": "96",
+        "name": "Kentucky",
+        "abbr": "UK",
+        "rank": null,
+        "score": 76
+      },
+      "loser": {
+        "id": "258",
+        "name": "Virginia",
+        "abbr": "UVA",
+        "rank": 2,
+        "score": 73
+      }
+    },
     {
       "league": "cbb",
       "date": "2026-12-02",
@@ -52,6 +74,28 @@
     },
     {
       "league": "cbb",
+      "date": "2026-12-02",
+      "id": "401920710",
+      "line": 9.5,
+      "details": "LIP -9.5",
+      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920710/unc-asheville-lipscomb",
+      "winner": {
+        "id": "2427",
+        "name": "UNC Asheville",
+        "abbr": "UNCA",
+        "rank": null,
+        "score": 75
+      },
+      "loser": {
+        "id": "288",
+        "name": "Lipscomb",
+        "abbr": "LIP",
+        "rank": null,
+        "score": 60
+      }
+    },
+    {
+      "league": "cbb",
       "date": "2026-12-01",
       "id": "401918962",
       "line": 8.5,
@@ -70,6 +114,28 @@
         "abbr": "NCSU",
         "rank": null,
         "score": 68
+      }
+    },
+    {
+      "league": "cbb",
+      "date": "2026-12-02",
+      "id": "401921878",
+      "line": 7.5,
+      "details": "NEB -7.5",
+      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921878/ohio-state-nebraska",
+      "winner": {
+        "id": "194",
+        "name": "Ohio State",
+        "abbr": "OSU",
+        "rank": null,
+        "score": 85
+      },
+      "loser": {
+        "id": "158",
+        "name": "Nebraska",
+        "abbr": "NEB",
+        "rank": 18,
+        "score": 75
       }
     },
     {
@@ -848,8 +914,8 @@
     "cbb:401921879": {
       "date": "2026-12-02",
       "fav": "30",
-      "line": 13.5,
-      "details": "USC -13.5"
+      "line": 14.5,
+      "details": "USC -14.5"
     },
     "cbb:401911396": {
       "date": "2026-12-02",
@@ -872,6 +938,16 @@
       "line": null
     },
     "cbb:401922242": {
+      "date": "2026-12-02",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401929367": {
+      "date": "2026-12-02",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401925867": {
       "date": "2026-12-02",
       "fav": null,
       "line": null
