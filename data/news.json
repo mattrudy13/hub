@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T14:20:46.671Z",
+  "updated": "2026-12-03T15:20:46.970Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Tech companies issue urgent call for advanced security over AI threat",
-          "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+          "title": "Norway ousts Nobel Peace Prize chair in rare move",
+          "link": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-03T13:58:02.000Z"
+          "published": "2026-12-03T15:17:53.000Z"
         },
         {
-          "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
-          "link": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss",
+          "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+          "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-03T13:56:25.000Z"
+          "published": "2026-12-03T15:10:27.000Z"
         },
         {
-          "title": "SCOTUS skeptical in gun case. And, Nolan Wells' parents discuss fight for answers",
-          "link": "https://www.npr.org/2026/12/03/g-s1-156758/up-first-newsletter-ar-15-scotus-faa-duffy-jensen-huang-nolan-wells",
+          "title": "India's parliament expansion draws scrutiny over gerrymandering, Modi gains",
+          "link": "https://www.npr.org/2026/12/03/g-s1-156762/indias-parliament-expansion-draws-scrutiny-over-gerrymandering-modi-gains",
           "source": "NPR",
-          "published": "2026-12-03T12:24:02.000Z"
+          "published": "2026-12-03T14:26:00.000Z"
         }
       ]
     },
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
-          "title": "November's jobs report could be key for the Fed's next interest-rate decision",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b238233f-d305-48cb-bd4f-13c2307f0f20&mod=mw_rss_bulletins",
+          "title": "Here's what to know as Jensen Huang testifies before the Senate: live updates",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=65d1e0bb-6a8a-49a2-bb54-d4754b9e93db&mod=mw_rss_bulletins",
           "source": "MarketWatch",
-          "published": "2026-12-03T13:57:29.000Z"
+          "published": "2026-12-03T14:59:52.000Z"
         },
         {
-          "title": "Economic calendar: latest data on manufacturing, services and layoffs",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f730c228-24b6-43ed-985a-d58726b46c8b&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-03T12:32:41.000Z"
-        },
-        {
-          "title": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
-          "link": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
+          "title": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
+          "link": "https://www.cnbc.com/2026/12/03/toyota-rav4-sales-2027.html",
           "source": "CNBC",
-          "published": "2026-12-03T00:39:07.000Z"
+          "published": "2026-12-03T14:33:59.000Z"
+        },
+        {
+          "title": "Dow, S&P 500 and Nasdaq open lower as crypto stocks sink amid encryption scare",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=3b224d7a-8221-4ad6-a3b0-3480ecbfc71e&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-03T14:30:49.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Cheaper, better, more efficient? Ford’s next hands-free assist.",
-          "link": "https://arstechnica.com/cars/2026/12/cheaper-better-more-efficient-fords-next-hands-free-assist/",
+          "title": "Metroid Prime 4: Beyond is over half off for Switch 2",
+          "link": "https://www.theverge.com/gadgets/1049312/metroid-prime-4-switch-2-controller-eufy-security-cam-deal-sale",
+          "source": "The Verge",
+          "published": "2026-12-03T15:17:48.000Z"
+        },
+        {
+          "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
+          "link": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+          "source": "The Verge",
+          "published": "2026-12-03T15:16:24.000Z"
+        },
+        {
+          "title": "Ford issues massive recall after exhaust leaks kill two",
+          "link": "https://arstechnica.com/cars/2026/12/ford-recalls-704000-light-trucks-after-two-deaths-from-carbon-monoxide/",
           "source": "Ars Technica",
-          "published": "2026-12-03T14:00:19.000Z"
-        },
-        {
-          "title": "Can Ford democratize hands-free driving?",
-          "link": "https://www.theverge.com/transportation/1048673/ford-fathom-latitude-ai-bluecruise-hands-free-driving",
-          "source": "The Verge",
-          "published": "2026-12-03T14:00:00.000Z"
-        },
-        {
-          "title": "Xgimi is introducing a laser engraver with a projector that previews your design",
-          "link": "https://www.theverge.com/tech/1048833/xgimi-makezen-laser-engraver-projector-diy",
-          "source": "The Verge",
-          "published": "2026-12-03T14:00:00.000Z"
+          "published": "2026-12-03T15:00:02.000Z"
         }
       ]
     }
