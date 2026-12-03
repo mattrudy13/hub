@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T22:20:53.841Z",
+  "updated": "2026-12-03T23:20:49.368Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Carney abandons 2030 climate target as his major projects bill advances",
-          "link": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
+          "title": "Grace Tame says Murdoch nephew's resignation after rape comments is 'vindication'",
+          "link": "https://www.bbc.co.uk/news/articles/cr15e0g0gwggo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-03T22:01:10.000Z"
+          "published": "2026-12-03T23:15:32.000Z"
+        },
+        {
+          "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+          "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-03T23:02:31.000Z"
         },
         {
           "title": "Supreme Court rules against parent challenging state vaccine laws on religious grounds",
           "link": "https://www.npr.org/2026/12/03/nx-s1-6051056/supreme-court-vaccines-maine-childs",
           "source": "NPR",
           "published": "2026-12-03T21:55:01.000Z"
-        },
-        {
-          "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-          "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-03T21:35:35.000Z"
         }
       ]
     },
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
+          "title": "YouTube to pay $415 million to air the Oscars in a multiyear deal",
+          "link": "https://www.cnbc.com/2026/12/03/youtube-oscars-rights-deal.html",
+          "source": "CNBC",
+          "published": "2026-12-03T23:08:47.000Z"
+        },
+        {
+          "title": "New calls for a Y2K-style tech overhaul to prevent an AI cybersecurity disaster",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2efda59d-972b-4040-bafd-e05074244140&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-03T22:48:59.000Z"
+        },
+        {
           "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
           "link": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
           "source": "CNBC",
-          "published": "2026-12-03T21:45:58.000Z"
-        },
-        {
-          "title": "Should you worry about AI cracking the encryption on your bank account?",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=22787459-62d2-4c35-ab6b-9493b6287213&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-03T21:36:59.000Z"
-        },
-        {
-          "title": "Congress is fired up, and Jensen Huang’s Washington problems are just beginning",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e0b3b8e7-c4b4-41b1-978e-b3b8f3884668&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-03T21:36:08.000Z"
+          "published": "2026-12-03T22:41:35.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "9 big moments from Jensen Huang’s hearing",
-          "link": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
+          "title": "Silicon Valley, is this your king?",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
           "source": "The Verge",
-          "published": "2026-12-03T21:47:18.000Z"
+          "published": "2026-12-03T23:15:00.000Z"
         },
         {
-          "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
-          "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+          "title": "Rumors of the encryption AI apocalypse keep coming",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+          "source": "The Verge",
+          "published": "2026-12-03T22:59:14.000Z"
+        },
+        {
+          "title": "The NSA's six steps to prepare for post-quantum cryptography",
+          "link": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
           "source": "Ars Technica",
-          "published": "2026-12-03T21:38:30.000Z"
-        },
-        {
-          "title": "Congress to Jensen: Seriously?",
-          "link": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing",
-          "source": "The Verge",
-          "published": "2026-12-03T21:36:56.000Z"
+          "published": "2026-12-03T22:46:16.000Z"
         }
       ]
     }
