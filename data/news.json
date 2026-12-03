@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T17:20:47.038Z",
+  "updated": "2026-12-03T18:20:56.436Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-          "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-03T16:49:43.000Z"
-        },
-        {
-          "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
-          "link": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-03T16:46:35.000Z"
-        },
-        {
-          "title": "Adrienne Kennedy, a trailblazing playwright, has died at 95",
-          "link": "https://www.npr.org/2026/12/03/1186267326/adrienne-kennedy-obit",
+          "title": "Under scrutiny, Smithsonian announces new director of African American museum",
+          "link": "https://www.npr.org/2026/12/03/nx-s1-6063558/smithsonian-african-american-museum",
           "source": "NPR",
-          "published": "2026-12-03T16:20:55.000Z"
+          "published": "2026-12-03T17:48:17.000Z"
+        },
+        {
+          "title": "Greetings from Bahrain, whose ancient fort stands as empires come and go",
+          "link": "https://www.npr.org/2026/12/03/nx-s1-6060476/bahrain-fort-qalat-al-bahrain",
+          "source": "NPR",
+          "published": "2026-12-03T17:34:54.000Z"
+        },
+        {
+          "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
+          "link": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-03T17:17:29.000Z"
         }
       ]
     },
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
+          "title": "Anthropic shares reach a new high as cybersecurity fears spike",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=59d4ef21-eec7-4d9c-9067-104b65e2429a&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-03T18:14:00.000Z"
+        },
+        {
+          "title": "Will home prices and mortgage rates fall in 2027? Here's what to expect.",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=262900d5-fd9a-4cf7-b613-4c4bb3fb4063&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-03T17:53:42.000Z"
+        },
+        {
           "title": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
           "link": "https://www.cnbc.com/2026/12/03/toyota-rav4-sales-2027.html",
           "source": "CNBC",
           "published": "2026-12-03T17:12:30.000Z"
-        },
-        {
-          "title": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
-          "link": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
-          "source": "CNBC",
-          "published": "2026-12-03T16:24:42.000Z"
-        },
-        {
-          "title": "Who would line up at 3:45 a.m. for the Jensen Huang hearing? These people.",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=66b27144-471c-4528-a810-93b8498d2158&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-03T15:54:00.000Z"
         }
       ]
     },
@@ -55,16 +55,16 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Xbox’s next Halo game is being built by Fortnite and Call of Duty veterans",
-          "link": "https://www.theverge.com/news/1049267/activision-next-halo-game-methodical-games-xbox",
+          "title": "Google tapped the studio behind Monument Valley for its new AI game-making tool",
+          "link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
           "source": "The Verge",
-          "published": "2026-12-03T17:05:00.000Z"
+          "published": "2026-12-03T18:00:00.000Z"
         },
         {
-          "title": "YouTube TV’s base plan now costs $89.99 per month after a price hike",
-          "link": "https://www.theverge.com/streaming/1049530/youtube-tv-price-increase",
+          "title": "My AI shopping agent failed me on Black Friday",
+          "link": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
           "source": "The Verge",
-          "published": "2026-12-03T16:45:45.000Z"
+          "published": "2026-12-03T17:42:52.000Z"
         },
         {
           "title": "Ford issues massive recall after exhaust leaks kill two",
