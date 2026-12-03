@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T13:20:51.011Z",
+  "updated": "2026-12-03T14:20:46.671Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-          "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+          "title": "Tech companies issue urgent call for advanced security over AI threat",
+          "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-03T12:24:39.000Z"
+          "published": "2026-12-03T13:58:02.000Z"
+        },
+        {
+          "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
+          "link": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-03T13:56:25.000Z"
         },
         {
           "title": "SCOTUS skeptical in gun case. And, Nolan Wells' parents discuss fight for answers",
           "link": "https://www.npr.org/2026/12/03/g-s1-156758/up-first-newsletter-ar-15-scotus-faa-duffy-jensen-huang-nolan-wells",
           "source": "NPR",
           "published": "2026-12-03T12:24:02.000Z"
-        },
-        {
-          "title": "Ready to find a new life purpose? Here's a tool to map your next chapter",
-          "link": "https://www.npr.org/2026/12/03/nx-s1-5996690/life-purpose-find-goals-midlife",
-          "source": "NPR",
-          "published": "2026-12-03T12:01:00.000Z"
         }
       ]
     },
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
+          "title": "November's jobs report could be key for the Fed's next interest-rate decision",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b238233f-d305-48cb-bd4f-13c2307f0f20&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-03T13:57:29.000Z"
+        },
+        {
           "title": "Economic calendar: latest data on manufacturing, services and layoffs",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f730c228-24b6-43ed-985a-d58726b46c8b&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-03T12:32:41.000Z"
-        },
-        {
-          "title": "Gold, silver advance as investors seek crypto alternative: live updates",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=07fb44fe-6158-4676-ac22-92a95c81e076&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-03T11:28:11.000Z"
         },
         {
           "title": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "AMD gives Ryzen 8000 lineup a second run with 7 new variants",
-          "link": "https://arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants/",
+          "title": "Cheaper, better, more efficient? Ford’s next hands-free assist.",
+          "link": "https://arstechnica.com/cars/2026/12/cheaper-better-more-efficient-fords-next-hands-free-assist/",
           "source": "Ars Technica",
-          "published": "2026-12-03T12:15:38.000Z"
+          "published": "2026-12-03T14:00:19.000Z"
         },
         {
-          "title": "2026 showed that Windows cannot be Xbox",
-          "link": "https://www.theverge.com/games/1048947/windows-is-not-future-of-xbox-editorial-2026-helix-ally",
+          "title": "Can Ford democratize hands-free driving?",
+          "link": "https://www.theverge.com/transportation/1048673/ford-fathom-latitude-ai-bluecruise-hands-free-driving",
           "source": "The Verge",
-          "published": "2026-12-03T12:00:00.000Z"
+          "published": "2026-12-03T14:00:00.000Z"
         },
         {
-          "title": "Amazon just broke its own record for the largest launch contract in history",
-          "link": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/",
-          "source": "Ars Technica",
-          "published": "2026-12-03T10:31:08.000Z"
+          "title": "Xgimi is introducing a laser engraver with a projector that previews your design",
+          "link": "https://www.theverge.com/tech/1048833/xgimi-makezen-laser-engraver-projector-diy",
+          "source": "The Verge",
+          "published": "2026-12-03T14:00:00.000Z"
         }
       ]
     }
