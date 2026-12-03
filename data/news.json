@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T00:20:49.125Z",
+  "updated": "2026-12-03T01:20:49.508Z",
   "failed": [],
   "sections": [
     {
@@ -13,16 +13,16 @@
           "published": "2026-12-03T00:15:42.000Z"
         },
         {
+          "title": "In Supreme Court gun case arguments, no slam dunk for either side",
+          "link": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois",
+          "source": "NPR",
+          "published": "2026-12-02T23:53:57.000Z"
+        },
+        {
           "title": "Rubio warns Ukraine war risks spreading into other countries",
           "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-02T23:41:16.000Z"
-        },
-        {
-          "title": "'No parent should have to fight this hard' says Nolan Wells' mother",
-          "link": "https://www.npr.org/2026/12/02/nx-s1-6060762/nolan-wells-parents-elmore-wonsley-christine-wonsley-death-congress-investigation",
-          "source": "NPR",
-          "published": "2026-12-02T22:32:14.000Z"
         }
       ]
     },
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
-          "title": "What’s at stake as Nvidia CEO Jensen Huang faces public Senate grilling",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=fd0c49e9-28e2-479c-ae5e-67715eb6c5f0&mod=mw_rss_bulletins",
+          "title": "Social Security’s new name for age 62 comes with a warning",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=fef3c7eb-8653-4f2d-b665-f2875de34f2a&mod=mw_rss_bulletins",
           "source": "MarketWatch",
-          "published": "2026-12-02T23:16:55.000Z"
+          "published": "2026-12-03T00:45:23.000Z"
         },
         {
           "title": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
           "link": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
           "source": "CNBC",
-          "published": "2026-12-02T22:18:49.000Z"
+          "published": "2026-12-03T00:39:07.000Z"
         },
         {
-          "title": "I found three magic beans to grow my finances. Warren Buffett would approve.",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=73831bcb-4a9c-4fbd-97c5-b7f161a449f1&mod=mw_rss_bulletins",
+          "title": "What’s at stake as Nvidia CEO Jensen Huang faces public Senate grilling",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=fd0c49e9-28e2-479c-ae5e-67715eb6c5f0&mod=mw_rss_bulletins",
           "source": "MarketWatch",
-          "published": "2026-12-02T22:00:54.000Z"
+          "published": "2026-12-02T23:16:55.000Z"
         }
       ]
     },
@@ -54,6 +54,12 @@
       "key": "tech",
       "name": "Tech",
       "items": [
+        {
+          "title": "Here's what we know about China's recent test of a space weapon",
+          "link": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
+          "source": "Ars Technica",
+          "published": "2026-12-03T00:54:35.000Z"
+        },
         {
           "title": "GameStop is auctioning off the ‘Game Informer Vault’",
           "link": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
@@ -65,12 +71,6 @@
           "link": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs",
           "source": "The Verge",
           "published": "2026-12-02T23:04:30.000Z"
-        },
-        {
-          "title": "Our 24 favorite Michael Caine performances",
-          "link": "https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/",
-          "source": "Ars Technica",
-          "published": "2026-12-02T21:59:12.000Z"
         }
       ]
     }
