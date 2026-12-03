@@ -1,11 +1,33 @@
 {
-  "updated": "2026-12-03T01:20:50.460Z",
+  "updated": "2026-12-03T02:20:48.832Z",
   "minLine": 7,
   "days": [
     "2026-12-01",
     "2026-12-02"
   ],
   "upsets": [
+    {
+      "league": "cbb",
+      "date": "2026-12-02",
+      "id": "401919203",
+      "line": 11.5,
+      "details": "PFW -11.5",
+      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401919203/detroit-mercy-purdue-fw",
+      "winner": {
+        "id": "2174",
+        "name": "Detroit Mercy",
+        "abbr": "DETM",
+        "rank": null,
+        "score": 65
+      },
+      "loser": {
+        "id": "2870",
+        "name": "Purdue FW",
+        "abbr": "PFW",
+        "rank": null,
+        "score": 58
+      }
+    },
     {
       "league": "cbb",
       "date": "2026-12-01",
@@ -820,8 +842,8 @@
     "cbb:401911460": {
       "date": "2026-12-02",
       "fav": "2440",
-      "line": 11.5,
-      "details": "NEV -11.5"
+      "line": 12.5,
+      "details": "NEV -12.5"
     },
     "cbb:401921879": {
       "date": "2026-12-02",
@@ -835,6 +857,21 @@
       "line": null
     },
     "cbb:401926208": {
+      "date": "2026-12-02",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401926839": {
+      "date": "2026-12-02",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401926758": {
+      "date": "2026-12-02",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401922242": {
       "date": "2026-12-02",
       "fav": null,
       "line": null
