@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T11:20:56.277Z",
+  "updated": "2026-12-03T11:20:49.748Z",
   "failed": [],
   "anchors": {
     "groceries": {
@@ -44,7 +44,8 @@
     "2025-Q2": 1189,
     "2025-Q3": 1246,
     "2025-Q4": 1282,
-    "2026-Q1": 1326
+    "2026-Q1": 1326,
+    "2026-Q2": 1244
   },
   "months": [
     {
@@ -931,8 +932,8 @@
     },
     {
       "month": "2026-04",
-      "payThrough": "2026-Q1",
-      "pay": 5463,
+      "payThrough": "2026-Q2",
+      "pay": 5523,
       "bills": {
         "rent": 1992,
         "groceries": 438,
@@ -941,12 +942,12 @@
         "gas": 174
       },
       "total": 2896,
-      "share": 53
+      "share": 52.4
     },
     {
       "month": "2026-05",
-      "payThrough": "2026-Q1",
-      "pay": 5463,
+      "payThrough": "2026-Q2",
+      "pay": 5523,
       "bills": {
         "rent": 2003,
         "groceries": 438,
@@ -955,12 +956,12 @@
         "gas": 186
       },
       "total": 2918,
-      "share": 53.4
+      "share": 52.8
     },
     {
       "month": "2026-06",
-      "payThrough": "2026-Q1",
-      "pay": 5463,
+      "payThrough": "2026-Q2",
+      "pay": 5523,
       "bills": {
         "rent": 2018,
         "groceries": 441,
@@ -969,12 +970,12 @@
         "gas": 167
       },
       "total": 2917,
-      "share": 53.4
+      "share": 52.8
     },
     {
       "month": "2026-07",
-      "payThrough": "2026-Q1",
-      "pay": 5463,
+      "payThrough": "2026-Q2",
+      "pay": 5523,
       "bills": {
         "rent": 2027,
         "groceries": 440,
@@ -983,12 +984,12 @@
         "gas": 167
       },
       "total": 2924,
-      "share": 53.5
+      "share": 52.9
     },
     {
       "month": "2026-08",
-      "payThrough": "2026-Q1",
-      "pay": 5463,
+      "payThrough": "2026-Q2",
+      "pay": 5523,
       "bills": {
         "rent": 2042,
         "groceries": 439,
@@ -997,12 +998,12 @@
         "gas": 170
       },
       "total": 2940,
-      "share": 53.8
+      "share": 53.2
     },
     {
       "month": "2026-09",
-      "payThrough": "2026-Q1",
-      "pay": 5463,
+      "payThrough": "2026-Q2",
+      "pay": 5523,
       "bills": {
         "rent": 2067,
         "groceries": 441,
@@ -1011,12 +1012,12 @@
         "gas": 183
       },
       "total": 2978,
-      "share": 54.5
+      "share": 53.9
     },
     {
       "month": "2026-10",
-      "payThrough": "2026-Q1",
-      "pay": 5463,
+      "payThrough": "2026-Q2",
+      "pay": 5523,
       "bills": {
         "rent": 2078,
         "groceries": 441,
@@ -1025,7 +1026,7 @@
         "gas": 175
       },
       "total": 2982,
-      "share": 54.6
+      "share": 54
     }
   ]
 }

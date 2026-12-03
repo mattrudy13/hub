@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T05:20:46.062Z",
+  "updated": "2026-12-03T11:20:46.388Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food",
-          "link": "https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food",
+          "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
+          "link": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-03T11:04:20.000Z"
+        },
+        {
+          "title": "Tech companies issue urgent call for advanced security over AI threat",
+          "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-03T10:52:23.000Z"
+        },
+        {
+          "title": "Nvidia's Huang to tell Senate he 'did not see clearly' China's geopolitical risks",
+          "link": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
           "source": "NPR",
-          "published": "2026-12-03T04:32:36.000Z"
-        },
-        {
-          "title": "Trump condemns decision to strip John Wayne's name from California airport",
-          "link": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-03T03:46:06.000Z"
-        },
-        {
-          "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
-          "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-03T00:15:42.000Z"
+          "published": "2026-12-03T10:00:00.000Z"
         }
       ]
     },
@@ -30,6 +30,12 @@
       "key": "business",
       "name": "Business",
       "items": [
+        {
+          "title": "Cybersecurity stocks jump, crypto tumbles on encryption concerns",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=8a6b1df7-cdb3-46d5-9cfe-715d9be910ec&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-03T11:11:32.000Z"
+        },
         {
           "title": "Social Security’s new name for age 62 comes with a warning",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=fef3c7eb-8653-4f2d-b665-f2875de34f2a&mod=mw_rss_bulletins",
@@ -41,12 +47,6 @@
           "link": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
           "source": "CNBC",
           "published": "2026-12-03T00:39:07.000Z"
-        },
-        {
-          "title": "What’s at stake as Nvidia CEO Jensen Huang faces public Senate grilling",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=fd0c49e9-28e2-479c-ae5e-67715eb6c5f0&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-02T23:16:55.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Amazon just broke its own record for the largest launch contract in history",
+          "link": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/",
+          "source": "Ars Technica",
+          "published": "2026-12-03T10:31:08.000Z"
+        },
+        {
+          "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+          "source": "The Verge",
+          "published": "2026-12-03T10:28:30.000Z"
+        },
+        {
           "title": "Nvidia’s head lawyer just made Jensen Huang look even worse",
           "link": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
           "source": "The Verge",
           "published": "2026-12-03T02:27:25.000Z"
-        },
-        {
-          "title": "Here's what we know about China's recent test of a space weapon",
-          "link": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
-          "source": "Ars Technica",
-          "published": "2026-12-03T00:54:35.000Z"
-        },
-        {
-          "title": "GameStop is auctioning off the ‘Game Informer Vault’",
-          "link": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
-          "source": "The Verge",
-          "published": "2026-12-02T23:27:44.000Z"
         }
       ]
     }
