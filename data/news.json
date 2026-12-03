@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T18:20:56.436Z",
+  "updated": "2026-12-03T19:20:46.352Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Under scrutiny, Smithsonian announces new director of African American museum",
-          "link": "https://www.npr.org/2026/12/03/nx-s1-6063558/smithsonian-african-american-museum",
+          "title": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
+          "link": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
           "source": "NPR",
-          "published": "2026-12-03T17:48:17.000Z"
+          "published": "2026-12-03T19:17:02.000Z"
         },
         {
-          "title": "Greetings from Bahrain, whose ancient fort stands as empires come and go",
-          "link": "https://www.npr.org/2026/12/03/nx-s1-6060476/bahrain-fort-qalat-al-bahrain",
-          "source": "NPR",
-          "published": "2026-12-03T17:34:54.000Z"
-        },
-        {
-          "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
-          "link": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
+          "title": "China seeks to regulate relationships between humans and robots",
+          "link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-03T17:17:29.000Z"
+          "published": "2026-12-03T18:53:03.000Z"
+        },
+        {
+          "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
+          "link": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-03T18:48:17.000Z"
         }
       ]
     },
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
+          "title": "Dow and S&P 500 dip, Nasdaq pares gains as tech gains stall",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=da4f46da-8bac-43db-8883-6564fd35e855&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-03T18:55:33.000Z"
+        },
+        {
           "title": "Anthropic shares reach a new high as cybersecurity fears spike",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=59d4ef21-eec7-4d9c-9067-104b65e2429a&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-03T18:14:00.000Z"
-        },
-        {
-          "title": "Will home prices and mortgage rates fall in 2027? Here's what to expect.",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=262900d5-fd9a-4cf7-b613-4c4bb3fb4063&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-03T17:53:42.000Z"
         },
         {
           "title": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Google tapped the studio behind Monument Valley for its new AI game-making tool",
-          "link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-          "source": "The Verge",
-          "published": "2026-12-03T18:00:00.000Z"
-        },
-        {
-          "title": "My AI shopping agent failed me on Black Friday",
-          "link": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
-          "source": "The Verge",
-          "published": "2026-12-03T17:42:52.000Z"
-        },
-        {
-          "title": "Ford issues massive recall after exhaust leaks kill two",
-          "link": "https://arstechnica.com/cars/2026/12/ford-recalls-704000-light-trucks-after-two-deaths-from-carbon-monoxide/",
+          "title": "Republican senator disrupts Ted Cruz attempt to stack FCC with Republicans",
+          "link": "https://arstechnica.com/tech-policy/2026/12/republican-senator-disrupts-ted-cruz-attempt-to-stack-fcc-with-republicans/",
           "source": "Ars Technica",
-          "published": "2026-12-03T15:00:02.000Z"
+          "published": "2026-12-03T19:17:46.000Z"
+        },
+        {
+          "title": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
+          "link": "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale",
+          "source": "The Verge",
+          "published": "2026-12-03T18:42:42.000Z"
+        },
+        {
+          "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+          "link": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+          "source": "Ars Technica",
+          "published": "2026-12-03T18:39:06.000Z"
         }
       ]
     }
