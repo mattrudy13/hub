@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T12:20:47.714Z",
+  "updated": "2026-12-03T13:20:51.011Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
+          "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+          "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-03T12:24:39.000Z"
+        },
+        {
+          "title": "SCOTUS skeptical in gun case. And, Nolan Wells' parents discuss fight for answers",
+          "link": "https://www.npr.org/2026/12/03/g-s1-156758/up-first-newsletter-ar-15-scotus-faa-duffy-jensen-huang-nolan-wells",
+          "source": "NPR",
+          "published": "2026-12-03T12:24:02.000Z"
+        },
+        {
           "title": "Ready to find a new life purpose? Here's a tool to map your next chapter",
           "link": "https://www.npr.org/2026/12/03/nx-s1-5996690/life-purpose-find-goals-midlife",
           "source": "NPR",
           "published": "2026-12-03T12:01:00.000Z"
-        },
-        {
-          "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-          "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-03T11:58:48.000Z"
-        },
-        {
-          "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
-          "link": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-03T11:58:17.000Z"
         }
       ]
     },
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
+          "title": "Economic calendar: latest data on manufacturing, services and layoffs",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f730c228-24b6-43ed-985a-d58726b46c8b&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-03T12:32:41.000Z"
+        },
+        {
           "title": "Gold, silver advance as investors seek crypto alternative: live updates",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=07fb44fe-6158-4676-ac22-92a95c81e076&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-03T11:28:11.000Z"
-        },
-        {
-          "title": "Cybersecurity stocks jump, crypto tumbles on encryption concerns",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=8a6b1df7-cdb3-46d5-9cfe-715d9be910ec&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-03T11:11:32.000Z"
         },
         {
           "title": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
