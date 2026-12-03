@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-03T04:20:45.654Z",
+  "updated": "2026-12-03T05:20:46.062Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food",
+          "link": "https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food",
+          "source": "NPR",
+          "published": "2026-12-03T04:32:36.000Z"
+        },
         {
           "title": "Trump condemns decision to strip John Wayne's name from California airport",
           "link": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
@@ -17,12 +23,6 @@
           "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-03T00:15:42.000Z"
-        },
-        {
-          "title": "In Supreme Court gun case arguments, no slam dunk for either side",
-          "link": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois",
-          "source": "NPR",
-          "published": "2026-12-02T23:53:57.000Z"
         }
       ]
     },

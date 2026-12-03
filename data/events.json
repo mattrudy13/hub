@@ -1,23 +1,9 @@
 {
-  "updated": "2026-12-03T04:20:49.284Z",
-  "from": "2026-12-03T04:20:48Z",
-  "to": "2026-12-17T04:20:48Z",
+  "updated": "2026-12-03T05:20:50.091Z",
+  "from": "2026-12-03T05:20:49Z",
+  "to": "2026-12-17T05:20:49Z",
   "radiusMiles": 25,
   "events": [
-    {
-      "id": "vv1AvZkfgGkdbgbwX",
-      "name": "BayPort Credit Union Holiday Trail of Lights",
-      "date": "2026-12-02",
-      "time": null,
-      "status": "offsale",
-      "kind": "Other",
-      "genre": "Holiday",
-      "venue": "Virginia Aquarium",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/bayport-credit-union-holiday-trail-of-virginia-beach-virginia-12-02-2026/event/01006535D8D58CBE",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/a/cfd/a9f98386-edad-4051-94f7-f1d811ea1cfd_RETINA_PORTRAIT_16_9.jpg"
-    },
     {
       "id": "vvG17Z_2Ko_X8R",
       "name": "Virginia Symphony: Classical Christmas",
@@ -941,6 +927,20 @@
       "url": "https://www.ticketmaster.com/jim-brickman-virginia-beach-virginia-12-16-2026/event/01006496CDB6D7A2",
       "priceMin": null,
       "image": "https://s1.ticketm.net/dam/a/a49/9c9a5509-c3fc-41e7-87e8-26e8216a7a49_1471431_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "vv1AvZkfgGkdbBzgj",
+      "name": "BayPort Credit Union Holiday Trail of Lights",
+      "date": "2026-12-16",
+      "time": null,
+      "status": "onsale",
+      "kind": "Other",
+      "genre": "Holiday",
+      "venue": "Virginia Aquarium",
+      "city": "Virginia Beach",
+      "url": "https://www.ticketmaster.com/bayport-credit-union-holiday-trail-of-virginia-beach-virginia-12-16-2026/event/01006535D8EB8D5C",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/a/cfd/a9f98386-edad-4051-94f7-f1d811ea1cfd_RETINA_PORTRAIT_16_9.jpg"
     }
   ]
 }
