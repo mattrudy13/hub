@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T13:20:46.651Z",
+  "updated": "2026-12-04T14:20:46.022Z",
   "failed": [],
   "sections": [
     {
@@ -7,16 +7,16 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-          "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+          "title": "More infant remains recovered at former mother-and-babies home",
+          "link": "https://www.bbc.co.uk/news/articles/c6jrezve7yw5o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-04T12:41:08.000Z"
+          "published": "2026-12-04T13:37:02.000Z"
         },
         {
-          "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
-          "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+          "title": "Five killed in explosives accident at Russian nuclear centre, officials say",
+          "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-04T12:00:42.000Z"
+          "published": "2026-12-04T13:27:11.000Z"
         },
         {
           "title": "How confidence hurts you (in sports betting)",
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
+          "title": "Jobs report: U.S. employment sees first decline in four months",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=4edea666-90a4-45b8-b081-b94ebd6c9a37&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-04T13:33:28.000Z"
+        },
+        {
           "title": "The all-important November jobs report is moments away",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=ef9786b9-7000-453b-a3c9-2fd0739e548f&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-04T13:01:09.000Z"
-        },
-        {
-          "title": "Economic calendar: November's jobs, earnings reports are in focus",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=8e12ee55-7d0b-46bd-8409-2c761effde37&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-04T12:32:05.000Z"
         },
         {
           "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Valve’s canceled indie showcase has left some developers scrambling",
-          "link": "https://www.theverge.com/games/1050113/valve-steam-next-fest-canceled",
+          "title": "The Kindle is finally a great gadget",
+          "link": "https://www.theverge.com/tech/1049015/kindle-paperwhite-colorsoft-review",
           "source": "The Verge",
-          "published": "2026-12-04T13:00:00.000Z"
+          "published": "2026-12-04T14:00:00.000Z"
+        },
+        {
+          "title": "DoorDash systems were hacked using ‘automated AI tools’",
+          "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+          "source": "The Verge",
+          "published": "2026-12-04T13:57:34.000Z"
         },
         {
           "title": "Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive",
           "link": "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/",
           "source": "Ars Technica",
           "published": "2026-12-04T12:00:10.000Z"
-        },
-        {
-          "title": "Reframing reality",
-          "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-          "source": "The Verge",
-          "published": "2026-12-04T12:00:00.000Z"
         }
       ]
     }
