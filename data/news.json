@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T10:21:06.973Z",
+  "updated": "2026-12-04T11:20:55.248Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "AI agents can save you money — but this is what you have to give up",
-          "link": "https://www.npr.org/2026/12/04/nx-s1-6037745/ai-agents-chatbots-muse-shopping",
-          "source": "NPR",
-          "published": "2026-12-04T10:00:00.000Z"
-        },
-        {
-          "title": "They left Iraq for a better life. They died on the front lines of Russia's war",
-          "link": "https://www.npr.org/2026/12/04/nx-s1-6060506/iraq-russia-ukraine-war-mercenaries",
-          "source": "NPR",
-          "published": "2026-12-04T10:00:00.000Z"
-        },
-        {
-          "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
-          "link": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
+          "title": "BBC boss warns of 'real jeopardy' for UK media amid BBC funding debate",
+          "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-04T09:35:40.000Z"
+          "published": "2026-12-04T11:09:58.000Z"
+        },
+        {
+          "title": "Frozen bits of bats could harbor hints about the next spillover virus",
+          "link": "https://www.npr.org/2026/12/04/nx-s1-6062460/coronavirus-covid-bats-frozen",
+          "source": "NPR",
+          "published": "2026-12-04T10:58:32.000Z"
+        },
+        {
+          "title": "What has an AI company done now?! The quiz has the answer",
+          "link": "https://www.npr.org/2026/12/04/g-s1-156673/pedro-pascal-pantone-anthropic-baseball-caine-buffett-news-quiz",
+          "source": "NPR",
+          "published": "2026-12-04T10:00:00.000Z"
         }
       ]
     },
