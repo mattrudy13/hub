@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-04T19:47:48.894Z",
+  "updated": "2026-12-04T20:20:46.726Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+          "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-04T20:13:49.000Z"
+        },
         {
           "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
           "link": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus",
@@ -17,12 +23,6 @@
           "link": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material",
           "source": "NPR",
           "published": "2026-12-04T19:33:51.000Z"
-        },
-        {
-          "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-          "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-04T19:07:37.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Report: FDA actually discussing Trump's bonkers idea to split MMR vaccine",
-          "link": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/",
+          "title": "Chrome will stop trusting popular HTTPS certificates in March",
+          "link": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
           "source": "Ars Technica",
-          "published": "2026-12-04T19:39:23.000Z"
+          "published": "2026-12-04T20:09:20.000Z"
+        },
+        {
+          "title": "Ars Live: How to make sure AI benefits society",
+          "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+          "source": "Ars Technica",
+          "published": "2026-12-04T19:48:39.000Z"
         },
         {
           "title": "The Verge’s 2026 holiday gift guide",
           "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
           "source": "The Verge",
           "published": "2026-12-04T19:27:07.000Z"
-        },
-        {
-          "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-          "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-          "source": "The Verge",
-          "published": "2026-12-04T18:45:03.000Z"
         }
       ]
     }
