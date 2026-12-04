@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T02:20:51.522Z",
+  "updated": "2026-12-04T03:20:45.595Z",
   "failed": [],
   "sections": [
     {
@@ -7,7 +7,7 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Number of billionaires hits record high, report says",
+          "title": "Number of billionaires hits record high, banking giant says",
           "link": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-04T01:51:56.000Z"
@@ -31,6 +31,12 @@
       "name": "Business",
       "items": [
         {
+          "title": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its IPO",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=ba674d37-05c3-4ee6-bbad-6610a7c47dc9&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-04T02:36:53.000Z"
+        },
+        {
           "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
           "link": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
           "source": "CNBC",
@@ -41,12 +47,6 @@
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d41da138-a9b0-4846-ac82-8043f0d50922&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-03T23:34:48.000Z"
-        },
-        {
-          "title": "Tesla’s annual meeting covers everything — except what investors care about most",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c08d9b30-93e4-472d-91d8-aed13aafba24&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-03T23:31:49.000Z"
         }
       ]
     },
