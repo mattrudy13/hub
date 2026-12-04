@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T23:20:49.368Z",
+  "updated": "2026-12-04T00:20:45.305Z",
   "failed": [],
   "sections": [
     {
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
-          "title": "YouTube to pay $415 million to air the Oscars in a multiyear deal",
-          "link": "https://www.cnbc.com/2026/12/03/youtube-oscars-rights-deal.html",
-          "source": "CNBC",
-          "published": "2026-12-03T23:08:47.000Z"
-        },
-        {
-          "title": "New calls for a Y2K-style tech overhaul to prevent an AI cybersecurity disaster",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2efda59d-972b-4040-bafd-e05074244140&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-03T22:48:59.000Z"
-        },
-        {
           "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
           "link": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
           "source": "CNBC",
-          "published": "2026-12-03T22:41:35.000Z"
+          "published": "2026-12-04T00:16:13.000Z"
+        },
+        {
+          "title": "What Schwab’s Liz Ann Sonders sees for stock returns in 2027",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d41da138-a9b0-4846-ac82-8043f0d50922&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-03T23:34:48.000Z"
+        },
+        {
+          "title": "Tesla’s annual meeting covers everything — except what investors care about most",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c08d9b30-93e4-472d-91d8-aed13aafba24&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-03T23:31:49.000Z"
         }
       ]
     },
@@ -55,16 +55,16 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+          "link": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
+          "source": "The Verge",
+          "published": "2026-12-04T00:06:25.000Z"
+        },
+        {
           "title": "Silicon Valley, is this your king?",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
           "source": "The Verge",
           "published": "2026-12-03T23:15:00.000Z"
-        },
-        {
-          "title": "Rumors of the encryption AI apocalypse keep coming",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-          "source": "The Verge",
-          "published": "2026-12-03T22:59:14.000Z"
         },
         {
           "title": "The NSA's six steps to prepare for post-quantum cryptography",
