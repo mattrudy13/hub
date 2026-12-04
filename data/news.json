@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T20:20:46.726Z",
+  "updated": "2026-12-04T21:20:46.279Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-          "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+          "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+          "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-04T20:13:49.000Z"
+          "published": "2026-12-04T21:14:42.000Z"
         },
         {
-          "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
-          "link": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus",
-          "source": "NPR",
-          "published": "2026-12-04T19:43:17.000Z"
+          "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+          "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-04T21:13:36.000Z"
         },
         {
-          "title": "John Bolton sentenced to 6 months in prison over sharing classified materials",
-          "link": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material",
+          "title": "Federal court allows Kennedy Center's main building to close for renovations",
+          "link": "https://www.npr.org/2026/12/04/nx-s1-6065248/kennedy-center-closure-renovations",
           "source": "NPR",
-          "published": "2026-12-04T19:33:51.000Z"
+          "published": "2026-12-04T20:55:52.000Z"
         }
       ]
     },
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
+          "title": "Stocks end the week with sharp losses as tech selloff accelerates",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=81b65590-fee6-4f77-98f9-c36a493dadbc&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-04T21:09:13.000Z"
+        },
+        {
+          "title": "Oracle shares sink toward their worst year since 2001 as debt fears mount",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5ac73694-59b7-43d9-bb0f-837fa4c3f1fe&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-04T20:40:00.000Z"
+        },
+        {
           "title": "Potential government shutdown could derail holiday travel",
           "link": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html",
           "source": "CNBC",
           "published": "2026-12-04T19:44:58.000Z"
-        },
-        {
-          "title": "Read this before giving an AI agent access to your bank account",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=891d2933-7df1-4f0a-9d0a-63c1cf4a0af6&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-04T19:39:17.000Z"
-        },
-        {
-          "title": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=782bc9d6-ab18-4868-a5a3-d308dfd0dc0d&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-04T19:03:04.000Z"
         }
       ]
     },
@@ -55,16 +55,16 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Chrome will stop trusting popular HTTPS certificates in March",
-          "link": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+          "title": "10 times Nvidia’s Jensen Huang looked dumb during Senate hearing",
+          "link": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
           "source": "Ars Technica",
-          "published": "2026-12-04T20:09:20.000Z"
+          "published": "2026-12-04T21:12:07.000Z"
         },
         {
-          "title": "Ars Live: How to make sure AI benefits society",
-          "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+          "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+          "link": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
           "source": "Ars Technica",
-          "published": "2026-12-04T19:48:39.000Z"
+          "published": "2026-12-04T20:37:49.000Z"
         },
         {
           "title": "The Verge’s 2026 holiday gift guide",
