@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T19:20:45.417Z",
+  "updated": "2026-12-04T19:47:48.894Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
+          "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
+          "link": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus",
+          "source": "NPR",
+          "published": "2026-12-04T19:43:17.000Z"
+        },
+        {
+          "title": "John Bolton sentenced to 6 months in prison over sharing classified materials",
+          "link": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material",
+          "source": "NPR",
+          "published": "2026-12-04T19:33:51.000Z"
+        },
+        {
           "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
           "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-04T19:07:37.000Z"
-        },
-        {
-          "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-          "link": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-04T18:34:47.000Z"
-        },
-        {
-          "title": "Planes drop leaflets over Havana calling for free Cuban elections",
-          "link": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
-          "source": "NPR",
-          "published": "2026-12-04T17:45:22.000Z"
         }
       ]
     },
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
+          "title": "Potential government shutdown could derail holiday travel",
+          "link": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html",
+          "source": "CNBC",
+          "published": "2026-12-04T19:44:58.000Z"
+        },
+        {
+          "title": "Read this before giving an AI agent access to your bank account",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=891d2933-7df1-4f0a-9d0a-63c1cf4a0af6&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-04T19:39:17.000Z"
+        },
+        {
           "title": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=782bc9d6-ab18-4868-a5a3-d308dfd0dc0d&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-04T19:03:04.000Z"
-        },
-        {
-          "title": "Potential government shutdown could derail holiday travel",
-          "link": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html",
-          "source": "CNBC",
-          "published": "2026-12-04T18:59:00.000Z"
-        },
-        {
-          "title": "Brett Arends: Why has the stock market’s most famous predictor failed?",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=3ec2dfa0-e781-40da-add4-1c148d59b61c&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-04T18:45:08.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Report: FDA actually discussing Trump's bonkers idea to split MMR vaccine",
+          "link": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/",
+          "source": "Ars Technica",
+          "published": "2026-12-04T19:39:23.000Z"
+        },
+        {
+          "title": "The Verge’s 2026 holiday gift guide",
+          "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+          "source": "The Verge",
+          "published": "2026-12-04T19:27:07.000Z"
+        },
+        {
           "title": "Trump is flip-flopping on Jensen Huang — or is he?",
           "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
           "source": "The Verge",
           "published": "2026-12-04T18:45:03.000Z"
-        },
-        {
-          "title": "The European Space Agency is seeking its own human spaceflight program",
-          "link": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/",
-          "source": "Ars Technica",
-          "published": "2026-12-04T18:27:06.000Z"
-        },
-        {
-          "title": "Apple’s latest entry-level AirPods are on sale for just $99 today",
-          "link": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
-          "source": "The Verge",
-          "published": "2026-12-04T17:53:03.000Z"
         }
       ]
     }
