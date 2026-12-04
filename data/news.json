@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T22:20:45.074Z",
+  "updated": "2026-12-04T23:20:57.623Z",
   "failed": [],
   "sections": [
     {
@@ -7,16 +7,16 @@
       "name": "US & World",
       "items": [
         {
+          "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+          "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-04T22:26:29.000Z"
+        },
+        {
           "title": "Trump posthumously pardons jazz legend Billie Holiday",
           "link": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-04T21:55:57.000Z"
-        },
-        {
-          "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
-          "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-04T21:32:30.000Z"
         },
         {
           "title": "Federal court allows Kennedy Center's main building to close for renovations",
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
-          "title": "The winners and losers of November’s job market, in 3 charts",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=14f75ca1-f739-4114-8b2f-6d64bb14d8c9&mod=mw_rss_bulletins",
+          "title": "Nvidia’s stock falls further as 10-Q filing is delayed",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e1aa941f-1997-46bf-a383-ed815d8e6fc0&mod=mw_rss_bulletins",
           "source": "MarketWatch",
-          "published": "2026-12-04T21:48:46.000Z"
+          "published": "2026-12-04T22:32:50.000Z"
         },
         {
-          "title": "Stocks end the week with sharp losses as tech selloff accelerates",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=81b65590-fee6-4f77-98f9-c36a493dadbc&mod=mw_rss_bulletins",
+          "title": "Nvidias stock falls further as 10-Q filing delayed, citing ‘material weakneses'",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=189f21c1-9adb-46f8-84f0-9dbcccbc1694&mod=mw_rss_bulletins",
           "source": "MarketWatch",
-          "published": "2026-12-04T21:09:13.000Z"
+          "published": "2026-12-04T22:32:03.000Z"
         },
         {
           "title": "Potential government shutdown could derail holiday travel",
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
-          "link": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
-          "source": "Ars Technica",
-          "published": "2026-12-04T22:14:15.000Z"
-        },
-        {
-          "title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
-          "link": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
+          "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+          "link": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
           "source": "The Verge",
-          "published": "2026-12-04T21:42:36.000Z"
+          "published": "2026-12-04T22:57:28.000Z"
         },
         {
-          "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
-          "link": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
+          "title": "Drugs aren’t good for everyone",
+          "link": "https://www.theverge.com/tldr/1050779/dare-for-adults",
+          "source": "The Verge",
+          "published": "2026-12-04T22:57:14.000Z"
+        },
+        {
+          "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+          "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
           "source": "Ars Technica",
-          "published": "2026-12-04T21:12:07.000Z"
+          "published": "2026-12-04T22:52:03.000Z"
         }
       ]
     }
