@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T17:20:49.499Z",
+  "updated": "2026-12-04T18:20:55.570Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
-          "link": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
+          "title": "Five killed in explosion at Russian nuclear centre, officials say",
+          "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-04T16:52:39.000Z"
+          "published": "2026-12-04T18:19:52.000Z"
         },
         {
-          "title": "Moscow demands the release of a Russian TV journalist in ICE custody",
-          "link": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko",
+          "title": "Planes drop leaflets over Havana calling for free Cuban elections",
+          "link": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
           "source": "NPR",
-          "published": "2026-12-04T16:21:45.000Z"
+          "published": "2026-12-04T17:45:22.000Z"
         },
         {
-          "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-          "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-04T16:09:39.000Z"
+          "title": "FBI interviews former USAID officials about documents newly posted on agency website",
+          "link": "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization",
+          "source": "NPR",
+          "published": "2026-12-04T17:42:40.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Apple’s latest entry-level AirPods are on sale for just $99 today",
+          "link": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
+          "source": "The Verge",
+          "published": "2026-12-04T17:53:03.000Z"
+        },
+        {
+          "title": "Robot dogs and drones win DARPA's disaster triage challenge",
+          "link": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
+          "source": "Ars Technica",
+          "published": "2026-12-04T17:37:42.000Z"
+        },
+        {
           "title": "Research roundup: 6 cool science stories we almost missed",
           "link": "https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/",
           "source": "Ars Technica",
           "published": "2026-12-04T17:10:18.000Z"
-        },
-        {
-          "title": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
-          "link": "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/",
-          "source": "Ars Technica",
-          "published": "2026-12-04T16:16:49.000Z"
-        },
-        {
-          "title": "Sonos adds iPhone home screen widgets to its iOS app",
-          "link": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets",
-          "source": "The Verge",
-          "published": "2026-12-04T16:00:12.000Z"
         }
       ]
     }
