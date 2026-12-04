@@ -1,23 +1,9 @@
 {
-  "updated": "2026-12-04T00:20:48.749Z",
-  "from": "2026-12-04T00:20:48Z",
-  "to": "2026-12-18T00:20:48Z",
+  "updated": "2026-12-04T01:20:53.131Z",
+  "from": "2026-12-04T01:20:52Z",
+  "to": "2026-12-18T01:20:52Z",
   "radiusMiles": 25,
   "events": [
-    {
-      "id": "vvG17Z_2Ko_X8R",
-      "name": "Virginia Symphony: Classical Christmas",
-      "date": "2026-12-03",
-      "time": "19:30",
-      "status": "onsale",
-      "kind": "Arts",
-      "genre": "Classical",
-      "venue": "Harrison Opera House",
-      "city": "Norfolk",
-      "url": "https://www.ticketmaster.com/virginia-symphony-classical-christmas-norfolk-virginia-12-03-2026/event/010064F4D167E42F",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/a/322/8a677df3-208a-4b11-8fbd-ac4965a62322_844551_RETINA_PORTRAIT_16_9.jpg"
-    },
     {
       "id": "vv1AvZkfgGkdbUFSu",
       "name": "BayPort Credit Union Holiday Trail of Lights",
@@ -983,6 +969,34 @@
       "url": "https://www.ticketmaster.com/disney-on-ice-presents-magic-in-norfolk-virginia-12-17-2026/event/010064EEDCDF2E86",
       "priceMin": null,
       "image": "https://s1.ticketm.net/dam/a/654/b07e2979-e523-483b-a209-ba7c1c04a654_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "Z7r9jZ1AAZd_N",
+      "name": "Daily Bread",
+      "date": "2026-12-17",
+      "time": "19:30",
+      "status": "onsale",
+      "kind": "Music",
+      "genre": null,
+      "venue": "The Norva",
+      "city": "Norfolk",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZd_N",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/a/a05/864074ba-2f52-49e8-94cb-3aef94581a05_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "vv1AvZk4vGkdG8Bm0",
+      "name": "A Charlie Brown Christmas",
+      "date": "2026-12-17",
+      "time": "20:00",
+      "status": "onsale",
+      "kind": "Music",
+      "genre": "Children's Music",
+      "venue": "Attucks Theatre",
+      "city": "Norfolk",
+      "url": "https://www.ticketmaster.com/a-charlie-brown-christmas-norfolk-virginia-12-17-2026/event/01006541CC43ABA4",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/a/2e6/8ed1a668-f5b4-4732-9b4f-1f20944a82e6_42301_RETINA_PORTRAIT_16_9.jpg"
     }
   ]
 }
