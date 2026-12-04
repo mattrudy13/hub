@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T16:20:54.639Z",
+  "updated": "2026-12-04T17:20:49.499Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
+          "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
+          "link": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-04T16:52:39.000Z"
+        },
+        {
+          "title": "Moscow demands the release of a Russian TV journalist in ICE custody",
+          "link": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko",
+          "source": "NPR",
+          "published": "2026-12-04T16:21:45.000Z"
+        },
+        {
           "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
           "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-04T16:09:39.000Z"
-        },
-        {
-          "title": "How Indonesia's deadly riots unfolded",
-          "link": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-04T16:00:32.000Z"
-        },
-        {
-          "title": "Remembering Oscar-winning actor Michael Caine",
-          "link": "https://www.npr.org/2026/12/04/nx-s1-6063485/remembering-oscar-winning-actor-michael-caine",
-          "source": "NPR",
-          "published": "2026-12-04T15:33:28.000Z"
         }
       ]
     },
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
+          "title": "These companies are top picks to join the S&P 500",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2b56ed6b-ceec-497b-b1cb-46f0260fa8ea&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-04T17:02:05.000Z"
+        },
+        {
           "title": "Nvidia’s stock slides as report says the company may miss a key deadline",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d6a596cb-abd6-4a84-95de-37aa156acbce&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-04T15:05:05.000Z"
-        },
-        {
-          "title": "Dow opens higher, S&P 500 and Nasdaq fall as investors digest a weak jobs report",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=995ff8a6-d61c-4540-bddd-2ee0b0b6515b&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-04T14:30:42.000Z"
         },
         {
           "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
@@ -55,6 +55,12 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Research roundup: 6 cool science stories we almost missed",
+          "link": "https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/",
+          "source": "Ars Technica",
+          "published": "2026-12-04T17:10:18.000Z"
+        },
+        {
           "title": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
           "link": "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/",
           "source": "Ars Technica",
@@ -65,12 +71,6 @@
           "link": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets",
           "source": "The Verge",
           "published": "2026-12-04T16:00:12.000Z"
-        },
-        {
-          "title": "The director of The Incredibles made a slick sci-fi caper for Netflix",
-          "link": "https://www.theverge.com/entertainment/1050313/ray-gunn-review-netflix",
-          "source": "The Verge",
-          "published": "2026-12-04T16:00:00.000Z"
         }
       ]
     }
