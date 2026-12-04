@@ -1,11 +1,33 @@
 {
-  "updated": "2026-12-04T05:20:45.362Z",
+  "updated": "2026-12-04T10:21:07.482Z",
   "minLine": 7,
   "days": [
     "2026-12-03",
     "2026-12-04"
   ],
   "upsets": [
+    {
+      "league": "cbb",
+      "date": "2026-12-03",
+      "id": "401917377",
+      "line": 12.5,
+      "details": "UCSD -12.5",
+      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917377/ca-baptist-uc-san-diego",
+      "winner": {
+        "id": "2856",
+        "name": "CA Baptist",
+        "abbr": "CBU",
+        "rank": null,
+        "score": 83
+      },
+      "loser": {
+        "id": "28",
+        "name": "UC San Diego",
+        "abbr": "UCSD",
+        "rank": null,
+        "score": 77
+      }
+    },
     {
       "league": "cbb",
       "date": "2026-12-03",
@@ -298,8 +320,8 @@
     "cbb:401920281": {
       "date": "2026-12-04",
       "fav": "2099",
-      "line": 2.5,
-      "details": "CAN -2.5"
+      "line": 3.5,
+      "details": "CAN -3.5"
     },
     "cbb:401919763": {
       "date": "2026-12-04",
