@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-04T12:20:45.548Z",
+  "updated": "2026-12-04T13:20:46.651Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+          "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-04T12:41:08.000Z"
+        },
         {
           "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
           "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
@@ -17,12 +23,6 @@
           "link": "https://www.npr.org/sections/planet-money/2026/12/04/nx-s1-6064047/how-confidence-hurts-you-in-sports-betting",
           "source": "NPR",
           "published": "2026-12-04T12:00:00.000Z"
-        },
-        {
-          "title": "Senators subpoena Nvidia's board. And, the Gulf war could expand after recent strikes",
-          "link": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
-          "source": "NPR",
-          "published": "2026-12-04T11:40:42.000Z"
         }
       ]
     },
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
-          "title": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its IPO",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=ba674d37-05c3-4ee6-bbad-6610a7c47dc9&mod=mw_rss_bulletins",
+          "title": "The all-important November jobs report is moments away",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=ef9786b9-7000-453b-a3c9-2fd0739e548f&mod=mw_rss_bulletins",
           "source": "MarketWatch",
-          "published": "2026-12-04T02:36:53.000Z"
+          "published": "2026-12-04T13:01:09.000Z"
+        },
+        {
+          "title": "Economic calendar: November's jobs, earnings reports are in focus",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=8e12ee55-7d0b-46bd-8409-2c761effde37&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-04T12:32:05.000Z"
         },
         {
           "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
           "link": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
           "source": "CNBC",
           "published": "2026-12-04T02:13:48.000Z"
-        },
-        {
-          "title": "What Schwab’s Liz Ann Sonders sees for stock returns in 2027",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d41da138-a9b0-4846-ac82-8043f0d50922&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-03T23:34:48.000Z"
         }
       ]
     },
@@ -54,6 +54,12 @@
       "key": "tech",
       "name": "Tech",
       "items": [
+        {
+          "title": "Valve’s canceled indie showcase has left some developers scrambling",
+          "link": "https://www.theverge.com/games/1050113/valve-steam-next-fest-canceled",
+          "source": "The Verge",
+          "published": "2026-12-04T13:00:00.000Z"
+        },
         {
           "title": "Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive",
           "link": "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/",
@@ -65,12 +71,6 @@
           "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
           "source": "The Verge",
           "published": "2026-12-04T12:00:00.000Z"
-        },
-        {
-          "title": "Googlebooks now let you remap Caps Lock",
-          "link": "https://www.theverge.com/tech/1050286/googlebook-caps-lock-quick-insert-key-remapping",
-          "source": "The Verge",
-          "published": "2026-12-04T11:02:49.000Z"
         }
       ]
     }

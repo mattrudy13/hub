@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T12:20:47.702Z",
+  "updated": "2026-12-04T13:20:52.198Z",
   "failed": [],
   "channels": [
     {
@@ -8,6 +8,13 @@
       "name": "Squeex VODs",
       "thumb": "https://yt3.ggpht.com/wKlKj0Xf1dGiQX6cdNQ4GYlTi_Mkkq-fT3s3Pqd2Qy_PKAKB2V6hROocAQHfLtXsI8puC_Aorg=s88-c-k-c0x00ffffff-no-rj",
       "videos": [
+        {
+          "id": "sRh8A3G3RmQ",
+          "title": "Playing Switch Sports Resort with chat was a mistake.",
+          "published": "2026-12-04T12:53:10Z",
+          "thumb": "https://i.ytimg.com/vi/sRh8A3G3RmQ/mqdefault.jpg",
+          "seen": "2026-12-04T13:20:47.105Z"
+        },
         {
           "id": "4FFzStcfnIs",
           "title": "What the hell is Happy Wheels",
@@ -35,13 +42,6 @@
           "published": "2026-12-02T12:22:36Z",
           "thumb": "https://i.ytimg.com/vi/RlxNqGOQm5o/mqdefault.jpg",
           "seen": "2026-12-02T13:20:47.483Z"
-        },
-        {
-          "id": "jTHLGLIFzco",
-          "title": "Lucia is the best part of GTA 6 (Squeex plays Grand Theft Auto VI) [5]",
-          "published": "2026-12-02T08:45:47Z",
-          "thumb": "https://i.ytimg.com/vi/jTHLGLIFzco/mqdefault.jpg",
-          "seen": "2026-12-02T11:20:51.354Z"
         }
       ]
     },
