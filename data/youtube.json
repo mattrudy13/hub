@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T11:20:59.065Z",
+  "updated": "2026-12-04T12:20:47.702Z",
   "failed": [],
   "channels": [
     {
@@ -8,6 +8,13 @@
       "name": "Squeex VODs",
       "thumb": "https://yt3.ggpht.com/wKlKj0Xf1dGiQX6cdNQ4GYlTi_Mkkq-fT3s3Pqd2Qy_PKAKB2V6hROocAQHfLtXsI8puC_Aorg=s88-c-k-c0x00ffffff-no-rj",
       "videos": [
+        {
+          "id": "4FFzStcfnIs",
+          "title": "What the hell is Happy Wheels",
+          "published": "2026-12-04T11:59:59Z",
+          "thumb": "https://i.ytimg.com/vi/4FFzStcfnIs/mqdefault.jpg",
+          "seen": "2026-12-04T12:20:46.063Z"
+        },
         {
           "id": "VSjoi7DwPz0",
           "title": "The Gingerbread Man isn't a nice guy (Squeex plays Last Bake)",
@@ -35,13 +42,6 @@
           "published": "2026-12-02T08:45:47Z",
           "thumb": "https://i.ytimg.com/vi/jTHLGLIFzco/mqdefault.jpg",
           "seen": "2026-12-02T11:20:51.354Z"
-        },
-        {
-          "id": "MJpzO905LQk",
-          "title": "I got so scared I ended stream (Squeex plays From the Fog: Minecraft Horror Mod)",
-          "published": "2026-12-01T13:56:48Z",
-          "thumb": "https://i.ytimg.com/vi/MJpzO905LQk/mqdefault.jpg",
-          "seen": "2026-12-01T14:20:47.620Z"
         }
       ]
     },
