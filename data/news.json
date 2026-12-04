@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T21:20:46.279Z",
+  "updated": "2026-12-04T22:20:45.074Z",
   "failed": [],
   "sections": [
     {
@@ -7,16 +7,16 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-          "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+          "title": "Trump posthumously pardons jazz legend Billie Holiday",
+          "link": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-04T21:14:42.000Z"
+          "published": "2026-12-04T21:55:57.000Z"
         },
         {
-          "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-          "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+          "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
+          "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-04T21:13:36.000Z"
+          "published": "2026-12-04T21:32:30.000Z"
         },
         {
           "title": "Federal court allows Kennedy Center's main building to close for renovations",
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
+          "title": "The winners and losers of November’s job market, in 3 charts",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=14f75ca1-f739-4114-8b2f-6d64bb14d8c9&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-04T21:48:46.000Z"
+        },
+        {
           "title": "Stocks end the week with sharp losses as tech selloff accelerates",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=81b65590-fee6-4f77-98f9-c36a493dadbc&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-04T21:09:13.000Z"
-        },
-        {
-          "title": "Oracle shares sink toward their worst year since 2001 as debt fears mount",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5ac73694-59b7-43d9-bb0f-837fa4c3f1fe&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-04T20:40:00.000Z"
         },
         {
           "title": "Potential government shutdown could derail holiday travel",
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "10 times Nvidia’s Jensen Huang looked dumb during Senate hearing",
+          "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
+          "link": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
+          "source": "Ars Technica",
+          "published": "2026-12-04T22:14:15.000Z"
+        },
+        {
+          "title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
+          "link": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
+          "source": "The Verge",
+          "published": "2026-12-04T21:42:36.000Z"
+        },
+        {
+          "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
           "link": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
           "source": "Ars Technica",
           "published": "2026-12-04T21:12:07.000Z"
-        },
-        {
-          "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
-          "link": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
-          "source": "Ars Technica",
-          "published": "2026-12-04T20:37:49.000Z"
-        },
-        {
-          "title": "The Verge’s 2026 holiday gift guide",
-          "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
-          "source": "The Verge",
-          "published": "2026-12-04T19:27:07.000Z"
         }
       ]
     }
