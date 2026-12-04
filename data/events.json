@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-04T15:20:53.125Z",
-  "from": "2026-12-04T15:20:52Z",
-  "to": "2026-12-18T15:20:52Z",
+  "updated": "2026-12-04T16:20:59.628Z",
+  "from": "2026-12-04T16:20:58Z",
+  "to": "2026-12-18T16:20:58Z",
   "radiusMiles": 25,
   "events": [
     {
@@ -997,6 +997,20 @@
       "url": "https://www.ticketmaster.com/bayport-credit-union-holiday-trail-of-virginia-beach-virginia-12-17-2026/event/01006535D8EF8D62",
       "priceMin": null,
       "image": "https://s1.ticketm.net/dam/a/cfd/a9f98386-edad-4051-94f7-f1d811ea1cfd_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "vvG17Z_2Q8_uVR",
+      "name": "Virginia Symphony: Holiday Pops (Coffee Concert)",
+      "date": "2026-12-18",
+      "time": "11:00",
+      "status": "onsale",
+      "kind": "Arts",
+      "genre": "Classical",
+      "venue": "Harrison Opera House",
+      "city": "Norfolk",
+      "url": "https://www.ticketmaster.com/virginia-symphony-holiday-pops-coffee-concert-norfolk-virginia-12-18-2026/event/010064F69064DD2F",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/a/322/8a677df3-208a-4b11-8fbd-ac4965a62322_844551_RETINA_PORTRAIT_16_9.jpg"
     }
   ]
 }

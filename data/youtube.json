@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T15:20:52.604Z",
+  "updated": "2026-12-04T16:20:58.738Z",
   "failed": [],
   "channels": [
     {
@@ -52,6 +52,13 @@
       "thumb": "https://yt3.ggpht.com/ytc/AIdro_kuXNVNDCc9eo0GH_AXQcDfAGPJuph3Mny_EcLfsUHzCkc=s88-c-k-c0x00ffffff-no-rj",
       "videos": [
         {
+          "id": "A7MrCSqhm5Y",
+          "title": "Robbing ATMs For Money in GTA 6! (Spoiler Free)",
+          "published": "2026-12-04T16:00:20Z",
+          "thumb": "https://i.ytimg.com/vi/A7MrCSqhm5Y/mqdefault.jpg",
+          "seen": "2026-12-04T16:20:55.339Z"
+        },
+        {
           "id": "9PcpSOXgxbE",
           "title": "GTA 6 Blew My Mind! (Spoiler Free)",
           "published": "2026-11-30T16:00:06Z",
@@ -78,13 +85,6 @@
           "published": "2026-10-30T15:00:12Z",
           "thumb": "https://i.ytimg.com/vi/JgF0l6l1eKY/mqdefault.jpg",
           "seen": "2026-10-30T15:21:05.240Z"
-        },
-        {
-          "id": "JZRzmyfO2A0",
-          "title": "I'm Not Selling Anything in GTA RP",
-          "published": "2026-10-23T15:00:23Z",
-          "thumb": "https://i.ytimg.com/vi/JZRzmyfO2A0/mqdefault.jpg",
-          "seen": "2026-10-23T15:12:12.357Z"
         }
       ]
     },

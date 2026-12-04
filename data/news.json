@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T15:20:49.729Z",
+  "updated": "2026-12-04T16:20:54.639Z",
   "failed": [],
   "sections": [
     {
@@ -10,19 +10,19 @@
           "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
           "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-04T15:08:12.000Z"
+          "published": "2026-12-04T16:09:39.000Z"
         },
         {
-          "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-          "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+          "title": "How Indonesia's deadly riots unfolded",
+          "link": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-04T14:59:42.000Z"
+          "published": "2026-12-04T16:00:32.000Z"
         },
         {
-          "title": "East Potomac's future is unclear. Golfers keep showing up, with tees and trash bags",
-          "link": "https://www.npr.org/2026/12/04/nx-s1-6062477/east-potomac-golfers-lawsuit-planning-commission",
+          "title": "Remembering Oscar-winning actor Michael Caine",
+          "link": "https://www.npr.org/2026/12/04/nx-s1-6063485/remembering-oscar-winning-actor-michael-caine",
           "source": "NPR",
-          "published": "2026-12-04T14:25:02.000Z"
+          "published": "2026-12-04T15:33:28.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Jensen Huang’s testimony does not compute",
-          "link": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
-          "source": "The Verge",
-          "published": "2026-12-04T15:03:43.000Z"
-        },
-        {
-          "title": "The Google Pixel Watch 5 is still nearly 30 percent off following Black Friday",
-          "link": "https://www.theverge.com/gadgets/1049666/google-pixel-watch-5-jbl-go-4-bluetooth-speaker-deal-sale",
-          "source": "The Verge",
-          "published": "2026-12-04T15:01:58.000Z"
-        },
-        {
-          "title": "An unprecedented El Niño is making a bad climate situation worse",
-          "link": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/",
+          "title": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
+          "link": "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/",
           "source": "Ars Technica",
-          "published": "2026-12-04T14:59:01.000Z"
+          "published": "2026-12-04T16:16:49.000Z"
+        },
+        {
+          "title": "Sonos adds iPhone home screen widgets to its iOS app",
+          "link": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets",
+          "source": "The Verge",
+          "published": "2026-12-04T16:00:12.000Z"
+        },
+        {
+          "title": "The director of The Incredibles made a slick sci-fi caper for Netflix",
+          "link": "https://www.theverge.com/entertainment/1050313/ray-gunn-review-netflix",
+          "source": "The Verge",
+          "published": "2026-12-04T16:00:00.000Z"
         }
       ]
     }
