@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-05T02:31:39.645Z",
-  "from": "2026-12-05T02:31:38Z",
-  "to": "2026-12-19T02:31:38Z",
+  "updated": "2026-12-05T03:21:03.196Z",
+  "from": "2026-12-05T03:21:02Z",
+  "to": "2026-12-19T03:21:02Z",
   "radiusMiles": 25,
   "events": [
     {
@@ -1053,6 +1053,20 @@
       "url": "https://www.ticketmaster.com/lets-get-rocked-the-def-leppard-virginia-beach-virginia-12-18-2026/event/0100654F9B3FAD6B",
       "priceMin": null,
       "image": "https://s1.ticketm.net/dam/e/2d5/9eda1b01-31c5-4f4e-b4a7-d965d4a5f2d5_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "Z7r9jZ1A70K_y",
+      "name": "Nate Jackson",
+      "date": "2026-12-18",
+      "time": "21:45",
+      "status": "onsale",
+      "kind": "Comedy",
+      "genre": "Comedy",
+      "venue": "Funny Bone Comedy Club - Virginia Beach",
+      "city": "Virginia Beach",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A70K_y",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/a/1c5/2b452e00-bd3b-497a-bbc4-6b9e22eb11c5_RETINA_PORTRAIT_16_9.jpg"
     }
   ]
 }
