@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T01:20:57.405Z",
+  "updated": "2026-12-05T02:20:47.292Z",
   "minLine": 7,
   "days": [
     "2026-12-03",
@@ -26,6 +26,28 @@
         "abbr": "UCSD",
         "rank": null,
         "score": 77
+      }
+    },
+    {
+      "league": "cfb",
+      "date": "2026-12-04",
+      "id": "401869535",
+      "line": 11.5,
+      "details": "LIB -11.5",
+      "link": "https://www.espn.com/college-football/game/_/gameId/401869535/jax-state-liberty",
+      "winner": {
+        "id": "55",
+        "name": "Jax State",
+        "abbr": "JXST",
+        "rank": null,
+        "score": 20
+      },
+      "loser": {
+        "id": "2335",
+        "name": "Liberty",
+        "abbr": "LIB",
+        "rank": null,
+        "score": 17
       }
     },
     {
