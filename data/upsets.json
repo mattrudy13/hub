@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T22:20:52.847Z",
+  "updated": "2026-12-05T23:20:45.605Z",
   "minLine": 7,
   "days": [
     "2026-12-04",
@@ -26,6 +26,28 @@
         "abbr": "ILST",
         "rank": null,
         "score": 54
+      }
+    },
+    {
+      "league": "cbb",
+      "date": "2026-12-05",
+      "id": "401911536",
+      "line": 11.5,
+      "details": "UTEP -11.5",
+      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911536/north-dakota-utep",
+      "winner": {
+        "id": "155",
+        "name": "North Dakota",
+        "abbr": "UND",
+        "rank": null,
+        "score": 79
+      },
+      "loser": {
+        "id": "2638",
+        "name": "UTEP",
+        "abbr": "UTEP",
+        "rank": null,
+        "score": 75
       }
     },
     {
@@ -822,14 +844,14 @@
     "cbb:401917970": {
       "date": "2026-12-05",
       "fav": "2000",
-      "line": 2.5,
-      "details": "ACU -2.5"
+      "line": 1.5,
+      "details": "ACU -1.5"
     },
     "cbb:401917381": {
       "date": "2026-12-05",
       "fav": "2239",
-      "line": 8.5,
-      "details": "CSUF -8.5"
+      "line": 7.5,
+      "details": "CSUF -7.5"
     },
     "cbb:401912234": {
       "date": "2026-12-05",
@@ -846,8 +868,8 @@
     "cbb:401909557": {
       "date": "2026-12-05",
       "fav": "103",
-      "line": 16.5,
-      "details": "BC -16.5"
+      "line": 15.5,
+      "details": "BC -15.5"
     },
     "cbb:401929280": {
       "date": "2026-12-05",
@@ -983,6 +1005,11 @@
       "line": null
     },
     "cbb:401920979": {
+      "date": "2026-12-05",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401911282": {
       "date": "2026-12-05",
       "fav": null,
       "line": null
