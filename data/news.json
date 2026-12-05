@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T19:20:50.713Z",
+  "updated": "2026-12-05T20:20:44.541Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-          "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+          "title": "Greece tax site temporarily taken offline over cyber-attack",
+          "link": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-05T19:04:15.000Z"
+          "published": "2026-12-05T20:16:36.000Z"
         },
         {
-          "title": "Hezbollah says it is launching political movement to defend its existence",
-          "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+          "title": "US military executes Fort Hood attacker by firing squad",
+          "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-05T18:55:01.000Z"
+          "published": "2026-12-05T20:08:19.000Z"
         },
         {
-          "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
-          "link": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
+          "title": "'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing",
+          "link": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter",
           "source": "NPR",
-          "published": "2026-12-05T18:25:34.000Z"
+          "published": "2026-12-05T19:27:13.000Z"
         }
       ]
     },
@@ -55,16 +55,16 @@
       "name": "Tech",
       "items": [
         {
+          "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+          "source": "The Verge",
+          "published": "2026-12-05T19:49:32.000Z"
+        },
+        {
           "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
           "link": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
           "source": "The Verge",
           "published": "2026-12-05T16:00:00.000Z"
-        },
-        {
-          "title": "Hallmark’s PlayStation ornament is a great console replica for just $20",
-          "link": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
-          "source": "The Verge",
-          "published": "2026-12-05T15:58:00.000Z"
         },
         {
           "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
