@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T23:20:57.623Z",
+  "updated": "2026-12-05T00:20:45.535Z",
   "failed": [],
   "sections": [
     {
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
-          "title": "Nvidia’s stock falls further as 10-Q filing is delayed",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e1aa941f-1997-46bf-a383-ed815d8e6fc0&mod=mw_rss_bulletins",
+          "title": "Trading stocks almost all day long: What to know about new 'overnight' session",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a985b2c5-0464-4292-bc58-9711240ce642&mod=mw_rss_bulletins",
           "source": "MarketWatch",
-          "published": "2026-12-04T22:32:50.000Z"
+          "published": "2026-12-05T00:01:14.000Z"
         },
         {
-          "title": "Nvidias stock falls further as 10-Q filing delayed, citing ‘material weakneses'",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=189f21c1-9adb-46f8-84f0-9dbcccbc1694&mod=mw_rss_bulletins",
+          "title": "The S&P 500 is adding these stocks from the energy and healthcare sectors",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b4809975-f47d-45ff-9b15-4bf71829aa61&mod=mw_rss_bulletins",
           "source": "MarketWatch",
-          "published": "2026-12-04T22:32:03.000Z"
+          "published": "2026-12-04T23:43:26.000Z"
         },
         {
           "title": "Potential government shutdown could derail holiday travel",
@@ -55,16 +55,16 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+          "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+          "source": "The Verge",
+          "published": "2026-12-04T23:32:35.000Z"
+        },
+        {
           "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
           "link": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
           "source": "The Verge",
           "published": "2026-12-04T22:57:28.000Z"
-        },
-        {
-          "title": "Drugs aren’t good for everyone",
-          "link": "https://www.theverge.com/tldr/1050779/dare-for-adults",
-          "source": "The Verge",
-          "published": "2026-12-04T22:57:14.000Z"
         },
         {
           "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",

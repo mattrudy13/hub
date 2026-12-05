@@ -1,23 +1,9 @@
 {
-  "updated": "2026-12-04T23:21:00.802Z",
-  "from": "2026-12-04T23:21:00Z",
-  "to": "2026-12-18T23:21:00Z",
+  "updated": "2026-12-05T00:20:48.018Z",
+  "from": "2026-12-05T00:20:47Z",
+  "to": "2026-12-19T00:20:47Z",
   "radiusMiles": 25,
   "events": [
-    {
-      "id": "vv1AvZk3bGkdt8b4h",
-      "name": "The Nutcracker",
-      "date": "2026-12-04",
-      "time": "19:00",
-      "status": "onsale",
-      "kind": "Arts",
-      "genre": "Dance",
-      "venue": "Harrison Opera House",
-      "city": "Norfolk",
-      "url": "https://www.ticketmaster.com/the-nutcracker-norfolk-virginia-12-04-2026/event/01006498E941855B",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/e/b04/b6bb7e16-a52e-4c06-a9a8-471e5a543b04_RETINA_PORTRAIT_16_9.jpg"
-    },
     {
       "id": "vvG17Z_uQg6mub",
       "name": "Virginia Musical Theatre-Million Dollar Quartet Christmas",
@@ -1011,6 +997,48 @@
       "url": "https://www.ticketmaster.com/virginia-symphony-holiday-pops-coffee-concert-norfolk-virginia-12-18-2026/event/010064F69064DD2F",
       "priceMin": null,
       "image": "https://s1.ticketm.net/dam/a/322/8a677df3-208a-4b11-8fbd-ac4965a62322_844551_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "Z7r9jZ1AAZf0S",
+      "name": "Nate Jackson",
+      "date": "2026-12-18",
+      "time": "19:00",
+      "status": "onsale",
+      "kind": "Comedy",
+      "genre": "Comedy",
+      "venue": "Funny Bone Comedy Club - Virginia Beach",
+      "city": "Virginia Beach",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZf0S",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/a/1c5/2b452e00-bd3b-497a-bbc4-6b9e22eb11c5_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "Z7r9jZ1AAAFvv",
+      "name": "Norfolk State Spartans Mens Basketball vs. Virginia University of Lynchburg Dragons Mens Bask",
+      "date": "2026-12-18",
+      "time": "19:00",
+      "status": "onsale",
+      "kind": "Sports",
+      "genre": "Basketball",
+      "venue": "Joseph G Echols Hall",
+      "city": "Norfolk",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAFvv",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/c/8d5/f95bdd17-1d94-4e98-9295-641e4db558d5_105621_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "vvG17Z_CDjyeBK",
+      "name": "Disney On Ice presents Magic in the Stars",
+      "date": "2026-12-18",
+      "time": "19:00",
+      "status": "onsale",
+      "kind": "Other",
+      "genre": "Ice Shows",
+      "venue": "Scope Arena",
+      "city": "Norfolk",
+      "url": "https://www.ticketmaster.com/disney-on-ice-presents-magic-in-norfolk-virginia-12-18-2026/event/010064EEDCE42E93",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/a/654/b07e2979-e523-483b-a209-ba7c1c04a654_RETINA_PORTRAIT_16_9.jpg"
     }
   ]
 }
