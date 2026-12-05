@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T14:20:45.325Z",
+  "updated": "2026-12-05T15:20:44.772Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Florida Commissioner George Kruse on how property tax cuts impact local budgets",
-          "link": "https://www.npr.org/2026/12/05/nx-s1-6063625/florida-commissioner-george-kruse-on-how-property-tax-cuts-impact-local-budgets",
-          "source": "NPR",
-          "published": "2026-12-05T12:39:58.000Z"
-        },
-        {
-          "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-          "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-05T12:28:39.000Z"
-        },
-        {
           "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
           "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-05T12:07:15.000Z"
+          "published": "2026-12-05T15:11:37.000Z"
+        },
+        {
+          "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+          "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-05T14:54:37.000Z"
+        },
+        {
+          "title": "Communities in Atlanta are still recovering from the storm that hit Florida's coast",
+          "link": "https://www.npr.org/2026/12/05/nx-s1-5078415/communities-in-atlanta-are-still-recovering-from-the-storm-that-hit-floridas-coast",
+          "source": "NPR",
+          "published": "2026-12-05T14:22:41.000Z"
         }
       ]
     },
@@ -55,14 +55,14 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Solitaire is having a moment",
-          "link": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
+          "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+          "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
           "source": "The Verge",
-          "published": "2026-12-05T13:00:00.000Z"
+          "published": "2026-12-05T15:00:00.000Z"
         },
         {
-          "title": "A great new app for saving almost anything",
-          "link": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
+          "title": "Solitaire is having a moment",
+          "link": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
           "source": "The Verge",
           "published": "2026-12-05T13:00:00.000Z"
         },
