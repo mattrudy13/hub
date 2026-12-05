@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T20:20:44.541Z",
+  "updated": "2026-12-05T20:42:14.332Z",
   "failed": [],
   "sections": [
     {
@@ -7,16 +7,16 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Greece tax site temporarily taken offline over cyber-attack",
-          "link": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-05T20:16:36.000Z"
-        },
-        {
           "title": "US military executes Fort Hood attacker by firing squad",
           "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-05T20:08:19.000Z"
+          "published": "2026-12-05T20:41:14.000Z"
+        },
+        {
+          "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+          "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-05T20:30:55.000Z"
         },
         {
           "title": "'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing",
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Fortnite launches its ‘next era’ with a new way to play",
+          "link": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
+          "source": "The Verge",
+          "published": "2026-12-05T20:33:04.000Z"
+        },
+        {
+          "title": "US official: China tested a new kind of space weapon nobody else has",
+          "link": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+          "source": "Ars Technica",
+          "published": "2026-12-05T20:24:32.000Z"
+        },
+        {
           "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
           "source": "The Verge",
           "published": "2026-12-05T19:49:32.000Z"
-        },
-        {
-          "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
-          "link": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
-          "source": "The Verge",
-          "published": "2026-12-05T16:00:00.000Z"
-        },
-        {
-          "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
-          "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
-          "source": "Ars Technica",
-          "published": "2026-12-05T12:00:40.000Z"
         }
       ]
     }
