@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T20:42:14.795Z",
+  "updated": "2026-12-05T21:20:45.346Z",
   "minLine": 7,
   "days": [
     "2026-12-04",
@@ -26,6 +26,50 @@
         "abbr": "LIB",
         "rank": null,
         "score": 17
+      }
+    },
+    {
+      "league": "cbb",
+      "date": "2026-12-05",
+      "id": "401927370",
+      "line": 9.5,
+      "details": "WKU -9.5",
+      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401927370/western-ky-evansville",
+      "winner": {
+        "id": "339",
+        "name": "Evansville",
+        "abbr": "EVAN",
+        "rank": null,
+        "score": 79
+      },
+      "loser": {
+        "id": "98",
+        "name": "Western KY",
+        "abbr": "WKU",
+        "rank": null,
+        "score": 65
+      }
+    },
+    {
+      "league": "cbb",
+      "date": "2026-12-05",
+      "id": "401920851",
+      "line": 9.5,
+      "details": "STMN -9.5",
+      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920851/st-thomas-bucknell",
+      "winner": {
+        "id": "2083",
+        "name": "Bucknell",
+        "abbr": "BUCK",
+        "rank": null,
+        "score": 79
+      },
+      "loser": {
+        "id": "2900",
+        "name": "St Thomas",
+        "abbr": "STMN",
+        "rank": null,
+        "score": 69
       }
     }
   ],
@@ -786,8 +830,8 @@
     "cbb:401929280": {
       "date": "2026-12-05",
       "fav": "222",
-      "line": 10.5,
-      "details": "VILL -10.5"
+      "line": 9.5,
+      "details": "VILL -9.5"
     },
     "cbb:401920985": {
       "date": "2026-12-05",
@@ -858,8 +902,8 @@
     "cbb:401917380": {
       "date": "2026-12-05",
       "fav": "2540",
-      "line": 10.5,
-      "details": "UCSB -10.5"
+      "line": 11.5,
+      "details": "UCSB -11.5"
     },
     "cbb:401913423": {
       "date": "2026-12-05",
@@ -902,6 +946,21 @@
       "line": null
     },
     "cbb:401917922": {
+      "date": "2026-12-05",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401922226": {
+      "date": "2026-12-05",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401922255": {
+      "date": "2026-12-05",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401920979": {
       "date": "2026-12-05",
       "fav": null,
       "line": null

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T20:42:14.332Z",
+  "updated": "2026-12-05T21:20:44.649Z",
   "failed": [],
   "sections": [
     {
@@ -10,13 +10,13 @@
           "title": "US military executes Fort Hood attacker by firing squad",
           "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-05T20:41:14.000Z"
+          "published": "2026-12-05T21:02:42.000Z"
         },
         {
-          "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-          "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+          "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+          "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-05T20:30:55.000Z"
+          "published": "2026-12-05T20:46:13.000Z"
         },
         {
           "title": "'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing",
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
-          "title": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=9a82947e-6602-49a3-88a4-2354e4f8d739&mod=mw_rss_bulletins",
+          "title": "Moderate drinkers live longer, study shows. But is it due to health or wealth?",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=7033db23-62e4-4c31-bc4d-c981c0716c2a&mod=mw_rss_bulletins",
           "source": "MarketWatch",
-          "published": "2026-12-05T19:19:17.000Z"
+          "published": "2026-12-05T20:59:29.000Z"
         },
         {
-          "title": "Washington wants Jensen Huang out at Nvidia. Wall Street is betting he survives.",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=24c84720-e749-4982-98d6-4b3abd9a51ec&mod=mw_rss_bulletins",
+          "title": "Moderate drinkers live longer, new study shows. But is due to health or wealth?",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=7ed55911-3251-4c04-9dd7-1c19c94b0c7c&mod=mw_rss_bulletins",
           "source": "MarketWatch",
-          "published": "2026-12-05T17:00:17.000Z"
+          "published": "2026-12-05T20:57:18.000Z"
         },
         {
           "title": "Potential government shutdown could derail holiday travel",
@@ -55,6 +55,12 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Yo, one of the most pointless apps ever, is back",
+          "link": "https://www.theverge.com/tech/1050940/yo-social-app-back",
+          "source": "The Verge",
+          "published": "2026-12-05T20:55:57.000Z"
+        },
+        {
           "title": "Fortnite launches its ‘next era’ with a new way to play",
           "link": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
           "source": "The Verge",
@@ -65,12 +71,6 @@
           "link": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
           "source": "Ars Technica",
           "published": "2026-12-05T20:24:32.000Z"
-        },
-        {
-          "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-          "source": "The Verge",
-          "published": "2026-12-05T19:49:32.000Z"
         }
       ]
     }
