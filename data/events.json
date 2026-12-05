@@ -1,37 +1,9 @@
 {
-  "updated": "2026-12-05T00:20:48.018Z",
-  "from": "2026-12-05T00:20:47Z",
-  "to": "2026-12-19T00:20:47Z",
+  "updated": "2026-12-05T01:21:00.607Z",
+  "from": "2026-12-05T01:21:00Z",
+  "to": "2026-12-19T01:21:00Z",
   "radiusMiles": 25,
   "events": [
-    {
-      "id": "vvG17Z_uQg6mub",
-      "name": "Virginia Musical Theatre-Million Dollar Quartet Christmas",
-      "date": "2026-12-04",
-      "time": "20:00",
-      "status": "onsale",
-      "kind": "Arts",
-      "genre": "Theatre",
-      "venue": "Sandler Center For The Performing Arts",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/virginia-musical-theatremillion-dollar-quartet-christmas-virginia-beach-virginia-12-04-2026/event/010064D6B51EE358",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/e/96a/47883b1d-0611-4e37-a216-073fc7ba496a_RETINA_PORTRAIT_16_9.jpg"
-    },
-    {
-      "id": "vv1AvZkfaGkd5q-0F",
-      "name": "Tab Benoit with Bonerama: Blues and Brass Winter Tour",
-      "date": "2026-12-04",
-      "time": "20:00",
-      "status": "onsale",
-      "kind": "Music",
-      "genre": "Blues",
-      "venue": "Elevation 27",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/tab-benoit-with-bonerama-blues-and-virginia-beach-virginia-12-04-2026/event/01006509CB761908",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/e/036/22d8b630-4bdc-4514-8abf-ae33a0a29036_RETINA_PORTRAIT_16_9.jpg"
-    },
     {
       "id": "vv1A8vPu8GAGmkQD",
       "name": "BayPort Credit Union Holiday Trail of Lights",
@@ -1039,6 +1011,48 @@
       "url": "https://www.ticketmaster.com/disney-on-ice-presents-magic-in-norfolk-virginia-12-18-2026/event/010064EEDCE42E93",
       "priceMin": null,
       "image": "https://s1.ticketm.net/dam/a/654/b07e2979-e523-483b-a209-ba7c1c04a654_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "vv1AvZkoVGkd5w_zI",
+      "name": "John Cusack and a special screening of Say Anything",
+      "date": "2026-12-18",
+      "time": "19:30",
+      "status": "rescheduled",
+      "kind": "Other",
+      "genre": "Lecture/Seminar",
+      "venue": "Sandler Center For The Performing Arts",
+      "city": "Virginia Beach",
+      "url": "https://www.ticketmaster.com/john-cusack-and-a-special-screening-virginia-beach-virginia-12-18-2026/event/01006474CBC99E28",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/a/346/ddb4956d-0bd1-4680-89a5-cbf41a624346_739501_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "vvG17Z_2Kpk2g1",
+      "name": "Virginia Symphony: Holiday Pops",
+      "date": "2026-12-18",
+      "time": "19:30",
+      "status": "onsale",
+      "kind": "Arts",
+      "genre": "Classical",
+      "venue": "Harrison Opera House",
+      "city": "Norfolk",
+      "url": "https://www.ticketmaster.com/virginia-symphony-holiday-pops-norfolk-virginia-12-18-2026/event/010064F4D618FD4A",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/a/322/8a677df3-208a-4b11-8fbd-ac4965a62322_844551_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "vv177Z_fGkXh2Bgl",
+      "name": "Let's Get Rocked: The Def Leppard Experience & Poisonous Crue",
+      "date": "2026-12-18",
+      "time": "20:00",
+      "status": "onsale",
+      "kind": "Music",
+      "genre": "Rock",
+      "venue": "Elevation 27",
+      "city": "Virginia Beach",
+      "url": "https://www.ticketmaster.com/lets-get-rocked-the-def-leppard-virginia-beach-virginia-12-18-2026/event/0100654F9B3FAD6B",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/e/2d5/9eda1b01-31c5-4f4e-b4a7-d965d4a5f2d5_RETINA_PORTRAIT_16_9.jpg"
     }
   ]
 }
