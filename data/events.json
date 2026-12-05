@@ -1,23 +1,9 @@
 {
-  "updated": "2026-12-05T04:20:47.231Z",
-  "from": "2026-12-05T04:20:46Z",
-  "to": "2026-12-19T04:20:46Z",
+  "updated": "2026-12-05T05:20:47.191Z",
+  "from": "2026-12-05T05:20:46Z",
+  "to": "2026-12-19T05:20:46Z",
   "radiusMiles": 25,
   "events": [
-    {
-      "id": "vv1A8vPu8GAGmkQD",
-      "name": "BayPort Credit Union Holiday Trail of Lights",
-      "date": "2026-12-04",
-      "time": null,
-      "status": "offsale",
-      "kind": "Other",
-      "genre": "Holiday",
-      "venue": "Virginia Aquarium",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/bayport-credit-union-holiday-trail-of-virginia-beach-virginia-12-04-2026/event/010065350CB866BB",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/a/cfd/a9f98386-edad-4051-94f7-f1d811ea1cfd_RETINA_PORTRAIT_16_9.jpg"
-    },
     {
       "id": "vvG17Z_uQg6Xux",
       "name": "Virginia Musical Theatre-Million Dollar Quartet Christmas",
@@ -1067,6 +1053,20 @@
       "url": "https://www.ticketmaster.com/event/Z7r9jZ1A70K_y",
       "priceMin": null,
       "image": "https://s1.ticketm.net/dam/a/1c5/2b452e00-bd3b-497a-bbc4-6b9e22eb11c5_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "vv1A8vPu8GAGwUj9",
+      "name": "BayPort Credit Union Holiday Trail of Lights",
+      "date": "2026-12-18",
+      "time": null,
+      "status": "onsale",
+      "kind": "Other",
+      "genre": "Holiday",
+      "venue": "Virginia Aquarium",
+      "city": "Virginia Beach",
+      "url": "https://www.ticketmaster.com/bayport-credit-union-holiday-trail-of-virginia-beach-virginia-12-18-2026/event/010065350CCB6717",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/a/cfd/a9f98386-edad-4051-94f7-f1d811ea1cfd_RETINA_PORTRAIT_16_9.jpg"
     }
   ]
 }

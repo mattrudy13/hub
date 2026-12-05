@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-05T04:20:44.661Z",
+  "updated": "2026-12-05T05:20:44.420Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+          "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-05T03:57:42.000Z"
+        },
         {
           "title": "Nvidia's Huang said 'I do not recall' 138 times when questioned by the House",
           "link": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony",
@@ -17,12 +23,6 @@
           "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-05T03:48:08.000Z"
-        },
-        {
-          "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-          "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-05T02:34:15.000Z"
         }
       ]
     },
