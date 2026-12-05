@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-05T12:20:44.686Z",
+  "updated": "2026-12-05T13:20:45.263Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+          "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-05T12:28:39.000Z"
+        },
         {
           "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
           "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
@@ -17,12 +23,6 @@
           "link": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic",
           "source": "NPR",
           "published": "2026-12-05T12:00:00.000Z"
-        },
-        {
-          "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-          "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-05T11:46:11.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Solitaire is having a moment",
+          "link": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
+          "source": "The Verge",
+          "published": "2026-12-05T13:00:00.000Z"
+        },
+        {
+          "title": "A great new app for saving almost anything",
+          "link": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
+          "source": "The Verge",
+          "published": "2026-12-05T13:00:00.000Z"
+        },
+        {
           "title": "TikTok pushed looksmaxxing, self-harm videos to fake teen accounts",
           "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
           "source": "Ars Technica",
           "published": "2026-12-05T12:00:40.000Z"
-        },
-        {
-          "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-          "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-          "source": "The Verge",
-          "published": "2026-12-04T23:32:35.000Z"
-        },
-        {
-          "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
-          "link": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
-          "source": "The Verge",
-          "published": "2026-12-04T22:57:28.000Z"
         }
       ]
     }
