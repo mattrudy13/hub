@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T21:20:44.649Z",
+  "updated": "2026-12-05T22:20:52.038Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
+          "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+          "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-05T22:02:07.000Z"
+        },
+        {
+          "title": "What you need to know about new White House press secretary Mike Waltz",
+          "link": "https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz",
+          "source": "NPR",
+          "published": "2026-12-05T22:01:00.000Z"
+        },
+        {
           "title": "US military executes Fort Hood attacker by firing squad",
           "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-05T21:02:42.000Z"
-        },
-        {
-          "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
-          "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-05T20:46:13.000Z"
-        },
-        {
-          "title": "'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing",
-          "link": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter",
-          "source": "NPR",
-          "published": "2026-12-05T19:27:13.000Z"
+          "published": "2026-12-05T21:48:29.000Z"
         }
       ]
     },

@@ -1,11 +1,33 @@
 {
-  "updated": "2026-12-05T21:20:45.346Z",
+  "updated": "2026-12-05T22:20:52.847Z",
   "minLine": 7,
   "days": [
     "2026-12-04",
     "2026-12-05"
   ],
   "upsets": [
+    {
+      "league": "cbb",
+      "date": "2026-12-05",
+      "id": "401919739",
+      "line": 15.5,
+      "details": "ILST -15.5",
+      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401919739/illinois-st-chicago-st",
+      "winner": {
+        "id": "2130",
+        "name": "Chicago St",
+        "abbr": "CHST",
+        "rank": null,
+        "score": 63
+      },
+      "loser": {
+        "id": "2287",
+        "name": "Illinois St",
+        "abbr": "ILST",
+        "rank": null,
+        "score": 54
+      }
+    },
     {
       "league": "cfb",
       "date": "2026-12-04",
@@ -716,8 +738,8 @@
     "cbb:401919023": {
       "date": "2026-12-05",
       "fav": "5",
-      "line": 2.5,
-      "details": "UAB -2.5"
+      "line": 1.5,
+      "details": "UAB -1.5"
     },
     "cbb:401925704": {
       "date": "2026-12-05",
@@ -764,8 +786,8 @@
     "cbb:401926865": {
       "date": "2026-12-05",
       "fav": "350",
-      "line": 6.5,
-      "details": "UNCW -6.5"
+      "line": 5.5,
+      "details": "UNCW -5.5"
     },
     "cbb:401925015": {
       "date": "2026-12-05",
@@ -842,8 +864,8 @@
     "cbb:401920763": {
       "date": "2026-12-05",
       "fav": "2057",
-      "line": 5.5,
-      "details": "BEL -5.5"
+      "line": 6.5,
+      "details": "BEL -6.5"
     },
     "cbb:401917559": {
       "date": "2026-12-05",
