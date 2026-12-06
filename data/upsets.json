@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T01:20:45.066Z",
+  "updated": "2026-12-06T02:20:45.372Z",
   "minLine": 7,
   "days": [
     "2026-12-04",
@@ -119,6 +119,28 @@
     {
       "league": "cbb",
       "date": "2026-12-05",
+      "id": "401921011",
+      "line": 9.5,
+      "details": "DUQ -9.5",
+      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921011/kansas-city-duquesne",
+      "winner": {
+        "id": "140",
+        "name": "Kansas City",
+        "abbr": "KC",
+        "rank": null,
+        "score": 76
+      },
+      "loser": {
+        "id": "2184",
+        "name": "Duquesne",
+        "abbr": "DUQ",
+        "rank": null,
+        "score": 71
+      }
+    },
+    {
+      "league": "cbb",
+      "date": "2026-12-05",
       "id": "401909508",
       "line": 7.5,
       "details": "DEP -7.5",
@@ -136,6 +158,28 @@
         "abbr": "DEP",
         "rank": null,
         "score": 57
+      }
+    },
+    {
+      "league": "cbb",
+      "date": "2026-12-05",
+      "id": "401917381",
+      "line": 7.5,
+      "details": "CSUF -7.5",
+      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917381/long-beach-st-fullerton",
+      "winner": {
+        "id": "299",
+        "name": "Long Beach St",
+        "abbr": "LBSU",
+        "rank": null,
+        "score": 91
+      },
+      "loser": {
+        "id": "2239",
+        "name": "Fullerton",
+        "abbr": "CSUF",
+        "rank": null,
+        "score": 84
       }
     }
   ],
