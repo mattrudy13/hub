@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-06T13:20:47.860Z",
+  "updated": "2026-12-06T14:20:45.079Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "Surfer dies in shark attack in eastern Australia",
+          "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-06T13:24:41.000Z"
+        },
         {
           "title": "One year on from Bondi Beach shooting, Australia remembers",
           "link": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
@@ -17,12 +23,6 @@
           "link": "https://www.npr.org/2026/12/06/nx-s1-5094150/california-could-be-the-first-state-to-require-standards-for-powerful-ai-models",
           "source": "NPR",
           "published": "2026-12-06T12:38:44.000Z"
-        },
-        {
-          "title": "Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028",
-          "link": "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028",
-          "source": "NPR",
-          "published": "2026-12-06T12:25:35.000Z"
         }
       ]
     },
@@ -55,6 +55,12 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
+          "link": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
+          "source": "The Verge",
+          "published": "2026-12-06T14:00:00.000Z"
+        },
+        {
           "title": "There are too many yearly app recaps",
           "link": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
           "source": "The Verge",
@@ -65,12 +71,6 @@
           "link": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
           "source": "Ars Technica",
           "published": "2026-12-06T12:15:42.000Z"
-        },
-        {
-          "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-          "source": "The Verge",
-          "published": "2026-12-05T22:46:47.000Z"
         }
       ]
     }
