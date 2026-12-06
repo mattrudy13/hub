@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-06T11:20:46.348Z",
+  "updated": "2026-12-06T12:13:31.044Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "Could a new treatment for West Nile and dengue come from… iguanas?",
+          "link": "https://www.npr.org/2026/12/06/nx-s1-6066552/new-treatment-virus-west-nile-dengue-iguanas",
+          "source": "NPR",
+          "published": "2026-12-06T12:00:00.000Z"
+        },
         {
           "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
           "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
@@ -15,12 +21,6 @@
         {
           "title": "Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance",
           "link": "https://www.npr.org/2026/12/06/nx-s1-6060272/isis-fighter-rebuilds",
-          "source": "NPR",
-          "published": "2026-12-06T10:00:00.000Z"
-        },
-        {
-          "title": "You can now trade stocks almost around the clock, 5 days a week. Not many are happy",
-          "link": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it",
           "source": "NPR",
           "published": "2026-12-06T10:00:00.000Z"
         }
