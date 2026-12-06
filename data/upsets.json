@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T00:20:45.445Z",
+  "updated": "2026-12-06T01:20:45.066Z",
   "minLine": 7,
   "days": [
     "2026-12-04",
@@ -114,6 +114,28 @@
         "abbr": "STMN",
         "rank": null,
         "score": 69
+      }
+    },
+    {
+      "league": "cbb",
+      "date": "2026-12-05",
+      "id": "401909508",
+      "line": 7.5,
+      "details": "DEP -7.5",
+      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401909508/smu-depaul",
+      "winner": {
+        "id": "2567",
+        "name": "SMU",
+        "abbr": "SMU",
+        "rank": null,
+        "score": 61
+      },
+      "loser": {
+        "id": "305",
+        "name": "DePaul",
+        "abbr": "DEP",
+        "rank": null,
+        "score": 57
       }
     }
   ],
@@ -922,20 +944,20 @@
     "cbb:401929290": {
       "date": "2026-12-05",
       "fav": "47",
-      "line": 7.5,
-      "details": "HOW -7.5"
+      "line": 6.5,
+      "details": "HOW -6.5"
     },
     "cbb:401929193": {
       "date": "2026-12-05",
       "fav": "204",
-      "line": 17.5,
-      "details": "ORST -17.5"
+      "line": 18.5,
+      "details": "ORST -18.5"
     },
     "cbb:401913425": {
       "date": "2026-12-05",
       "fav": "253",
-      "line": 3.5,
-      "details": "SUU -3.5"
+      "line": 4.5,
+      "details": "SUU -4.5"
     },
     "cbb:401917383": {
       "date": "2026-12-05",
