@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T22:20:45.933Z",
+  "updated": "2026-12-06T23:20:46.552Z",
   "minLine": 7,
   "days": [
     "2026-12-05",
@@ -92,6 +92,28 @@
         "abbr": "INST",
         "rank": null,
         "score": 64
+      }
+    },
+    {
+      "league": "cbb",
+      "date": "2026-12-06",
+      "id": "401922050",
+      "line": 9.5,
+      "details": "JMU -9.5",
+      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401922050/longwood-james-madison",
+      "winner": {
+        "id": "2344",
+        "name": "Longwood",
+        "abbr": "LONG",
+        "rank": null,
+        "score": 81
+      },
+      "loser": {
+        "id": "256",
+        "name": "James Madison",
+        "abbr": "JMU",
+        "rank": null,
+        "score": 79
       }
     },
     {
