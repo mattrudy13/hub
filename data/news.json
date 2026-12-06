@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-06T14:20:45.079Z",
+  "updated": "2026-12-06T15:20:45.672Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "Israeli strike kills Hamas military chief in Gaza",
+          "link": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+          "source": "NPR",
+          "published": "2026-12-06T14:55:35.000Z"
+        },
         {
           "title": "Surfer dies in shark attack in eastern Australia",
           "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
@@ -17,12 +23,6 @@
           "link": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-06T13:04:25.000Z"
-        },
-        {
-          "title": "California could be the first state to require standards for powerful AI models",
-          "link": "https://www.npr.org/2026/12/06/nx-s1-5094150/california-could-be-the-first-state-to-require-standards-for-powerful-ai-models",
-          "source": "NPR",
-          "published": "2026-12-06T12:38:44.000Z"
         }
       ]
     },
