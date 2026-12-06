@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-06T20:43:37.599Z",
+  "updated": "2026-12-06T21:20:48.599Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
+          "link": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
+          "source": "NPR",
+          "published": "2026-12-06T20:46:57.000Z"
+        },
         {
           "title": "Runner hurt in Colombia crash improving, say team",
           "link": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o?at_medium=RSS&at_campaign=rss",
@@ -17,12 +23,6 @@
           "link": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-06T18:53:33.000Z"
-        },
-        {
-          "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
-          "link": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
-          "source": "NPR",
-          "published": "2026-12-06T17:13:38.000Z"
         }
       ]
     },
