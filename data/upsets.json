@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T03:20:46.521Z",
+  "updated": "2026-12-06T04:20:46.417Z",
   "minLine": 7,
   "days": [
     "2026-12-04",
@@ -158,6 +158,28 @@
         "abbr": "DUQ",
         "rank": null,
         "score": 71
+      }
+    },
+    {
+      "league": "cbb",
+      "date": "2026-12-05",
+      "id": "401917383",
+      "line": 7.5,
+      "details": "UCR -7.5",
+      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917383/ca-baptist-uc-riverside",
+      "winner": {
+        "id": "2856",
+        "name": "CA Baptist",
+        "abbr": "CBU",
+        "rank": null,
+        "score": 73
+      },
+      "loser": {
+        "id": "27",
+        "name": "UC Riverside",
+        "abbr": "UCR",
+        "rank": null,
+        "score": 62
       }
     },
     {
