@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T02:27:09.988Z",
+  "updated": "2026-12-06T03:20:46.521Z",
   "minLine": 7,
   "days": [
     "2026-12-04",
@@ -26,6 +26,28 @@
         "abbr": "ILST",
         "rank": null,
         "score": 54
+      }
+    },
+    {
+      "league": "cbb",
+      "date": "2026-12-05",
+      "id": "401925015",
+      "line": 13.5,
+      "details": "LAM -13.5",
+      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401925015/nwestern-st-lamar",
+      "winner": {
+        "id": "2466",
+        "name": "N'Western St",
+        "abbr": "NWST",
+        "rank": null,
+        "score": 70
+      },
+      "loser": {
+        "id": "2320",
+        "name": "Lamar",
+        "abbr": "LAM",
+        "rank": null,
+        "score": 69
       }
     },
     {

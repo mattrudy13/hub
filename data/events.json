@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-06T02:27:12.821Z",
-  "from": "2026-12-06T02:27:11Z",
-  "to": "2026-12-20T02:27:11Z",
+  "updated": "2026-12-06T03:20:49.574Z",
+  "from": "2026-12-06T03:20:49Z",
+  "to": "2026-12-20T03:20:49Z",
   "radiusMiles": 25,
   "events": [
     {
@@ -1081,6 +1081,20 @@
       "url": "https://www.ticketmaster.com/deputy-dan-a-tribute-to-steely-virginia-beach-virginia-12-19-2026/event/01006523FF00C164",
       "priceMin": null,
       "image": "https://s1.ticketm.net/dam/e/ec5/8345c0a7-0b6e-4bf5-aa4d-1fee33ad4ec5_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "Z7r9jZ1AAZf0E",
+      "name": "Nate Jackson",
+      "date": "2026-12-19",
+      "time": "21:30",
+      "status": "onsale",
+      "kind": "Comedy",
+      "genre": "Comedy",
+      "venue": "Funny Bone Comedy Club - Virginia Beach",
+      "city": "Virginia Beach",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZf0E",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/a/1c5/2b452e00-bd3b-497a-bbc4-6b9e22eb11c5_RETINA_PORTRAIT_16_9.jpg"
     }
   ]
 }
