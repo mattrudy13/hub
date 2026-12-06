@@ -1,23 +1,9 @@
 {
-  "updated": "2026-12-06T18:20:48.988Z",
-  "from": "2026-12-06T18:20:48Z",
-  "to": "2026-12-20T18:20:48Z",
+  "updated": "2026-12-06T19:20:50.584Z",
+  "from": "2026-12-06T19:20:49Z",
+  "to": "2026-12-20T19:20:49Z",
   "radiusMiles": 25,
   "events": [
-    {
-      "id": "vv1AvZk3bGkdtoI4c",
-      "name": "The Nutcracker",
-      "date": "2026-12-06",
-      "time": "14:00",
-      "status": "onsale",
-      "kind": "Arts",
-      "genre": "Dance",
-      "venue": "Harrison Opera House",
-      "city": "Norfolk",
-      "url": "https://www.ticketmaster.com/the-nutcracker-norfolk-virginia-12-06-2026/event/01006498E946856D",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/e/d91/eaca2187-cca9-4abb-adf7-0d99d1a14d91_RETINA_PORTRAIT_16_9.jpg"
-    },
     {
       "id": "vvG17Z_uQgFXuc",
       "name": "Virginia Musical Theatre-Million Dollar Quartet Christmas",

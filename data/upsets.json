@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T18:20:46.358Z",
+  "updated": "2026-12-06T19:20:48.888Z",
   "minLine": 7,
   "days": [
     "2026-12-05",
@@ -136,6 +136,28 @@
         "abbr": "DUQ",
         "rank": null,
         "score": 71
+      }
+    },
+    {
+      "league": "cbb",
+      "date": "2026-12-06",
+      "id": "401921881",
+      "line": 7.5,
+      "details": "OSU -7.5",
+      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921881/maryland-ohio-state",
+      "winner": {
+        "id": "120",
+        "name": "Maryland",
+        "abbr": "MD",
+        "rank": null,
+        "score": 66
+      },
+      "loser": {
+        "id": "194",
+        "name": "Ohio State",
+        "abbr": "OSU",
+        "rank": null,
+        "score": 65
       }
     },
     {
