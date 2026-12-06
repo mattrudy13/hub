@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-06T12:13:31.044Z",
+  "updated": "2026-12-06T12:20:47.101Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "Hamas military chief killed in overnight Gaza strike",
+          "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-06T12:17:02.000Z"
+        },
         {
           "title": "Could a new treatment for West Nile and dengue come from… iguanas?",
           "link": "https://www.npr.org/2026/12/06/nx-s1-6066552/new-treatment-virus-west-nile-dengue-iguanas",
@@ -17,12 +23,6 @@
           "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-06T10:51:18.000Z"
-        },
-        {
-          "title": "Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance",
-          "link": "https://www.npr.org/2026/12/06/nx-s1-6060272/isis-fighter-rebuilds",
-          "source": "NPR",
-          "published": "2026-12-06T10:00:00.000Z"
         }
       ]
     },
@@ -55,6 +55,12 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+          "link": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+          "source": "Ars Technica",
+          "published": "2026-12-06T12:15:42.000Z"
+        },
+        {
           "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
           "source": "The Verge",
@@ -65,12 +71,6 @@
           "link": "https://www.theverge.com/tech/1050940/yo-social-app-back",
           "source": "The Verge",
           "published": "2026-12-05T20:55:57.000Z"
-        },
-        {
-          "title": "US official: China tested a new kind of space weapon nobody else has",
-          "link": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
-          "source": "Ars Technica",
-          "published": "2026-12-05T20:24:32.000Z"
         }
       ]
     }
