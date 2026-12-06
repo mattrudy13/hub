@@ -1,23 +1,9 @@
 {
-  "updated": "2026-12-06T19:20:50.584Z",
-  "from": "2026-12-06T19:20:49Z",
-  "to": "2026-12-20T19:20:49Z",
+  "updated": "2026-12-06T20:20:49.609Z",
+  "from": "2026-12-06T20:20:49Z",
+  "to": "2026-12-20T20:20:49Z",
   "radiusMiles": 25,
   "events": [
-    {
-      "id": "vvG17Z_uQgFXuc",
-      "name": "Virginia Musical Theatre-Million Dollar Quartet Christmas",
-      "date": "2026-12-06",
-      "time": "14:30",
-      "status": "onsale",
-      "kind": "Arts",
-      "genre": "Theatre",
-      "venue": "Sandler Center For The Performing Arts",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/virginia-musical-theatremillion-dollar-quartet-christmas-virginia-beach-virginia-12-06-2026/event/010064D6B523E36D",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/e/a6e/81c4fbef-54f9-4473-9abe-1c9e83ed1a6e_RETINA_PORTRAIT_16_9.jpg"
-    },
     {
       "id": "vv177Z_dGkX-fH4S",
       "name": "Maria Bamford",
@@ -1093,6 +1079,20 @@
       "venue": "Scope Arena",
       "city": "Norfolk",
       "url": "https://www.ticketmaster.com/disney-on-ice-presents-magic-in-norfolk-virginia-12-20-2026/event/010064EEDCF72F05",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/a/654/b07e2979-e523-483b-a209-ba7c1c04a654_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "vvG17Z_CDjTeHK",
+      "name": "Disney On Ice presents Magic in the Stars",
+      "date": "2026-12-20",
+      "time": "15:00",
+      "status": "onsale",
+      "kind": "Other",
+      "genre": "Ice Shows",
+      "venue": "Scope Arena",
+      "city": "Norfolk",
+      "url": "https://www.ticketmaster.com/disney-on-ice-presents-magic-in-norfolk-virginia-12-20-2026/event/010064EEDCFC2F13",
       "priceMin": null,
       "image": "https://s1.ticketm.net/dam/a/654/b07e2979-e523-483b-a209-ba7c1c04a654_RETINA_PORTRAIT_16_9.jpg"
     }

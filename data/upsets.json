@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T19:20:48.888Z",
+  "updated": "2026-12-06T20:20:46.400Z",
   "minLine": 7,
   "days": [
     "2026-12-05",
@@ -70,6 +70,28 @@
         "abbr": "UTEP",
         "rank": null,
         "score": 75
+      }
+    },
+    {
+      "league": "cbb",
+      "date": "2026-12-06",
+      "id": "401923396",
+      "line": 10.5,
+      "details": "INST -10.5",
+      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401923396/s-indiana-indiana-st",
+      "winner": {
+        "id": "88",
+        "name": "S Indiana",
+        "abbr": "USI",
+        "rank": null,
+        "score": 65
+      },
+      "loser": {
+        "id": "282",
+        "name": "Indiana St",
+        "abbr": "INST",
+        "rank": null,
+        "score": 64
       }
     },
     {
@@ -1147,8 +1169,8 @@
     "cbb:401920311": {
       "date": "2026-12-06",
       "fav": "93",
-      "line": 9.5,
-      "details": "MUR -9.5"
+      "line": 10.5,
+      "details": "MUR -10.5"
     },
     "cbb:401917561": {
       "date": "2026-12-06",
