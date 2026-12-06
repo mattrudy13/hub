@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-06T21:20:48.599Z",
+  "updated": "2026-12-06T22:20:45.460Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "Watch: Destruction as tornadoes hit southern US states",
+          "link": "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-06T21:27:27.000Z"
+        },
         {
           "title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
           "link": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
@@ -17,12 +23,6 @@
           "link": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-06T19:42:03.000Z"
-        },
-        {
-          "title": "Gambian president wins third term in tight election",
-          "link": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-06T18:53:33.000Z"
         }
       ]
     },
