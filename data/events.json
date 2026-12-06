@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-06T15:20:52.990Z",
-  "from": "2026-12-06T15:20:52Z",
-  "to": "2026-12-20T15:20:52Z",
+  "updated": "2026-12-06T16:20:47.650Z",
+  "from": "2026-12-06T16:20:47Z",
+  "to": "2026-12-20T16:20:47Z",
   "radiusMiles": 25,
   "events": [
     {
@@ -1095,6 +1095,20 @@
       "url": "https://www.ticketmaster.com/bayport-credit-union-holiday-trail-of-virginia-beach-virginia-12-19-2026/event/010065350CD06742",
       "priceMin": null,
       "image": "https://s1.ticketm.net/dam/a/cfd/a9f98386-edad-4051-94f7-f1d811ea1cfd_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "vvG17Z_CDjWwHA",
+      "name": "Disney On Ice presents Magic in the Stars",
+      "date": "2026-12-20",
+      "time": "11:00",
+      "status": "onsale",
+      "kind": "Other",
+      "genre": "Ice Shows",
+      "venue": "Scope Arena",
+      "city": "Norfolk",
+      "url": "https://www.ticketmaster.com/disney-on-ice-presents-magic-in-norfolk-virginia-12-20-2026/event/010064EEDCF72F05",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/a/654/b07e2979-e523-483b-a209-ba7c1c04a654_RETINA_PORTRAIT_16_9.jpg"
     }
   ]
 }
