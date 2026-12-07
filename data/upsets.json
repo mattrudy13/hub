@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T23:20:46.552Z",
+  "updated": "2026-12-07T00:20:48.224Z",
   "minLine": 7,
   "days": [
     "2026-12-05",
@@ -92,6 +92,28 @@
         "abbr": "INST",
         "rank": null,
         "score": 64
+      }
+    },
+    {
+      "league": "cbb",
+      "date": "2026-12-06",
+      "id": "401929364",
+      "line": 10.5,
+      "details": "WSU -10.5",
+      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401929364/n-dakota-st-washington-st",
+      "winner": {
+        "id": "2449",
+        "name": "N Dakota St",
+        "abbr": "NDSU",
+        "rank": null,
+        "score": 95
+      },
+      "loser": {
+        "id": "265",
+        "name": "Washington St",
+        "abbr": "WSU",
+        "rank": null,
+        "score": 86
       }
     },
     {
@@ -1245,6 +1267,11 @@
       "line": null
     },
     "cbb:401928860": {
+      "date": "2026-12-06",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401929037": {
       "date": "2026-12-06",
       "fav": null,
       "line": null

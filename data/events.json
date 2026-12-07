@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-06T23:20:48.691Z",
-  "from": "2026-12-06T23:20:48Z",
-  "to": "2026-12-20T23:20:48Z",
+  "updated": "2026-12-07T00:20:51.087Z",
+  "from": "2026-12-07T00:20:50Z",
+  "to": "2026-12-21T00:20:50Z",
   "radiusMiles": 25,
   "events": [
     {
@@ -1095,6 +1095,34 @@
       "url": "https://www.ticketmaster.com/disney-on-ice-presents-magic-in-norfolk-virginia-12-20-2026/event/010064EEDCFC2F13",
       "priceMin": null,
       "image": "https://s1.ticketm.net/dam/a/654/b07e2979-e523-483b-a209-ba7c1c04a654_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "Z7r9jZ1A703uK",
+      "name": "Nate Jackson",
+      "date": "2026-12-20",
+      "time": "18:30",
+      "status": "onsale",
+      "kind": "Comedy",
+      "genre": "Comedy",
+      "venue": "Funny Bone Comedy Club - Virginia Beach",
+      "city": "Virginia Beach",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A703uK",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/a/1c5/2b452e00-bd3b-497a-bbc4-6b9e22eb11c5_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "vv177Z_3GklQBwvv",
+      "name": "Virginia Beach Chorale - Unwrapped: The Surprises of Christmas",
+      "date": "2026-12-20",
+      "time": "19:00",
+      "status": "onsale",
+      "kind": "Arts",
+      "genre": "Classical",
+      "venue": "Sandler Center For The Performing Arts",
+      "city": "Virginia Beach",
+      "url": "https://www.ticketmaster.com/virginia-beach-chorale-unwrapped-the-surprises-virginia-beach-virginia-12-20-2026/event/0100652ADAEB2041",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/e/451/1ae3a0d5-6ee1-4d6f-88f5-a2009e343451_RETINA_PORTRAIT_16_9.jpg"
     }
   ]
 }
