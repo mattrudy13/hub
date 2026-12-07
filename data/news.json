@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-07T13:50:26.411Z",
+  "updated": "2026-12-07T14:20:45.515Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "Malaysia deports 1,450 Myanmar nationals, including children, despite safety fears",
+          "link": "https://www.npr.org/2026/12/07/g-s1-157819/malaysia-deports-1-450-myanmar-nationals-including-children-despite-safety-fears",
+          "source": "NPR",
+          "published": "2026-12-07T13:51:42.000Z"
+        },
         {
           "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
           "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
@@ -17,12 +23,6 @@
           "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-07T12:48:42.000Z"
-        },
-        {
-          "title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
-          "link": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
-          "source": "NPR",
-          "published": "2026-12-07T12:09:08.000Z"
         }
       ]
     },
