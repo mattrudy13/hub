@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T14:20:45.515Z",
+  "updated": "2026-12-07T15:20:45.992Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
+          "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+          "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-07T14:50:45.000Z"
+        },
+        {
           "title": "Malaysia deports 1,450 Myanmar nationals, including children, despite safety fears",
           "link": "https://www.npr.org/2026/12/07/g-s1-157819/malaysia-deports-1-450-myanmar-nationals-including-children-despite-safety-fears",
           "source": "NPR",
           "published": "2026-12-07T13:51:42.000Z"
         },
         {
-          "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-          "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+          "title": "New stained-glass windows unveiled in Notre-Dame Cathedral",
+          "link": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-07T13:04:24.000Z"
-        },
-        {
-          "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-          "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-07T12:48:42.000Z"
+          "published": "2026-12-07T13:43:25.000Z"
         }
       ]
     },
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
+          "title": "S&P 500 and Nasdaq open lower, Dow wavers as Tesla, Nvidia shares decline",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=cbb25ed7-bf6a-40a5-a71d-c3801b61e41f&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-07T14:30:48.000Z"
+        },
+        {
+          "title": "New York Times to acquire film review platform Letterboxd",
+          "link": "https://www.cnbc.com/2026/12/07/new-york-times-letterboxd-acquisition.html",
+          "source": "CNBC",
+          "published": "2026-12-07T14:28:35.000Z"
+        },
+        {
           "title": "Economic calendar: consumer-credit data today, home-sales data this week",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=ed236e35-da73-41ad-8a9c-6f933f2aef3b&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-07T12:45:30.000Z"
-        },
-        {
-          "title": "Tesla’s stock slides as SpaceX merger talks are called off",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=688aed83-aa92-4d13-85d2-6d7999f8d33b&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-07T12:16:57.000Z"
-        },
-        {
-          "title": "Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial",
-          "link": "https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html",
-          "source": "CNBC",
-          "published": "2026-12-07T11:30:01.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
+          "title": "2027 Lucid Gravity GT-S first drive: another 1,000 hp electric SUV",
+          "link": "https://arstechnica.com/cars/2026/12/2027-lucid-gravity-gt-s-first-drive-another-1000-hp-electric-suv/",
+          "source": "Ars Technica",
+          "published": "2026-12-07T15:15:45.000Z"
+        },
+        {
+          "title": "A love letter to arcades: How I helped make Arcade Dreams",
+          "link": "https://arstechnica.com/gaming/2026/12/how-i-helped-make-a-documentary-about-the-history-of-arcades/",
+          "source": "Ars Technica",
+          "published": "2026-12-07T14:37:31.000Z"
+        },
+        {
           "title": "The New York Times is buying Letterboxd for $330 million",
           "link": "https://www.theverge.com/entertainment/1051175/new-york-times-letterboxd-acquisition",
           "source": "The Verge",
           "published": "2026-12-07T13:38:39.000Z"
-        },
-        {
-          "title": "Wing and DoorDash are expanding drone delivery to seven new cities in 2027",
-          "link": "https://www.theverge.com/tech/1051170/wing-doordash-drone-delivery-expansion-2027-cities",
-          "source": "The Verge",
-          "published": "2026-12-07T13:36:48.000Z"
-        },
-        {
-          "title": "SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth",
-          "link": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/",
-          "source": "Ars Technica",
-          "published": "2026-12-07T13:20:40.000Z"
         }
       ]
     }
