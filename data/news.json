@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T16:20:59.156Z",
+  "updated": "2026-12-07T17:20:47.767Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
+          "title": "Former South African football star found murdered in Johannesburg",
+          "link": "https://www.bbc.co.uk/news/articles/ckg5r44qr111o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-07T17:16:57.000Z"
+        },
+        {
+          "title": "Belgian murderer swaps clothes with daughter to escape prison",
+          "link": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-07T17:08:23.000Z"
+        },
+        {
           "title": "Tesla and SpaceX call off a merger — at least for now",
           "link": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off",
           "source": "NPR",
           "published": "2026-12-07T15:38:23.000Z"
-        },
-        {
-          "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
-          "link": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
-          "source": "NPR",
-          "published": "2026-12-07T15:38:13.000Z"
-        },
-        {
-          "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-          "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-07T15:21:07.000Z"
         }
       ]
     },
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
+          "title": "New York Times to acquire film review platform Letterboxd",
+          "link": "https://www.cnbc.com/2026/12/07/new-york-times-letterboxd-acquisition.html",
+          "source": "CNBC",
+          "published": "2026-12-07T17:15:51.000Z"
+        },
+        {
+          "title": "Nvidia’s stock drops as 10-Q delay raises fresh questions for investors",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=551589b1-1062-4250-a70c-5dff13a8eac5&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-07T17:09:19.000Z"
+        },
+        {
           "title": "Blue Origin's valuation climbs after funding from Nvidia, Amazon, OpenAI",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5c4df6c1-0c4e-467e-8759-9157b1bd30ed&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-07T15:32:58.000Z"
-        },
-        {
-          "title": "S&P 500 and Nasdaq open lower, Dow wavers as Tesla, Nvidia shares decline",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=cbb25ed7-bf6a-40a5-a71d-c3801b61e41f&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-07T14:30:48.000Z"
-        },
-        {
-          "title": "New York Times to acquire film review platform Letterboxd",
-          "link": "https://www.cnbc.com/2026/12/07/new-york-times-letterboxd-acquisition.html",
-          "source": "CNBC",
-          "published": "2026-12-07T14:28:35.000Z"
         }
       ]
     },
@@ -54,6 +54,12 @@
       "key": "tech",
       "name": "Tech",
       "items": [
+        {
+          "title": "Reddit is now using age prediction globally",
+          "link": "https://www.theverge.com/tech/1051315/reddit-age-prediction-teen-restrictions",
+          "source": "The Verge",
+          "published": "2026-12-07T17:00:00.000Z"
+        },
         {
           "title": "Ars Live: How to make sure AI benefits society",
           "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
@@ -65,12 +71,6 @@
           "link": "https://www.theverge.com/tech/1051256/light-phone-app-store-tool-library",
           "source": "The Verge",
           "published": "2026-12-07T16:00:00.000Z"
-        },
-        {
-          "title": "The $3.5 trillion SpaceX-Tesla megamerger is dead before it even really started",
-          "link": "https://www.theverge.com/transportation/1051196/tesla-spacex-merger-ends-elon-musk-conflict",
-          "source": "The Verge",
-          "published": "2026-12-07T15:44:09.000Z"
         }
       ]
     }
