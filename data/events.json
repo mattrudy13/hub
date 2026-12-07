@@ -1,23 +1,9 @@
 {
-  "updated": "2026-12-07T00:20:51.087Z",
-  "from": "2026-12-07T00:20:50Z",
-  "to": "2026-12-21T00:20:50Z",
+  "updated": "2026-12-07T01:20:55.418Z",
+  "from": "2026-12-07T01:20:54Z",
+  "to": "2026-12-21T01:20:54Z",
   "radiusMiles": 25,
   "events": [
-    {
-      "id": "vv177Z_dGkX-fH4S",
-      "name": "Maria Bamford",
-      "date": "2026-12-06",
-      "time": "19:30",
-      "status": "onsale",
-      "kind": "Comedy",
-      "genre": "Comedy",
-      "venue": "Attucks Theatre",
-      "city": "Norfolk",
-      "url": "https://www.ticketmaster.com/maria-bamford-norfolk-virginia-12-06-2026/event/0100643FA153C573",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/a/1bb/27e1dbf1-1e21-42f3-b3c3-0ff8dddcd1bb_RETINA_PORTRAIT_16_9.jpg"
-    },
     {
       "id": "vv1AvZkfUGken72YX",
       "name": "BayPort Credit Union Holiday Trail of Lights",
