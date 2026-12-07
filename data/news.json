@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-07T21:20:45.934Z",
+  "updated": "2026-12-07T22:20:47.181Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "First images from NASA's Roman Space Telescope capture the universe like never before",
+          "link": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos",
+          "source": "NPR",
+          "published": "2026-12-07T21:57:52.000Z"
+        },
         {
           "title": "Nvidia shares fall further as Huang's affair delays financial filing",
           "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
@@ -17,12 +23,6 @@
           "link": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-07T20:59:09.000Z"
-        },
-        {
-          "title": "Tesla and SpaceX call off a merger — at least for now",
-          "link": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off",
-          "source": "NPR",
-          "published": "2026-12-07T15:38:23.000Z"
         }
       ]
     },
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
-          "title": "Dow, S&P 500 and Nasdaq sink as selloff in Nvidia, Tesla stocks weighs on tech",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b34992b6-1707-4fe0-989f-59678e2af9b8&mod=mw_rss_bulletins",
+          "title": "Is the AI encryption scare just a blip for bitcoin, or something worse?",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=00aa9d8f-ef56-4a77-bb7d-c12bde752c06&mod=mw_rss_bulletins",
           "source": "MarketWatch",
-          "published": "2026-12-07T21:05:59.000Z"
+          "published": "2026-12-07T22:14:02.000Z"
         },
         {
-          "title": "Watch out: Why this scary letter from Medicare may not be a scam",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f1730931-8773-4cd9-af8b-8b80add1b2a6&mod=mw_rss_bulletins",
+          "title": "Micron is ‘the canary in the AI coal mine,’ raising the stakes for earnings",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2fcca101-a777-4681-a97e-87f1e51d4b35&mod=mw_rss_bulletins",
           "source": "MarketWatch",
-          "published": "2026-12-07T19:49:30.000Z"
+          "published": "2026-12-07T21:34:22.000Z"
         },
         {
           "title": "New York Times to acquire film review platform Letterboxd",
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Amazon’s Echo Time is back down to its Black Friday price",
-          "link": "https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale",
-          "source": "The Verge",
-          "published": "2026-12-07T20:22:14.000Z"
-        },
-        {
-          "title": "Kindle books are getting author commentaries",
-          "link": "https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries",
-          "source": "The Verge",
-          "published": "2026-12-07T19:58:19.000Z"
-        },
-        {
-          "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
-          "link": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
+          "title": "New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head",
+          "link": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/",
           "source": "Ars Technica",
-          "published": "2026-12-07T19:02:43.000Z"
+          "published": "2026-12-07T22:07:54.000Z"
+        },
+        {
+          "title": "The Verge’s 2026 fitness and wellness gift guide",
+          "link": "https://www.theverge.com/gadgets/1021241/best-fitness-wellness-gifts-2026",
+          "source": "The Verge",
+          "published": "2026-12-07T22:04:32.000Z"
+        },
+        {
+          "title": "California orders wireless carriers to publish accurate signal strength maps",
+          "link": "https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps/",
+          "source": "Ars Technica",
+          "published": "2026-12-07T21:41:12.000Z"
         }
       ]
     }
