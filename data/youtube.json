@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T15:20:48.084Z",
+  "updated": "2026-12-07T16:21:02.255Z",
   "failed": [],
   "channels": [
     {
@@ -52,6 +52,13 @@
       "thumb": "https://yt3.ggpht.com/ytc/AIdro_kuXNVNDCc9eo0GH_AXQcDfAGPJuph3Mny_EcLfsUHzCkc=s88-c-k-c0x00ffffff-no-rj",
       "videos": [
         {
+          "id": "SPm4Hvj989w",
+          "title": "Committing Armed Robberies in GTA 6! (Spoiler Free)",
+          "published": "2026-12-07T16:00:01Z",
+          "thumb": "https://i.ytimg.com/vi/SPm4Hvj989w/mqdefault.jpg",
+          "seen": "2026-12-07T16:21:00.110Z"
+        },
+        {
           "id": "A7MrCSqhm5Y",
           "title": "Robbing ATMs For Money in GTA 6! (Spoiler Free)",
           "published": "2026-12-04T16:00:20Z",
@@ -78,13 +85,6 @@
           "published": "2026-11-06T16:00:34Z",
           "thumb": "https://i.ytimg.com/vi/d9vVBGhOJq8/mqdefault.jpg",
           "seen": "2026-11-06T16:20:48.110Z"
-        },
-        {
-          "id": "JgF0l6l1eKY",
-          "title": "Kraig & Hectors Final Scheme in GTA RP",
-          "published": "2026-10-30T15:00:12Z",
-          "thumb": "https://i.ytimg.com/vi/JgF0l6l1eKY/mqdefault.jpg",
-          "seen": "2026-10-30T15:21:05.240Z"
         }
       ]
     },
