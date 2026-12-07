@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T17:20:47.767Z",
+  "updated": "2026-12-07T18:20:45.998Z",
   "failed": [],
   "sections": [
     {
@@ -7,16 +7,16 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Former South African football star found murdered in Johannesburg",
-          "link": "https://www.bbc.co.uk/news/articles/ckg5r44qr111o?at_medium=RSS&at_campaign=rss",
+          "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+          "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-07T17:16:57.000Z"
+          "published": "2026-12-07T17:49:22.000Z"
         },
         {
-          "title": "Belgian murderer swaps clothes with daughter to escape prison",
-          "link": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
+          "title": "White House uses $300m in settlement funds for Trump's DC projects, reports say",
+          "link": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-07T17:08:23.000Z"
+          "published": "2026-12-07T17:38:53.000Z"
         },
         {
           "title": "Tesla and SpaceX call off a merger — at least for now",
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Reddit is now using age prediction globally",
-          "link": "https://www.theverge.com/tech/1051315/reddit-age-prediction-teen-restrictions",
+          "title": "Xbox now lets you sign in with a Google or Apple account",
+          "link": "https://www.theverge.com/news/1051349/xbox-account-google-apple-support-sign-in",
           "source": "The Verge",
-          "published": "2026-12-07T17:00:00.000Z"
+          "published": "2026-12-07T17:57:56.000Z"
         },
         {
-          "title": "Ars Live: How to make sure AI benefits society",
-          "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+          "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+          "link": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
           "source": "Ars Technica",
-          "published": "2026-12-07T16:00:39.000Z"
+          "published": "2026-12-07T17:52:54.000Z"
         },
         {
-          "title": "The Light Phone is getting its own kind of app store",
-          "link": "https://www.theverge.com/tech/1051256/light-phone-app-store-tool-library",
-          "source": "The Verge",
-          "published": "2026-12-07T16:00:00.000Z"
+          "title": "F1 in Abu Dhabi: Now no one has to drive these cars again",
+          "link": "https://arstechnica.com/cars/2026/12/f1-in-abu-dhabi-an-unexpectedly-good-race-even-if-the-stakes-were-low/",
+          "source": "Ars Technica",
+          "published": "2026-12-07T17:17:43.000Z"
         }
       ]
     }
