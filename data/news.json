@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-08T20:20:45.432Z",
+  "updated": "2026-12-08T21:20:45.916Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
+          "link": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers",
+          "source": "NPR",
+          "published": "2026-12-08T20:34:56.000Z"
+        },
         {
           "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
           "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
@@ -17,12 +23,6 @@
           "link": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-08T19:15:56.000Z"
-        },
-        {
-          "title": "Trump cut funding for an Arctic climate report. Scientists produced it anyway",
-          "link": "https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic",
-          "source": "NPR",
-          "published": "2026-12-08T19:00:00.000Z"
         }
       ]
     },
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
-          "title": "Dow up 300 points in final hour, S&P 500 and Nasdaq climbing as Fed meets",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=dc237a9d-61dd-4907-8282-72a453299f08&mod=mw_rss_bulletins",
+          "title": "Dow closes 300 points higher, S&P 500 and Nasdaq rise as Fed meeting kicks off",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a0a90fc7-f2c9-46b3-985e-1d71e1207c42&mod=mw_rss_bulletins",
           "source": "MarketWatch",
-          "published": "2026-12-08T20:02:30.000Z"
+          "published": "2026-12-08T21:04:43.000Z"
         },
         {
-          "title": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=1b6f343b-ebf7-4835-b22e-5eb80b425b7d&mod=mw_rss_bulletins",
+          "title": "A fresh batch of SpaceX shares is about to hit the market after the close",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d6af28f7-0ccf-4a04-9bf0-005248cb53bb&mod=mw_rss_bulletins",
           "source": "MarketWatch",
-          "published": "2026-12-08T19:11:41.000Z"
+          "published": "2026-12-08T20:38:19.000Z"
         },
         {
           "title": "Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video",
@@ -55,16 +55,16 @@
       "name": "Tech",
       "items": [
         {
+          "title": "US government loosens block on wind power approvals",
+          "link": "https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/",
+          "source": "Ars Technica",
+          "published": "2026-12-08T20:14:43.000Z"
+        },
+        {
           "title": "Trump admin can't block Utah gambling laws, US judge rules in Kalshi case",
           "link": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/",
           "source": "Ars Technica",
           "published": "2026-12-08T20:04:38.000Z"
-        },
-        {
-          "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
-          "link": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
-          "source": "Ars Technica",
-          "published": "2026-12-08T19:53:50.000Z"
         },
         {
           "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
