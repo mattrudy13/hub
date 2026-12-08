@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T12:20:46.435Z",
+  "updated": "2026-12-08T13:20:51.423Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-          "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-08T12:18:11.000Z"
-        },
-        {
           "title": "Far right takes power in German state for first time since World War Two",
           "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-08T12:00:20.000Z"
+          "published": "2026-12-08T12:47:17.000Z"
         },
         {
-          "title": "SCOTUS weighs voter registration case. And, Trump to use TikTok settlement for arch",
-          "link": "https://www.npr.org/2026/12/08/g-s1-158048/up-first-newsltter-tiktok-trump-arch-scotus-nvra-kennedy-center-honors",
+          "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
+          "link": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-08T12:34:08.000Z"
+        },
+        {
+          "title": "A far-right party will lead a German state for the first time since the Nazi era",
+          "link": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
           "source": "NPR",
-          "published": "2026-12-08T11:57:52.000Z"
+          "published": "2026-12-08T12:29:28.000Z"
         }
       ]
     },
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
+          "title": "Economic calendar: Trade-balance data due as Fed interest-rate setters gather",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a3836cca-9adf-4082-ba96-18b3fbaa2499&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-08T12:52:51.000Z"
+        },
+        {
           "title": "As prices rise, a growing share of retirees say they saved far too little",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=da2b2fe1-6e5f-4c87-a701-8376568bc81f&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-08T00:29:50.000Z"
-        },
-        {
-          "title": "Watch out: Why this scary letter from Medicare may not be a scam",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e3de7bb1-619e-458b-9825-5503c27f2e3a&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-07T23:11:31.000Z"
         },
         {
           "title": "New York Times to acquire film review platform Letterboxd",
@@ -55,14 +55,14 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Laptops in 2026 are all about the haves and the have-nots",
-          "link": "https://www.theverge.com/gadgets/1050689/2026-laptops-year-in-review-macbook-neo-windows-pc-nvidia",
+          "title": "The year the techlash came to city council",
+          "link": "https://www.theverge.com/policy/1051418/techlash-2026-data-centers-flock-city-council",
           "source": "The Verge",
-          "published": "2026-12-08T12:00:00.000Z"
+          "published": "2026-12-08T13:00:00.000Z"
         },
         {
-          "title": "Instagram will alert parents when teens interact with likely sextortion scammers",
-          "link": "https://www.theverge.com/tech/1051801/instagram-meta-sextortion-scam-accounts-teens-parent-alerts",
+          "title": "Laptops in 2026 are all about the haves and the have-nots",
+          "link": "https://www.theverge.com/gadgets/1050689/2026-laptops-year-in-review-macbook-neo-windows-pc-nvidia",
           "source": "The Verge",
           "published": "2026-12-08T12:00:00.000Z"
         },
