@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T02:20:51.196Z",
+  "updated": "2026-12-08T03:20:58.204Z",
   "failed": [],
   "sections": [
     {
@@ -55,6 +55,12 @@
       "name": "Tech",
       "items": [
         {
+          "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
+          "link": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
+          "source": "Ars Technica",
+          "published": "2026-12-08T02:25:21.000Z"
+        },
+        {
           "title": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
           "link": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox",
           "source": "The Verge",
@@ -65,12 +71,6 @@
           "link": "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike",
           "source": "The Verge",
           "published": "2026-12-07T23:51:17.000Z"
-        },
-        {
-          "title": "Recovered files expose years of bar exam tampering in Arkansas",
-          "link": "https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/",
-          "source": "Ars Technica",
-          "published": "2026-12-07T22:30:19.000Z"
         }
       ]
     }
