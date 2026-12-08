@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T05:20:48.658Z",
+  "updated": "2026-12-08T11:20:47.083Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Federal court blocks Trump administration's posting of unredacted 'USAID files'",
-          "link": "https://www.npr.org/2026/12/07/g-s1-157890/trump-administration-usaid",
-          "source": "NPR",
-          "published": "2026-12-07T22:59:54.000Z"
-        },
-        {
-          "title": "First images from NASA's Roman Space Telescope capture the universe like never before",
-          "link": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos",
-          "source": "NPR",
-          "published": "2026-12-07T21:57:52.000Z"
-        },
-        {
-          "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-          "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+          "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+          "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-07T21:16:30.000Z"
+          "published": "2026-12-08T11:17:32.000Z"
+        },
+        {
+          "title": "German far-right AfD close to power as eastern state MPs hold pivotal vote",
+          "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-08T11:15:54.000Z"
+        },
+        {
+          "title": "A Supreme Court case tests the limits of a state's power over voter registration",
+          "link": "https://www.npr.org/2026/12/08/nx-s1-6065568/supreme-court-rnc-mi-familia-vota-republican",
+          "source": "NPR",
+          "published": "2026-12-08T10:00:00.000Z"
         }
       ]
     },
