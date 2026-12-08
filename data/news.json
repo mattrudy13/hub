@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T18:20:46.165Z",
+  "updated": "2026-12-08T19:20:46.084Z",
   "failed": [],
   "sections": [
     {
@@ -10,19 +10,19 @@
           "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
           "link": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-08T18:10:39.000Z"
+          "published": "2026-12-08T19:15:56.000Z"
         },
         {
-          "title": "Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
+          "title": "Trump cut funding for an Arctic climate report. Scientists produced it anyway",
+          "link": "https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic",
+          "source": "NPR",
+          "published": "2026-12-08T19:00:00.000Z"
+        },
+        {
+          "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
           "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-08T17:54:28.000Z"
-        },
-        {
-          "title": "A 27-year-old died of Ebola. In the chaotic aftermath, nothing seemed to go right",
-          "link": "https://www.npr.org/2026/12/08/g-s1-156810/ebola-death-burial-democratic-republic-of-congo",
-          "source": "NPR",
-          "published": "2026-12-08T15:48:09.000Z"
+          "published": "2026-12-08T18:58:15.000Z"
         }
       ]
     },
@@ -30,6 +30,12 @@
       "key": "business",
       "name": "Business",
       "items": [
+        {
+          "title": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=1b6f343b-ebf7-4835-b22e-5eb80b425b7d&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-08T19:11:41.000Z"
+        },
         {
           "title": "DOJ charges Chinese executive working for Megaspeed of diverting Nvidia chips",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=ce351f8e-7e56-4992-bb05-7d599d597ae2&mod=mw_rss_bulletins",
@@ -41,12 +47,6 @@
           "link": "https://www.cnbc.com/2026/12/08/amazon-kai-cenat-creator-deal.html",
           "source": "CNBC",
           "published": "2026-12-08T15:48:48.000Z"
-        },
-        {
-          "title": "An argument that tech stocks have become a ‘screaming buy’",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=3870312d-9140-45db-821f-0c871480f369&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-08T15:03:52.000Z"
         }
       ]
     },
@@ -55,16 +55,16 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Xbox brings GTA VI to Samsung’s smart TVs, no console required",
-          "link": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs",
+          "title": "A data center trade group set new standards for companies",
+          "link": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
           "source": "The Verge",
-          "published": "2026-12-08T18:14:38.000Z"
+          "published": "2026-12-08T18:46:52.000Z"
         },
         {
-          "title": "Canva’s new AI agent can design across its entire platform",
-          "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+          "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+          "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
           "source": "The Verge",
-          "published": "2026-12-08T18:00:00.000Z"
+          "published": "2026-12-08T18:21:20.000Z"
         },
         {
           "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
