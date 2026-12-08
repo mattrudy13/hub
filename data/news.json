@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T22:20:45.691Z",
+  "updated": "2026-12-08T23:20:46.274Z",
   "failed": [],
   "sections": [
     {
@@ -10,7 +10,7 @@
           "title": "What we know about New York subway killing of chef Liang Jie Cai",
           "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-08T21:42:10.000Z"
+          "published": "2026-12-08T23:10:52.000Z"
         },
         {
           "title": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
+          "title": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
+          "link": "https://www.cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html",
+          "source": "CNBC",
+          "published": "2026-12-08T23:20:30.000Z"
+        },
+        {
           "title": "Lululemon says it will exit footwear category, reports declining sales",
           "link": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
           "source": "CNBC",
-          "published": "2026-12-08T22:01:48.000Z"
+          "published": "2026-12-08T23:19:51.000Z"
         },
         {
-          "title": "Dow closes 300 points higher, S&P 500 and Nasdaq rise as Fed meeting kicks off",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a0a90fc7-f2c9-46b3-985e-1d71e1207c42&mod=mw_rss_bulletins",
+          "title": "Investors are anxious ahead of Fed’s interest-rate decision. Here's why.",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=6b1977d3-5c00-4658-81e1-62913734aed0&mod=mw_rss_bulletins",
           "source": "MarketWatch",
-          "published": "2026-12-08T21:04:43.000Z"
-        },
-        {
-          "title": "A fresh batch of SpaceX shares is about to hit the market after the close",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d6af28f7-0ccf-4a04-9bf0-005248cb53bb&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-08T20:38:19.000Z"
+          "published": "2026-12-08T22:30:48.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Classic Outlook lives on as Microsoft scraps automatic 2027 migration",
+          "link": "https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/",
+          "source": "Ars Technica",
+          "published": "2026-12-08T23:09:00.000Z"
+        },
+        {
+          "title": "Skydance’s co-CEO thinks it could be as big as YouTube",
+          "link": "https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube",
+          "source": "The Verge",
+          "published": "2026-12-08T22:37:20.000Z"
+        },
+        {
           "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
           "source": "The Verge",
           "published": "2026-12-08T21:31:00.000Z"
-        },
-        {
-          "title": "Apple’s robot HomeView may launch next year",
-          "link": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
-          "source": "The Verge",
-          "published": "2026-12-08T21:25:51.000Z"
-        },
-        {
-          "title": "US government loosens block on wind power approvals",
-          "link": "https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/",
-          "source": "Ars Technica",
-          "published": "2026-12-08T20:14:43.000Z"
         }
       ]
     }
