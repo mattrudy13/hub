@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T16:20:45.891Z",
+  "updated": "2026-12-08T17:20:54.065Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-          "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+          "title": "Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
+          "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-08T15:59:24.000Z"
+          "published": "2026-12-08T17:10:12.000Z"
+        },
+        {
+          "title": "Far right takes power in German state for first time since World War Two",
+          "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-08T16:56:50.000Z"
         },
         {
           "title": "A 27-year-old died of Ebola. In the chaotic aftermath, nothing seemed to go right",
           "link": "https://www.npr.org/2026/12/08/g-s1-156810/ebola-death-burial-democratic-republic-of-congo",
           "source": "NPR",
           "published": "2026-12-08T15:48:09.000Z"
-        },
-        {
-          "title": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
-          "link": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-08T15:16:32.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
-          "link": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+          "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+          "link": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+          "source": "Ars Technica",
+          "published": "2026-12-08T17:14:00.000Z"
+        },
+        {
+          "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+          "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
           "source": "The Verge",
-          "published": "2026-12-08T16:00:00.000Z"
+          "published": "2026-12-08T17:00:00.000Z"
         },
         {
-          "title": "The EV market isn't getting a fair shake in America",
-          "link": "https://arstechnica.com/cars/2026/12/automakers-say-ev-demand-is-weak-but-are-they-making-enough-to-find-out/",
+          "title": "Toba supervolcano has fuel for eruptions, but not as big as its past ones",
+          "link": "https://arstechnica.com/science/2026/12/toba-supervolcano-has-fuel-for-eruptions-but-not-as-big-as-its-past-ones/",
           "source": "Ars Technica",
-          "published": "2026-12-08T15:00:12.000Z"
-        },
-        {
-          "title": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
-          "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-          "source": "Ars Technica",
-          "published": "2026-12-08T14:30:39.000Z"
+          "published": "2026-12-08T16:52:35.000Z"
         }
       ]
     }
