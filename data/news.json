@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T00:20:46.320Z",
+  "updated": "2026-12-08T01:20:46.852Z",
   "failed": [],
   "sections": [
     {
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
+          "title": "As prices rise, a growing share of retirees say they saved far too little",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=da2b2fe1-6e5f-4c87-a701-8376568bc81f&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-08T00:29:50.000Z"
+        },
+        {
           "title": "Watch out: Why this scary letter from Medicare may not be a scam",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e3de7bb1-619e-458b-9825-5503c27f2e3a&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-07T23:11:31.000Z"
-        },
-        {
-          "title": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d92c0160-89ef-4619-b49f-82fb2bdbe839&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-07T23:10:36.000Z"
         },
         {
           "title": "New York Times to acquire film review platform Letterboxd",
@@ -55,16 +55,16 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
+          "link": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox",
+          "source": "The Verge",
+          "published": "2026-12-08T00:40:03.000Z"
+        },
+        {
           "title": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
           "link": "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike",
           "source": "The Verge",
           "published": "2026-12-07T23:51:17.000Z"
-        },
-        {
-          "title": "Here are the first photos from NASA’s new Roman Space Telescope",
-          "link": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
-          "source": "The Verge",
-          "published": "2026-12-07T23:46:01.000Z"
         },
         {
           "title": "Recovered files expose years of bar exam tampering in Arkansas",

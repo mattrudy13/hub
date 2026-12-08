@@ -1,23 +1,9 @@
 {
-  "updated": "2026-12-08T00:20:50.523Z",
-  "from": "2026-12-08T00:20:49Z",
-  "to": "2026-12-22T00:20:49Z",
+  "updated": "2026-12-08T01:20:50.690Z",
+  "from": "2026-12-08T01:20:50Z",
+  "to": "2026-12-22T01:20:50Z",
   "radiusMiles": 25,
   "events": [
-    {
-      "id": "vv1AvZkftGkdQDLQq",
-      "name": "Jason Bonham's Led Zeppelin Evening",
-      "date": "2026-12-07",
-      "time": "20:00",
-      "status": "onsale",
-      "kind": "Music",
-      "genre": null,
-      "venue": "The Dome by Rutter Mills",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/jason-bonhams-led-zeppelin-evening-virginia-beach-virginia-12-07-2026/event/01006529DAEDF69D",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/a/2dd/442cd707-df65-4781-9aa8-eec39540d2dd_1619761_RETINA_PORTRAIT_16_9.jpg"
-    },
     {
       "id": "vv1A8vPuvGA1u_yR",
       "name": "BayPort Credit Union Holiday Trail of Lights",
