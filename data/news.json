@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T23:20:44.825Z",
+  "updated": "2026-12-08T00:20:46.320Z",
   "failed": [],
   "sections": [
     {
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
+          "link": "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike",
+          "source": "The Verge",
+          "published": "2026-12-07T23:51:17.000Z"
+        },
+        {
+          "title": "Here are the first photos from NASA’s new Roman Space Telescope",
+          "link": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
+          "source": "The Verge",
+          "published": "2026-12-07T23:46:01.000Z"
+        },
+        {
           "title": "Recovered files expose years of bar exam tampering in Arkansas",
           "link": "https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/",
           "source": "Ars Technica",
           "published": "2026-12-07T22:30:19.000Z"
-        },
-        {
-          "title": "New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head",
-          "link": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/",
-          "source": "Ars Technica",
-          "published": "2026-12-07T22:07:54.000Z"
-        },
-        {
-          "title": "The Verge’s 2026 fitness and wellness gift guide",
-          "link": "https://www.theverge.com/gadgets/1021241/best-fitness-wellness-gifts-2026",
-          "source": "The Verge",
-          "published": "2026-12-07T22:04:32.000Z"
         }
       ]
     }
