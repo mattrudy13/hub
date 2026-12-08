@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T11:20:47.083Z",
+  "updated": "2026-12-08T12:20:46.435Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-          "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+          "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+          "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-08T11:17:32.000Z"
+          "published": "2026-12-08T12:18:11.000Z"
         },
         {
-          "title": "German far-right AfD close to power as eastern state MPs hold pivotal vote",
+          "title": "Far right takes power in German state for first time since World War Two",
           "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-08T11:15:54.000Z"
+          "published": "2026-12-08T12:00:20.000Z"
         },
         {
-          "title": "A Supreme Court case tests the limits of a state's power over voter registration",
-          "link": "https://www.npr.org/2026/12/08/nx-s1-6065568/supreme-court-rnc-mi-familia-vota-republican",
+          "title": "SCOTUS weighs voter registration case. And, Trump to use TikTok settlement for arch",
+          "link": "https://www.npr.org/2026/12/08/g-s1-158048/up-first-newsltter-tiktok-trump-arch-scotus-nvra-kennedy-center-honors",
           "source": "NPR",
-          "published": "2026-12-08T10:00:00.000Z"
+          "published": "2026-12-08T11:57:52.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Laptops in 2026 are all about the haves and the have-nots",
+          "link": "https://www.theverge.com/gadgets/1050689/2026-laptops-year-in-review-macbook-neo-windows-pc-nvidia",
+          "source": "The Verge",
+          "published": "2026-12-08T12:00:00.000Z"
+        },
+        {
+          "title": "Instagram will alert parents when teens interact with likely sextortion scammers",
+          "link": "https://www.theverge.com/tech/1051801/instagram-meta-sextortion-scam-accounts-teens-parent-alerts",
+          "source": "The Verge",
+          "published": "2026-12-08T12:00:00.000Z"
+        },
+        {
           "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
           "link": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
           "source": "Ars Technica",
           "published": "2026-12-08T02:25:21.000Z"
-        },
-        {
-          "title": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
-          "link": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox",
-          "source": "The Verge",
-          "published": "2026-12-08T00:40:03.000Z"
-        },
-        {
-          "title": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
-          "link": "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike",
-          "source": "The Verge",
-          "published": "2026-12-07T23:51:17.000Z"
         }
       ]
     }
