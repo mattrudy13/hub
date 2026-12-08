@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T13:20:51.423Z",
+  "updated": "2026-12-08T14:20:46.813Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Far right takes power in German state for first time since World War Two",
-          "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+          "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+          "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-08T12:47:17.000Z"
+          "published": "2026-12-08T14:10:15.000Z"
         },
         {
-          "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
-          "link": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-08T12:34:08.000Z"
-        },
-        {
-          "title": "A far-right party will lead a German state for the first time since the Nazi era",
-          "link": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
+          "title": "Chinese chef's U.S. death sparks outrage in China as Asian stars pay tribute",
+          "link": "https://www.npr.org/2026/12/08/g-s1-158058/chinese-chefs-us-death-sparks-outrage-in-china-as-asian-stars-pay-tribute",
           "source": "NPR",
-          "published": "2026-12-08T12:29:28.000Z"
+          "published": "2026-12-08T13:59:29.000Z"
+        },
+        {
+          "title": "Alexandria Ocasio-Cortez says she will run for U.S. Senate",
+          "link": "https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate",
+          "source": "NPR",
+          "published": "2026-12-08T13:58:43.000Z"
         }
       ]
     },
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
+          "title": "Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video",
+          "link": "https://www.cnbc.com/2026/12/08/amazon-kai-cenat-creator-deal.html",
+          "source": "CNBC",
+          "published": "2026-12-08T14:00:01.000Z"
+        },
+        {
+          "title": "Nvidia’s stock looks set to snap four-session losing streak — live updates",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=1d6bbf12-e326-4188-9a46-c658128a1181&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-08T13:44:50.000Z"
+        },
+        {
           "title": "Economic calendar: Trade-balance data due as Fed interest-rate setters gather",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a3836cca-9adf-4082-ba96-18b3fbaa2499&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-08T12:52:51.000Z"
-        },
-        {
-          "title": "As prices rise, a growing share of retirees say they saved far too little",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=da2b2fe1-6e5f-4c87-a701-8376568bc81f&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-08T00:29:50.000Z"
-        },
-        {
-          "title": "New York Times to acquire film review platform Letterboxd",
-          "link": "https://www.cnbc.com/2026/12/07/new-york-times-letterboxd-acquisition.html",
-          "source": "CNBC",
-          "published": "2026-12-07T17:15:51.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "The year the techlash came to city council",
-          "link": "https://www.theverge.com/policy/1051418/techlash-2026-data-centers-flock-city-council",
-          "source": "The Verge",
-          "published": "2026-12-08T13:00:00.000Z"
-        },
-        {
-          "title": "Laptops in 2026 are all about the haves and the have-nots",
-          "link": "https://www.theverge.com/gadgets/1050689/2026-laptops-year-in-review-macbook-neo-windows-pc-nvidia",
-          "source": "The Verge",
-          "published": "2026-12-08T12:00:00.000Z"
-        },
-        {
-          "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
-          "link": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
+          "title": "Unistellar Envision review: Smart binoculars at a stupid price",
+          "link": "https://arstechnica.com/gadgets/2026/12/unistellar-envision-review-smart-binoculars-at-a-stupid-price/",
           "source": "Ars Technica",
-          "published": "2026-12-08T02:25:21.000Z"
+          "published": "2026-12-08T14:12:55.000Z"
+        },
+        {
+          "title": "After efficiency and performance, Lucid’s new platform focuses on cost",
+          "link": "https://arstechnica.com/cars/2026/12/after-efficiency-and-performance-lucids-new-platform-focuses-on-cost/",
+          "source": "Ars Technica",
+          "published": "2026-12-08T14:00:17.000Z"
+        },
+        {
+          "title": "Roblox’s AI game-making tool is rolling out in the US",
+          "link": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us",
+          "source": "The Verge",
+          "published": "2026-12-08T14:00:00.000Z"
         }
       ]
     }
