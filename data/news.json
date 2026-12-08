@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T17:20:54.065Z",
+  "updated": "2026-12-08T18:20:46.165Z",
   "failed": [],
   "sections": [
     {
@@ -7,16 +7,16 @@
       "name": "US & World",
       "items": [
         {
+          "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+          "link": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-08T18:10:39.000Z"
+        },
+        {
           "title": "Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
           "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-08T17:10:12.000Z"
-        },
-        {
-          "title": "Far right takes power in German state for first time since World War Two",
-          "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-08T16:56:50.000Z"
+          "published": "2026-12-08T17:54:28.000Z"
         },
         {
           "title": "A 27-year-old died of Ebola. In the chaotic aftermath, nothing seemed to go right",
@@ -31,6 +31,12 @@
       "name": "Business",
       "items": [
         {
+          "title": "DOJ charges Chinese executive working for Megaspeed of diverting Nvidia chips",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=ce351f8e-7e56-4992-bb05-7d599d597ae2&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-08T17:53:53.000Z"
+        },
+        {
           "title": "Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video",
           "link": "https://www.cnbc.com/2026/12/08/amazon-kai-cenat-creator-deal.html",
           "source": "CNBC",
@@ -41,12 +47,6 @@
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=3870312d-9140-45db-821f-0c871480f369&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-08T15:03:52.000Z"
-        },
-        {
-          "title": "U.S. stock indexes rise at open as tech-sector selloff abates — live updates",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f2d38c47-8722-409f-b518-eb83e906b0ec&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-08T14:34:47.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
-          "link": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
-          "source": "Ars Technica",
-          "published": "2026-12-08T17:14:00.000Z"
-        },
-        {
-          "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
-          "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+          "title": "Xbox brings GTA VI to Samsung’s smart TVs, no console required",
+          "link": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs",
           "source": "The Verge",
-          "published": "2026-12-08T17:00:00.000Z"
+          "published": "2026-12-08T18:14:38.000Z"
         },
         {
-          "title": "Toba supervolcano has fuel for eruptions, but not as big as its past ones",
-          "link": "https://arstechnica.com/science/2026/12/toba-supervolcano-has-fuel-for-eruptions-but-not-as-big-as-its-past-ones/",
+          "title": "Canva’s new AI agent can design across its entire platform",
+          "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+          "source": "The Verge",
+          "published": "2026-12-08T18:00:00.000Z"
+        },
+        {
+          "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+          "link": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
           "source": "Ars Technica",
-          "published": "2026-12-08T16:52:35.000Z"
+          "published": "2026-12-08T17:53:05.000Z"
         }
       ]
     }
