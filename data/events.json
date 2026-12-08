@@ -1,23 +1,9 @@
 {
-  "updated": "2026-12-08T04:20:49.214Z",
-  "from": "2026-12-08T04:20:48Z",
-  "to": "2026-12-22T04:20:48Z",
+  "updated": "2026-12-08T05:20:52.635Z",
+  "from": "2026-12-08T05:20:51Z",
+  "to": "2026-12-22T05:20:51Z",
   "radiusMiles": 25,
   "events": [
-    {
-      "id": "vv1A8vPuvGA1u_yR",
-      "name": "BayPort Credit Union Holiday Trail of Lights",
-      "date": "2026-12-07",
-      "time": null,
-      "status": "offsale",
-      "kind": "Other",
-      "genre": "Holiday",
-      "venue": "Virginia Aquarium",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/bayport-credit-union-holiday-trail-of-virginia-beach-virginia-12-07-2026/event/010065341A359E6F",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/a/cfd/a9f98386-edad-4051-94f7-f1d811ea1cfd_RETINA_PORTRAIT_16_9.jpg"
-    },
     {
       "id": "Z7r9jZ1A7J8_a",
       "name": "Dave Koz Christmas",
@@ -1109,6 +1095,20 @@
       "url": "https://www.ticketmaster.com/world-ballet-company-the-nutcracker-with-norfolk-virginia-12-21-2026/event/01006491DF975C83",
       "priceMin": null,
       "image": "https://s1.ticketm.net/dam/a/ebe/b76ccc52-aee4-40e1-91c3-c44c7110eebe_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "vv168vPut83Z75C51",
+      "name": "BayPort Credit Union Holiday Trail of Lights",
+      "date": "2026-12-21",
+      "time": null,
+      "status": "onsale",
+      "kind": "Other",
+      "genre": "Holiday",
+      "venue": "Virginia Aquarium",
+      "city": "Virginia Beach",
+      "url": "https://www.ticketmaster.com/bayport-credit-union-holiday-trail-of-virginia-beach-virginia-12-21-2026/event/010065369412ADA9",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/a/cfd/a9f98386-edad-4051-94f7-f1d811ea1cfd_RETINA_PORTRAIT_16_9.jpg"
     }
   ]
 }
