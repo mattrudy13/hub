@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-09T02:20:45.021Z",
+  "updated": "2026-12-09T03:20:46.426Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+          "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-09T02:54:35.000Z"
+        },
         {
           "title": "How ChatGPT helped Canadian school shooter plan an attack and avoid detection",
           "link": "https://www.npr.org/2026/12/08/nx-s1-6069908/openai-chatgpt-tumbler-ridge-mass-shooting",
@@ -17,12 +23,6 @@
           "link": "https://www.npr.org/2026/12/09/g-s1-158076/hiv-aids-usaid-zambia",
           "source": "NPR",
           "published": "2026-12-09T00:00:54.000Z"
-        },
-        {
-          "title": "What we know about New York subway killing of chef Liang Jie Cai",
-          "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-08T23:10:52.000Z"
         }
       ]
     },
