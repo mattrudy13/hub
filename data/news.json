@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-08T23:20:46.274Z",
+  "updated": "2026-12-09T00:20:55.938Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "It's the first study to gauge what actually happened with HIV deaths after USAID cuts",
+          "link": "https://www.npr.org/2026/12/09/g-s1-158076/hiv-aids-usaid-zambia",
+          "source": "NPR",
+          "published": "2026-12-09T00:00:54.000Z"
+        },
         {
           "title": "What we know about New York subway killing of chef Liang Jie Cai",
           "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
@@ -17,12 +23,6 @@
           "link": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers",
           "source": "NPR",
           "published": "2026-12-08T20:34:56.000Z"
-        },
-        {
-          "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-          "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-08T19:31:06.000Z"
         }
       ]
     },
@@ -34,19 +34,19 @@
           "title": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
           "link": "https://www.cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html",
           "source": "CNBC",
-          "published": "2026-12-08T23:20:30.000Z"
+          "published": "2026-12-08T23:58:53.000Z"
+        },
+        {
+          "title": "Has inflation peaked? This bond giant says yes.",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d3731110-f2ba-475d-9221-edd9ed6b77ee&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-08T23:47:45.000Z"
         },
         {
           "title": "Lululemon says it will exit footwear category, reports declining sales",
           "link": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
           "source": "CNBC",
           "published": "2026-12-08T23:19:51.000Z"
-        },
-        {
-          "title": "Investors are anxious ahead of Fed’s interest-rate decision. Here's why.",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=6b1977d3-5c00-4658-81e1-62913734aed0&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-08T22:30:48.000Z"
         }
       ]
     },
@@ -55,7 +55,13 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Classic Outlook lives on as Microsoft scraps automatic 2027 migration",
+          "title": "Man lands in ICU after eating bear meat salad riddled with sinister worms",
+          "link": "https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms/",
+          "source": "Ars Technica",
+          "published": "2026-12-08T23:27:28.000Z"
+        },
+        {
+          "title": "Outlook classic users will dodge a 2027 forced migration bullet",
           "link": "https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/",
           "source": "Ars Technica",
           "published": "2026-12-08T23:09:00.000Z"
@@ -65,12 +71,6 @@
           "link": "https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube",
           "source": "The Verge",
           "published": "2026-12-08T22:37:20.000Z"
-        },
-        {
-          "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-          "source": "The Verge",
-          "published": "2026-12-08T21:31:00.000Z"
         }
       ]
     }
