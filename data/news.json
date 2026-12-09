@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T18:20:46.139Z",
+  "updated": "2026-12-09T19:20:48.140Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Watch the moment Diana's iconic 'revenge dress' sells for $5.8m",
-          "link": "https://www.bbc.co.uk/news/videos/c6d91p4x35ngo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-09T16:55:04.000Z"
-        },
-        {
-          "title": "Jensen Huang didn't start the leather jacket trend, and he won't end it either",
-          "link": "https://www.npr.org/2026/12/09/nx-s1-6068124/leather-jacket-jensen-huang-nvidia",
+          "title": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
+          "link": "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation",
           "source": "NPR",
-          "published": "2026-12-09T16:20:13.000Z"
+          "published": "2026-12-09T19:05:41.000Z"
         },
         {
-          "title": "Elephant grave offers rare glimpse into life of early humans",
-          "link": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss",
+          "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+          "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-09T16:15:16.000Z"
+          "published": "2026-12-09T18:53:01.000Z"
+        },
+        {
+          "title": "Republicans are on divergent paths as they try to avoid another government shutdown",
+          "link": "https://www.npr.org/2026/12/09/nx-s1-6070659/government-funding-congress-shutdown",
+          "source": "NPR",
+          "published": "2026-12-09T18:20:36.000Z"
         }
       ]
     },
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
-          "title": "These inflation numbers will be key to the Fed’s interest-rate hikes in 2027",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b96e0464-6ccd-4f75-9f90-39c2a89ef533&mod=mw_rss_bulletins",
+          "title": "PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround",
+          "link": "https://www.cnbc.com/2026/12/09/pepsico-shakes-up-north-american-leadership-halts-supply-chain-integration.html",
+          "source": "CNBC",
+          "published": "2026-12-09T19:05:14.000Z"
+        },
+        {
+          "title": "Fed lifts interest rates by quarter point, sees two more hikes next year — live",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=fc67df3b-70d9-4ae4-86e7-b3f134951193&mod=mw_rss_bulletins",
           "source": "MarketWatch",
-          "published": "2026-12-09T18:08:58.000Z"
+          "published": "2026-12-09T19:02:24.000Z"
         },
         {
           "title": "Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla",
           "link": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
           "source": "CNBC",
-          "published": "2026-12-09T18:05:58.000Z"
-        },
-        {
-          "title": "PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround",
-          "link": "https://www.cnbc.com/2026/12/09/pepsico-shakes-up-north-american-leadership-halts-supply-chain-integration.html",
-          "source": "CNBC",
-          "published": "2026-12-09T17:59:12.000Z"
+          "published": "2026-12-09T18:31:49.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Europe's dog breeds can be traced back to the Middle Ages",
+          "link": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
+          "source": "Ars Technica",
+          "published": "2026-12-09T19:11:57.000Z"
+        },
+        {
+          "title": "SteelSeries’ lightweight gaming headset is on sale for under $70 for the first time",
+          "link": "https://www.theverge.com/gadgets/1052959/steelseries-arctis-nova-3-headset-macbook-neo-deal-sale",
+          "source": "The Verge",
+          "published": "2026-12-09T18:31:46.000Z"
+        },
+        {
           "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
           "link": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
           "source": "The Verge",
           "published": "2026-12-09T18:20:18.000Z"
-        },
-        {
-          "title": "Kodak brings back microfilm as a backup against digital data loss",
-          "link": "https://www.theverge.com/tech/1053033/kodak-brings-back-microfilm-as-a-backup-against-digital-data-loss",
-          "source": "The Verge",
-          "published": "2026-12-09T18:19:40.000Z"
-        },
-        {
-          "title": "Kodak revives microfilm production as analog backup with 500-year shelf life",
-          "link": "https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life/",
-          "source": "Ars Technica",
-          "published": "2026-12-09T17:57:19.000Z"
         }
       ]
     }
