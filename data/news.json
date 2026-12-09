@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T17:20:47.336Z",
+  "updated": "2026-12-09T18:20:46.139Z",
   "failed": [],
   "sections": [
     {
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
+          "title": "These inflation numbers will be key to the Fed’s interest-rate hikes in 2027",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b96e0464-6ccd-4f75-9f90-39c2a89ef533&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-09T18:08:58.000Z"
+        },
+        {
           "title": "Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla",
           "link": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
           "source": "CNBC",
-          "published": "2026-12-09T16:47:59.000Z"
+          "published": "2026-12-09T18:05:58.000Z"
         },
         {
-          "title": "The Fed's decision is just hours away. Here's what to know.",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e2656dcf-e596-41c0-b4d1-860f20fe82ae&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-09T16:06:40.000Z"
-        },
-        {
-          "title": "Southwest Airlines to build largest airport lounge in the U.S. in Denver",
-          "link": "https://www.cnbc.com/2026/12/09/southwest-airlines-denver-lounge.html",
+          "title": "PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround",
+          "link": "https://www.cnbc.com/2026/12/09/pepsico-shakes-up-north-american-leadership-halts-supply-chain-integration.html",
           "source": "CNBC",
-          "published": "2026-12-09T15:16:07.000Z"
+          "published": "2026-12-09T17:59:12.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "The 6G hype cycle has just begun",
-          "link": "https://www.theverge.com/tech/1052944/fcc-6g-now-hype-cycle",
+          "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+          "link": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
           "source": "The Verge",
-          "published": "2026-12-09T16:59:24.000Z"
+          "published": "2026-12-09T18:20:18.000Z"
         },
         {
-          "title": "The Verge’s guide to the best gifts under $100",
-          "link": "https://www.theverge.com/gadgets/1028004/best-gifts-under-100-2026",
+          "title": "Kodak brings back microfilm as a backup against digital data loss",
+          "link": "https://www.theverge.com/tech/1053033/kodak-brings-back-microfilm-as-a-backup-against-digital-data-loss",
           "source": "The Verge",
-          "published": "2026-12-09T16:00:34.000Z"
+          "published": "2026-12-09T18:19:40.000Z"
         },
         {
-          "title": "Chiding EPA, scientists say it’s clear climate change impacts health",
-          "link": "https://arstechnica.com/science/2026/12/chiding-epa-scientists-say-its-clear-climate-change-impacts-health/",
+          "title": "Kodak revives microfilm production as analog backup with 500-year shelf life",
+          "link": "https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life/",
           "source": "Ars Technica",
-          "published": "2026-12-09T15:13:00.000Z"
+          "published": "2026-12-09T17:57:19.000Z"
         }
       ]
     }
