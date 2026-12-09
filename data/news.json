@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T15:20:47.180Z",
+  "updated": "2026-12-09T16:20:48.725Z",
   "failed": [],
   "sections": [
     {
@@ -7,16 +7,16 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
-          "link": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
+          "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+          "link": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-09T14:14:29.000Z"
+          "published": "2026-12-09T15:45:58.000Z"
         },
         {
           "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
           "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-09T14:04:52.000Z"
+          "published": "2026-12-09T15:39:22.000Z"
         },
         {
           "title": "Hacks on water facilities more widespread than previously thought, new research finds",
@@ -31,6 +31,12 @@
       "name": "Business",
       "items": [
         {
+          "title": "The Fed's decision is just hours away. Here's what to know.",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e2656dcf-e596-41c0-b4d1-860f20fe82ae&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-09T16:06:40.000Z"
+        },
+        {
           "title": "Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla",
           "link": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
           "source": "CNBC",
@@ -41,12 +47,6 @@
           "link": "https://www.cnbc.com/2026/12/09/southwest-airlines-denver-lounge.html",
           "source": "CNBC",
           "published": "2026-12-09T15:16:07.000Z"
-        },
-        {
-          "title": "Dow opens lower, S&P 500 and Nasdaq’s brief bounce at risk ahead of Fed decision",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e3b14ed2-c200-41f7-81ac-468a181b2940&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-09T14:30:29.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
+          "title": "The Verge’s guide to the best gifts under $100",
+          "link": "https://www.theverge.com/gadgets/1028004/best-gifts-under-100-2026",
+          "source": "The Verge",
+          "published": "2026-12-09T16:00:34.000Z"
+        },
+        {
+          "title": "Microsoft is on a mission to improve PC gaming with Windows",
+          "link": "https://www.theverge.com/tech/1052717/microsoft-windows-pc-gaming-improvements-2027",
+          "source": "The Verge",
+          "published": "2026-12-09T16:00:00.000Z"
+        },
+        {
           "title": "Chiding EPA, scientists say it’s clear climate change impacts health",
           "link": "https://arstechnica.com/science/2026/12/chiding-epa-scientists-say-its-clear-climate-change-impacts-health/",
           "source": "Ars Technica",
           "published": "2026-12-09T15:13:00.000Z"
-        },
-        {
-          "title": "Ferrari’s CEO blames the Luce’s paint job for design backlash",
-          "link": "https://www.theverge.com/transportation/1052817/ferrari-ceo-luce-blue",
-          "source": "The Verge",
-          "published": "2026-12-09T15:00:52.000Z"
-        },
-        {
-          "title": "What we predict will happen in 2027",
-          "link": "https://www.theverge.com/video/1052441/2027-predictions-tech-car-buttons-ai-home-robots-auracast",
-          "source": "The Verge",
-          "published": "2026-12-09T15:00:00.000Z"
         }
       ]
     }
