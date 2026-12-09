@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T21:20:56.109Z",
+  "updated": "2026-12-09T22:20:46.840Z",
   "failed": [],
   "sections": [
     {
@@ -7,16 +7,16 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
-          "link": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
+          "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+          "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-09T19:29:10.000Z"
+          "published": "2026-12-09T21:41:34.000Z"
         },
         {
-          "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
-          "link": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+          "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+          "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-09T19:25:51.000Z"
+          "published": "2026-12-09T21:02:37.000Z"
         },
         {
           "title": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
-          "title": "Dow, S&P 500 end flat, Nasdaq ekes out gain as stocks stage last-minute comeback",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=82422a79-97b8-40b9-b942-29119efcbf88&mod=mw_rss_bulletins",
+          "title": "Why stocks staged a late comeback, even after the Fed warned of more rate hikes",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=97bd5a18-dfe8-44db-95ce-40b5069e8f48&mod=mw_rss_bulletins",
           "source": "MarketWatch",
-          "published": "2026-12-09T21:04:35.000Z"
+          "published": "2026-12-09T22:17:07.000Z"
         },
         {
-          "title": "Federal hemp ban puts THC drinks, brewers and farmers in limbo",
-          "link": "https://www.cnbc.com/2026/12/09/federal-hemp-ban-threatens-thc-drinks-gummies-and-farmers.html",
+          "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
+          "link": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
           "source": "CNBC",
-          "published": "2026-12-09T20:15:16.000Z"
+          "published": "2026-12-09T21:54:43.000Z"
         },
         {
-          "title": "Stocks off lows in final hour, Treasury yields fall after Fed hikes rates — live",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c20c4e45-393b-4170-8e87-1d13535cfd9d&mod=mw_rss_bulletins",
+          "title": "Broadcom earnings: Chip maker's stock rises as it expects revenue to double",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a9814005-ac37-4e67-aa10-284522c5a0ea&mod=mw_rss_bulletins",
           "source": "MarketWatch",
-          "published": "2026-12-09T20:04:27.000Z"
+          "published": "2026-12-09T21:53:59.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
-          "link": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+          "title": "Microsoft finally addresses years of complaints about Windows Search",
+          "link": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
           "source": "Ars Technica",
-          "published": "2026-12-09T21:15:28.000Z"
+          "published": "2026-12-09T22:18:23.000Z"
         },
         {
-          "title": "Google will spin up quantum computer at MIT in 2028",
-          "link": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/",
-          "source": "Ars Technica",
-          "published": "2026-12-09T20:36:12.000Z"
-        },
-        {
-          "title": "The Verge’s 2026 gift guide for dads",
-          "link": "https://www.theverge.com/gadgets/1024777/best-gifts-for-dad-2026",
+          "title": "Dune: Part Three ends the trilogy in breathtaking form",
+          "link": "https://www.theverge.com/entertainment/1052942/dune-part-three-review",
           "source": "The Verge",
-          "published": "2026-12-09T20:30:00.000Z"
+          "published": "2026-12-09T22:00:00.000Z"
+        },
+        {
+          "title": "US babies may need extra measles shot as virus runs wild, pediatricians say",
+          "link": "https://arstechnica.com/health/2026/12/pediatricians-say-more-babies-should-get-extra-measles-shot-as-outbreaks-rage/",
+          "source": "Ars Technica",
+          "published": "2026-12-09T21:49:28.000Z"
         }
       ]
     }
