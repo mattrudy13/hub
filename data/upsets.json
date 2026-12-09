@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T01:20:47.766Z",
+  "updated": "2026-12-09T01:56:45.435Z",
   "minLine": 7,
   "days": [
     "2026-12-07",
@@ -380,6 +380,36 @@
       "details": "SJSU -7.5"
     },
     "cbb:401926836": {
+      "date": "2026-12-08",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401929050": {
+      "date": "2026-12-08",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401928813": {
+      "date": "2026-12-08",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401925713": {
+      "date": "2026-12-08",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401929042": {
+      "date": "2026-12-08",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401921289": {
+      "date": "2026-12-08",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401920980": {
       "date": "2026-12-08",
       "fav": null,
       "line": null
