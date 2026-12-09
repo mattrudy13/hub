@@ -1,23 +1,9 @@
 {
-  "updated": "2026-12-09T04:20:47.839Z",
-  "from": "2026-12-09T04:20:47Z",
-  "to": "2026-12-23T04:20:47Z",
+  "updated": "2026-12-09T05:20:49.612Z",
+  "from": "2026-12-09T05:20:49Z",
+  "to": "2026-12-23T05:20:49Z",
   "radiusMiles": 25,
   "events": [
-    {
-      "id": "vv1AvZkfgGkdbMFSl",
-      "name": "BayPort Credit Union Holiday Trail of Lights",
-      "date": "2026-12-08",
-      "time": null,
-      "status": "offsale",
-      "kind": "Other",
-      "genre": "Holiday",
-      "venue": "Virginia Aquarium",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/bayport-credit-union-holiday-trail-of-virginia-beach-virginia-12-08-2026/event/01006535D8DC8CEB",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/a/cfd/a9f98386-edad-4051-94f7-f1d811ea1cfd_RETINA_PORTRAIT_16_9.jpg"
-    },
     {
       "id": "Z7r9jZ1AAAFvZ",
       "name": "Norfolk State Spartans Mens Basketball vs. The Apprentice School Builders Mens Basketball",
@@ -1123,6 +1109,20 @@
       "url": "https://www.ticketmaster.com/world-ballet-company-the-nutcracker-with-norfolk-virginia-12-22-2026/event/01006491DF995C93",
       "priceMin": null,
       "image": "https://s1.ticketm.net/dam/a/ebe/b76ccc52-aee4-40e1-91c3-c44c7110eebe_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "vv1A8vPu8GAGUJqR",
+      "name": "BayPort Credit Union Holiday Trail of Lights",
+      "date": "2026-12-22",
+      "time": null,
+      "status": "onsale",
+      "kind": "Other",
+      "genre": "Holiday",
+      "venue": "Virginia Aquarium",
+      "city": "Virginia Beach",
+      "url": "https://www.ticketmaster.com/bayport-credit-union-holiday-trail-of-virginia-beach-virginia-12-22-2026/event/010065350CDA676F",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/a/cfd/a9f98386-edad-4051-94f7-f1d811ea1cfd_RETINA_PORTRAIT_16_9.jpg"
     }
   ]
 }
