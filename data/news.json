@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T14:20:46.408Z",
+  "updated": "2026-12-09T15:04:56.093Z",
   "failed": [],
   "sections": [
     {
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
+          "title": "Dow opens lower, S&P 500 and Nasdaq’s brief bounce at risk ahead of Fed decision",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e3b14ed2-c200-41f7-81ac-468a181b2940&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-09T14:30:29.000Z"
+        },
+        {
           "title": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
           "link": "https://www.cnbc.com/2026/12/09/cnbc-alpha-subscription-ai-investing-tools.html",
           "source": "CNBC",
-          "published": "2026-12-09T13:41:58.000Z"
+          "published": "2026-12-09T14:24:02.000Z"
         },
         {
           "title": "Lululemon says it will exit footwear category, reports declining sales",
           "link": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
           "source": "CNBC",
           "published": "2026-12-09T12:51:21.000Z"
-        },
-        {
-          "title": "Economic calendar: It’s the Fed’s big day. Stick around for regular updates.",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=221a79a2-e094-4546-9577-2e91f171a339&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-09T12:36:24.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Vevo is shutting down",
-          "link": "https://www.theverge.com/entertainment/1052757/vevo-shutting-down-2027",
+          "title": "Ferrari’s CEO blames the Luce’s paint job for design backlash",
+          "link": "https://www.theverge.com/transportation/1052817/ferrari-ceo-luce-blue",
           "source": "The Verge",
-          "published": "2026-12-09T14:15:53.000Z"
+          "published": "2026-12-09T15:00:52.000Z"
         },
         {
-          "title": "Spotify added a new catalog of unlimited audiobooks",
-          "link": "https://www.theverge.com/tech/1052759/spotify-unlimited-listening-catalog-audiobooks-plus-subscribers",
+          "title": "What we predict will happen in 2027",
+          "link": "https://www.theverge.com/video/1052441/2027-predictions-tech-car-buttons-ai-home-robots-auracast",
           "source": "The Verge",
-          "published": "2026-12-09T14:09:16.000Z"
+          "published": "2026-12-09T15:00:00.000Z"
         },
         {
-          "title": "Vinyl in 2026: The state of an unlikely music-industry survivor",
-          "link": "https://arstechnica.com/gadgets/2026/12/vinyl-in-2026-the-state-of-an-unlikely-music-industry-survivor/",
+          "title": "Soldier who made $400K betting on the Maduro raid is going on Trial.",
+          "link": "https://arstechnica.com/tech-policy/2026/12/soldier-who-made-400k-betting-on-the-maduro-raid-is-going-on-trial/",
           "source": "Ars Technica",
-          "published": "2026-12-09T12:00:04.000Z"
+          "published": "2026-12-09T14:58:49.000Z"
         }
       ]
     }
