@@ -1,23 +1,9 @@
 {
-  "updated": "2026-12-09T00:20:59.255Z",
-  "from": "2026-12-09T00:20:58Z",
-  "to": "2026-12-23T00:20:58Z",
+  "updated": "2026-12-09T01:20:54.165Z",
+  "from": "2026-12-09T01:20:53Z",
+  "to": "2026-12-23T01:20:53Z",
   "radiusMiles": 25,
   "events": [
-    {
-      "id": "Z7r9jZ1A7J8_a",
-      "name": "Dave Koz Christmas",
-      "date": "2026-12-08",
-      "time": "19:30",
-      "status": "onsale",
-      "kind": "Music",
-      "genre": "Jazz",
-      "venue": "Ferguson Center for the Arts Concert Hall",
-      "city": "Newport News",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J8_a",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/a/eef/cfcd3db8-e60e-4ca6-a1e7-3f71758d6eef_RETINA_PORTRAIT_16_9.jpg"
-    },
     {
       "id": "vv1AvZkfgGkdbMFSl",
       "name": "BayPort Credit Union Holiday Trail of Lights",

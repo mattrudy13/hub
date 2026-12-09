@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-09T00:20:55.938Z",
+  "updated": "2026-12-09T01:20:47.139Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "How ChatGPT helped Canadian school shooter plan an attack and avoid detection",
+          "link": "https://www.npr.org/2026/12/08/nx-s1-6069908/openai-chatgpt-tumbler-ridge-mass-shooting",
+          "source": "NPR",
+          "published": "2026-12-09T01:05:27.000Z"
+        },
         {
           "title": "It's the first study to gauge what actually happened with HIV deaths after USAID cuts",
           "link": "https://www.npr.org/2026/12/09/g-s1-158076/hiv-aids-usaid-zambia",
@@ -17,12 +23,6 @@
           "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-08T23:10:52.000Z"
-        },
-        {
-          "title": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
-          "link": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers",
-          "source": "NPR",
-          "published": "2026-12-08T20:34:56.000Z"
         }
       ]
     },
@@ -30,6 +30,12 @@
       "key": "business",
       "name": "Business",
       "items": [
+        {
+          "title": "I want to rage quit my job and live off my 401(k). Is this a bad idea at age 30?",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=42bd52b7-af77-467b-81ea-84fbed8c5829&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-09T00:30:11.000Z"
+        },
         {
           "title": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
           "link": "https://www.cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html",
@@ -41,12 +47,6 @@
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d3731110-f2ba-475d-9221-edd9ed6b77ee&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-08T23:47:45.000Z"
-        },
-        {
-          "title": "Lululemon says it will exit footwear category, reports declining sales",
-          "link": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
-          "source": "CNBC",
-          "published": "2026-12-08T23:19:51.000Z"
         }
       ]
     },
