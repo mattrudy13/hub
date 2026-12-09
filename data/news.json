@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T19:20:48.140Z",
+  "updated": "2026-12-09T20:20:46.920Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
+          "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+          "link": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-09T19:29:10.000Z"
+        },
+        {
+          "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+          "link": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-09T19:25:51.000Z"
+        },
+        {
           "title": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
           "link": "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation",
           "source": "NPR",
           "published": "2026-12-09T19:05:41.000Z"
-        },
-        {
-          "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
-          "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-09T18:53:01.000Z"
-        },
-        {
-          "title": "Republicans are on divergent paths as they try to avoid another government shutdown",
-          "link": "https://www.npr.org/2026/12/09/nx-s1-6070659/government-funding-congress-shutdown",
-          "source": "NPR",
-          "published": "2026-12-09T18:20:36.000Z"
         }
       ]
     },
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
-          "title": "PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround",
-          "link": "https://www.cnbc.com/2026/12/09/pepsico-shakes-up-north-american-leadership-halts-supply-chain-integration.html",
+          "title": "Federal hemp ban puts THC drinks, brewers and farmers in limbo",
+          "link": "https://www.cnbc.com/2026/12/09/federal-hemp-ban-threatens-thc-drinks-gummies-and-farmers.html",
           "source": "CNBC",
-          "published": "2026-12-09T19:05:14.000Z"
+          "published": "2026-12-09T20:15:16.000Z"
         },
         {
-          "title": "Fed lifts interest rates by quarter point, sees two more hikes next year — live",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=fc67df3b-70d9-4ae4-86e7-b3f134951193&mod=mw_rss_bulletins",
+          "title": "Stocks off lows in final hour, Treasury yields fall after Fed hikes rates — live",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c20c4e45-393b-4170-8e87-1d13535cfd9d&mod=mw_rss_bulletins",
           "source": "MarketWatch",
-          "published": "2026-12-09T19:02:24.000Z"
+          "published": "2026-12-09T20:04:27.000Z"
         },
         {
-          "title": "Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla",
+          "title": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
           "link": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
           "source": "CNBC",
-          "published": "2026-12-09T18:31:49.000Z"
+          "published": "2026-12-09T19:38:02.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Europe's dog breeds can be traced back to the Middle Ages",
-          "link": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
+          "title": "Here are the shipping deadlines to send your holiday gifts on time",
+          "link": "https://www.theverge.com/gadgets/1053233/holiday-christmas-shipping-deadlines-2026-usps-ups-fedex",
+          "source": "The Verge",
+          "published": "2026-12-09T20:00:00.000Z"
+        },
+        {
+          "title": "The catastrophic New Glenn failure appears to have transformed Blue Origin",
+          "link": "https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/",
           "source": "Ars Technica",
-          "published": "2026-12-09T19:11:57.000Z"
+          "published": "2026-12-09T19:50:20.000Z"
         },
         {
-          "title": "SteelSeries’ lightweight gaming headset is on sale for under $70 for the first time",
-          "link": "https://www.theverge.com/gadgets/1052959/steelseries-arctis-nova-3-headset-macbook-neo-deal-sale",
+          "title": "YouTube now shows different thumbnails to different people",
+          "link": "https://www.theverge.com/streaming/1053263/youtube-dynamic-different-thumbnails",
           "source": "The Verge",
-          "published": "2026-12-09T18:31:46.000Z"
-        },
-        {
-          "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
-          "link": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
-          "source": "The Verge",
-          "published": "2026-12-09T18:20:18.000Z"
+          "published": "2026-12-09T19:47:51.000Z"
         }
       ]
     }
