@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T12:20:47.070Z",
+  "updated": "2026-12-09T13:20:45.690Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed",
-          "link": "https://www.npr.org/2026/12/09/g-s1-158286/up-first-newsletter-megaspeed-nvidia-third-country-removals-fed-rates-alexandria-ocasio-cortez",
+          "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+          "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-09T13:08:04.000Z"
+        },
+        {
+          "title": "Hacks on water facilities more widespread than previously thought, new research finds",
+          "link": "https://www.npr.org/2026/12/09/nx-s1-6069939/cyberattack-water-facilities-research",
           "source": "NPR",
-          "published": "2026-12-09T12:10:33.000Z"
+          "published": "2026-12-09T13:00:00.000Z"
         },
         {
-          "title": "TikTok first company to be fined under Australia's social media ban",
-          "link": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+          "title": "Iran in public shutdown over flu outbreak and gas shortages",
+          "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-09T11:01:36.000Z"
-        },
-        {
-          "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-          "link": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-09T10:33:42.000Z"
+          "published": "2026-12-09T12:49:43.000Z"
         }
       ]
     },
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
-          "title": "Nvidia’s delayed 10-Q is due today. Here’s what’s at stake.",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5b9b06c2-2f3a-4fb9-a956-4842a35bb9be&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-09T11:52:03.000Z"
-        },
-        {
-          "title": "I want to rage quit my job and live off my 401(k). Is this a bad idea at age 30?",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=42bd52b7-af77-467b-81ea-84fbed8c5829&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-09T00:30:11.000Z"
-        },
-        {
-          "title": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
-          "link": "https://www.cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html",
+          "title": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
+          "link": "https://www.cnbc.com/2026/12/09/cnbc-alpha-subscription-ai-investing-tools.html",
           "source": "CNBC",
-          "published": "2026-12-08T23:58:53.000Z"
+          "published": "2026-12-09T13:00:01.000Z"
+        },
+        {
+          "title": "Lululemon says it will exit footwear category, reports declining sales",
+          "link": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
+          "source": "CNBC",
+          "published": "2026-12-09T12:51:21.000Z"
+        },
+        {
+          "title": "Economic calendar: It’s the Fed’s big day. Stick around for regular updates.",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=221a79a2-e094-4546-9577-2e91f171a339&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-09T12:36:24.000Z"
         }
       ]
     },
@@ -61,16 +61,16 @@
           "published": "2026-12-09T12:00:04.000Z"
         },
         {
-          "title": "Spotify is cutting 5 percent of its global workforce",
-          "link": "https://www.theverge.com/entertainment/1052696/spotify-layoffs-5-percent-global-workforce",
+          "title": "Oof, tech really got expensive this year",
+          "link": "https://www.theverge.com/tech/1049200/tech-expensive-price-hikes",
           "source": "The Verge",
-          "published": "2026-12-09T09:03:19.000Z"
+          "published": "2026-12-09T12:00:00.000Z"
         },
         {
-          "title": "Man lands in ICU after eating bear meat salad riddled with sinister worms",
-          "link": "https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms/",
-          "source": "Ars Technica",
-          "published": "2026-12-08T23:27:28.000Z"
+          "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+          "source": "The Verge",
+          "published": "2026-12-09T12:00:00.000Z"
         }
       ]
     }
