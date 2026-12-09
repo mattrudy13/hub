@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T15:04:56.093Z",
+  "updated": "2026-12-09T15:20:47.180Z",
   "failed": [],
   "sections": [
     {
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
+          "title": "Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla",
+          "link": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
+          "source": "CNBC",
+          "published": "2026-12-09T15:17:20.000Z"
+        },
+        {
+          "title": "Southwest Airlines to build largest airport lounge in the U.S. in Denver",
+          "link": "https://www.cnbc.com/2026/12/09/southwest-airlines-denver-lounge.html",
+          "source": "CNBC",
+          "published": "2026-12-09T15:16:07.000Z"
+        },
+        {
           "title": "Dow opens lower, S&P 500 and Nasdaq’s brief bounce at risk ahead of Fed decision",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e3b14ed2-c200-41f7-81ac-468a181b2940&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-09T14:30:29.000Z"
-        },
-        {
-          "title": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
-          "link": "https://www.cnbc.com/2026/12/09/cnbc-alpha-subscription-ai-investing-tools.html",
-          "source": "CNBC",
-          "published": "2026-12-09T14:24:02.000Z"
-        },
-        {
-          "title": "Lululemon says it will exit footwear category, reports declining sales",
-          "link": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
-          "source": "CNBC",
-          "published": "2026-12-09T12:51:21.000Z"
         }
       ]
     },
@@ -54,6 +54,12 @@
       "key": "tech",
       "name": "Tech",
       "items": [
+        {
+          "title": "Chiding EPA, scientists say it’s clear climate change impacts health",
+          "link": "https://arstechnica.com/science/2026/12/chiding-epa-scientists-say-its-clear-climate-change-impacts-health/",
+          "source": "Ars Technica",
+          "published": "2026-12-09T15:13:00.000Z"
+        },
         {
           "title": "Ferrari’s CEO blames the Luce’s paint job for design backlash",
           "link": "https://www.theverge.com/transportation/1052817/ferrari-ceo-luce-blue",
@@ -65,12 +71,6 @@
           "link": "https://www.theverge.com/video/1052441/2027-predictions-tech-car-buttons-ai-home-robots-auracast",
           "source": "The Verge",
           "published": "2026-12-09T15:00:00.000Z"
-        },
-        {
-          "title": "Soldier who made $400K betting on the Maduro raid is going on Trial.",
-          "link": "https://arstechnica.com/tech-policy/2026/12/soldier-who-made-400k-betting-on-the-maduro-raid-is-going-on-trial/",
-          "source": "Ars Technica",
-          "published": "2026-12-09T14:58:49.000Z"
         }
       ]
     }
