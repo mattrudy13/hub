@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T20:20:46.920Z",
+  "updated": "2026-12-09T21:20:56.109Z",
   "failed": [],
   "sections": [
     {
@@ -31,6 +31,12 @@
       "name": "Business",
       "items": [
         {
+          "title": "Dow, S&P 500 end flat, Nasdaq ekes out gain as stocks stage last-minute comeback",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=82422a79-97b8-40b9-b942-29119efcbf88&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-09T21:04:35.000Z"
+        },
+        {
           "title": "Federal hemp ban puts THC drinks, brewers and farmers in limbo",
           "link": "https://www.cnbc.com/2026/12/09/federal-hemp-ban-threatens-thc-drinks-gummies-and-farmers.html",
           "source": "CNBC",
@@ -41,12 +47,6 @@
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c20c4e45-393b-4170-8e87-1d13535cfd9d&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-09T20:04:27.000Z"
-        },
-        {
-          "title": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
-          "link": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
-          "source": "CNBC",
-          "published": "2026-12-09T19:38:02.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Here are the shipping deadlines to send your holiday gifts on time",
-          "link": "https://www.theverge.com/gadgets/1053233/holiday-christmas-shipping-deadlines-2026-usps-ups-fedex",
-          "source": "The Verge",
-          "published": "2026-12-09T20:00:00.000Z"
-        },
-        {
-          "title": "The catastrophic New Glenn failure appears to have transformed Blue Origin",
-          "link": "https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/",
+          "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+          "link": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
           "source": "Ars Technica",
-          "published": "2026-12-09T19:50:20.000Z"
+          "published": "2026-12-09T21:15:28.000Z"
         },
         {
-          "title": "YouTube now shows different thumbnails to different people",
-          "link": "https://www.theverge.com/streaming/1053263/youtube-dynamic-different-thumbnails",
+          "title": "Google will spin up quantum computer at MIT in 2028",
+          "link": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/",
+          "source": "Ars Technica",
+          "published": "2026-12-09T20:36:12.000Z"
+        },
+        {
+          "title": "The Verge’s 2026 gift guide for dads",
+          "link": "https://www.theverge.com/gadgets/1024777/best-gifts-for-dad-2026",
           "source": "The Verge",
-          "published": "2026-12-09T19:47:51.000Z"
+          "published": "2026-12-09T20:30:00.000Z"
         }
       ]
     }

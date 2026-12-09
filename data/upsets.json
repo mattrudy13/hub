@@ -1,11 +1,34 @@
 {
-  "updated": "2026-12-09T20:20:47.245Z",
+  "updated": "2026-12-09T21:20:56.936Z",
   "minLine": 7,
   "days": [
     "2026-12-08",
     "2026-12-09"
   ],
-  "upsets": [],
+  "upsets": [
+    {
+      "league": "cbb",
+      "date": "2026-12-09",
+      "id": "401925951",
+      "line": 7.5,
+      "details": "WSU -7.5",
+      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401925951/washington-st-weber-st",
+      "winner": {
+        "id": "2692",
+        "name": "Weber St",
+        "abbr": "WEB",
+        "rank": null,
+        "score": 76
+      },
+      "loser": {
+        "id": "265",
+        "name": "Washington St",
+        "abbr": "WSU",
+        "rank": null,
+        "score": 75
+      }
+    }
+  ],
   "lines": {
     "cbb:401921090": {
       "date": "2026-12-08",
@@ -387,8 +410,8 @@
     "cbb:401926148": {
       "date": "2026-12-09",
       "fav": "2565",
-      "line": 3.5,
-      "details": "SIUE -3.5"
+      "line": 2.5,
+      "details": "SIUE -2.5"
     },
     "cbb:401921161": {
       "date": "2026-12-09",
@@ -398,15 +421,15 @@
     },
     "cbb:401920872": {
       "date": "2026-12-09",
-      "fav": "2441",
+      "fav": "2885",
       "line": 1.5,
-      "details": "NHVN -1.5"
+      "details": "NJIT -1.5"
     },
     "cbb:401920312": {
       "date": "2026-12-09",
       "fav": "59",
-      "line": 15.5,
-      "details": "GT -15.5"
+      "line": 14.5,
+      "details": "GT -14.5"
     },
     "cbb:401918998": {
       "date": "2026-12-09",
@@ -471,8 +494,8 @@
     "cbb:401920745": {
       "date": "2026-12-09",
       "fav": "2166",
-      "line": 10.5,
-      "details": "DAV -10.5"
+      "line": 11.5,
+      "details": "DAV -11.5"
     },
     "cbb:401909530": {
       "date": "2026-12-09",
