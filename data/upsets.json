@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T01:20:45.939Z",
+  "updated": "2026-12-10T02:20:48.250Z",
   "minLine": 7,
   "days": [
     "2026-12-08",
@@ -26,6 +26,28 @@
         "abbr": "WSU",
         "rank": null,
         "score": 75
+      }
+    },
+    {
+      "league": "cbb",
+      "date": "2026-12-09",
+      "id": "401921887",
+      "line": 7.5,
+      "details": "MICH -7.5",
+      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921887/michigan-rutgers",
+      "winner": {
+        "id": "164",
+        "name": "Rutgers",
+        "abbr": "RUTG",
+        "rank": null,
+        "score": 83
+      },
+      "loser": {
+        "id": "130",
+        "name": "Michigan",
+        "abbr": "MICH",
+        "rank": null,
+        "score": 73
       }
     }
   ],
@@ -560,14 +582,14 @@
     "cbb:401926120": {
       "date": "2026-12-09",
       "fav": "2492",
-      "line": 18.5,
-      "details": "PEPP -18.5"
+      "line": 19.5,
+      "details": "PEPP -19.5"
     },
     "cbb:401921743": {
       "date": "2026-12-09",
       "fav": "252",
-      "line": 5.5,
-      "details": "BYU -5.5"
+      "line": 3.5,
+      "details": "BYU -3.5"
     },
     "cbb:401917564": {
       "date": "2026-12-09",
@@ -592,6 +614,41 @@
       "line": null
     },
     "cbb:401925859": {
+      "date": "2026-12-09",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401937694": {
+      "date": "2026-12-09",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401931656": {
+      "date": "2026-12-09",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401928832": {
+      "date": "2026-12-09",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401925900": {
+      "date": "2026-12-09",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401924746": {
+      "date": "2026-12-09",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401923265": {
+      "date": "2026-12-09",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401928470": {
       "date": "2026-12-09",
       "fav": null,
       "line": null

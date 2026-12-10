@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-10T01:20:45.052Z",
+  "updated": "2026-12-10T02:20:46.697Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "House passes bill that would ban lawmakers from buying stocks",
+          "link": "https://www.npr.org/2026/12/09/nx-s1-6070728/congress-stock-trading-ban",
+          "source": "NPR",
+          "published": "2026-12-10T02:07:07.000Z"
+        },
         {
           "title": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker",
           "link": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary",
@@ -17,12 +23,6 @@
           "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-09T21:41:34.000Z"
-        },
-        {
-          "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-          "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-09T21:02:37.000Z"
         }
       ]
     },
