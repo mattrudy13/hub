@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T17:20:46.811Z",
+  "updated": "2026-12-10T18:20:50.465Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "How much crime is there on the New York City subway?",
-          "link": "https://www.bbc.co.uk/news/articles/c6y97r848515o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-10T16:46:44.000Z"
-        },
-        {
-          "title": "Trump administration strips ABA's authority to accredit law schools",
-          "link": "https://www.npr.org/2026/12/10/nx-s1-6071683/trump-administration-strips-abas-authority-to-accredit-law-schools",
+          "title": "Census Bureau report undercuts Trump's bid to limit data for protecting LGBTQ+ rights",
+          "link": "https://www.npr.org/2026/12/10/nx-s1-6070909/lgbtq-statistics-sexual-orientation-gender-identity",
           "source": "NPR",
-          "published": "2026-12-10T16:24:06.000Z"
+          "published": "2026-12-10T18:00:11.000Z"
         },
         {
-          "title": "What can Germany's far-right AfD do with its new power in east?",
-          "link": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
+          "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
+          "link": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-10T16:12:12.000Z"
+          "published": "2026-12-10T17:31:39.000Z"
+        },
+        {
+          "title": "The once-unthinkable idea gaining traction in college sports: collective bargaining",
+          "link": "https://www.npr.org/2026/12/10/nx-s1-6071661/collective-bargaining-college-sports-ncaa",
+          "source": "NPR",
+          "published": "2026-12-10T17:26:38.000Z"
         }
       ]
     },
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
+          "title": "Why Gen Z is choosing screen-free gifts this holiday season",
+          "link": "https://www.cnbc.com/2026/12/10/gen-z-screen-free-gifts-holiday.html",
+          "source": "CNBC",
+          "published": "2026-12-10T18:05:25.000Z"
+        },
+        {
+          "title": "Has Nvidia hit ‘peak negativity’? Wall Street is divided as 10-Q bares risks.",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c560b17b-1c52-414e-a719-7ebbe9d353fb&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-10T17:35:06.000Z"
+        },
+        {
           "title": "Stellantis' Maserati turnaround plan includes Chinese tie-ups, new products and an island in Dubai",
           "link": "https://www.cnbc.com/2026/12/10/new-maserati-plan-includes-chinese-tie-ups-and-an-island-in-dubai.html",
           "source": "CNBC",
           "published": "2026-12-10T16:52:13.000Z"
-        },
-        {
-          "title": "Dow drops 1,000 points, S&P 500 and Nasdaq skid: live updates",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5f955e1d-2f4c-4b31-9b82-94a15a8092a4&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-10T16:34:59.000Z"
-        },
-        {
-          "title": "Why Gen Z is choosing screen-free gifts this holiday season",
-          "link": "https://www.cnbc.com/2026/12/10/gen-z-screen-free-gifts-holiday.html",
-          "source": "CNBC",
-          "published": "2026-12-10T14:31:54.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Apple’s new ‘managed financing’ will disable iPhone apps if you don’t pay on time",
-          "link": "https://www.theverge.com/tech/1053739/apple-iphone-managed-financing-disable-apps",
+          "title": "The Verge’s 2026 holiday gift guide for moms",
+          "link": "https://www.theverge.com/gadgets/1021621/best-gifts-for-mom-2026",
           "source": "The Verge",
-          "published": "2026-12-10T16:50:15.000Z"
+          "published": "2026-12-10T18:00:00.000Z"
         },
         {
-          "title": "The 2027 Rivian R2 more than lives up to the hype",
-          "link": "https://arstechnica.com/cars/2026/12/the-2027-rivian-r2-is-the-best-suv-weve-driven-this-year/",
+          "title": "Microsoft’s 25th anniversary Xbox Series X is available by invite again",
+          "link": "https://www.theverge.com/gadgets/1053737/xbox-series-x-x25-25th-anniversary-translucent-console-invite-restock-availability",
+          "source": "The Verge",
+          "published": "2026-12-10T17:55:08.000Z"
+        },
+        {
+          "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+          "link": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
           "source": "Ars Technica",
-          "published": "2026-12-10T16:19:39.000Z"
-        },
-        {
-          "title": "YouTube’s new hub is all about books",
-          "link": "https://www.theverge.com/streaming/1053585/youtube-books-section-launch",
-          "source": "The Verge",
-          "published": "2026-12-10T16:00:00.000Z"
+          "published": "2026-12-10T17:25:57.000Z"
         }
       ]
     }
