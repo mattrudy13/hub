@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T14:20:52.428Z",
+  "updated": "2026-12-10T15:20:45.970Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
+          "title": "Greetings from a Nairobi market, where the West's unwanted clothes begin a second life",
+          "link": "https://www.npr.org/2026/12/10/g-s1-158199/nairobi-gikomba-secondhand-clothing-market-kenya",
+          "source": "NPR",
+          "published": "2026-12-10T14:58:59.000Z"
+        },
+        {
+          "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
+          "link": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-10T14:49:33.000Z"
+        },
+        {
           "title": "How Nvidia has tried to influence congressional regulation",
           "link": "https://www.npr.org/2026/12/10/nx-s1-6071580/nvidia-lobbying-congressional-regulation",
           "source": "NPR",
           "published": "2026-12-10T14:13:46.000Z"
-        },
-        {
-          "title": "Inflation stays high at 3.7% in November even as gas prices fall",
-          "link": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve",
-          "source": "NPR",
-          "published": "2026-12-10T13:40:28.000Z"
-        },
-        {
-          "title": "Nigeria demands justice after citizen is shot dead by South African police",
-          "link": "https://www.bbc.co.uk/news/articles/c60evy415n7eo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-10T12:14:04.000Z"
         }
       ]
     },
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
-          "title": "CPI report showed inflation cooled in November: live updates",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=ea8d1107-ec77-4689-976e-e9c3a5a07ba8&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-10T13:32:38.000Z"
-        },
-        {
-          "title": "All-important inflation report just minutes away — see it here first",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c95ba703-6f6f-4975-8267-0f4923130106&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-10T13:03:40.000Z"
-        },
-        {
-          "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
-          "link": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
+          "title": "Stellantis' Maserati turnaround plan includes Chinese tie-ups, new products and an island in Dubai",
+          "link": "https://www.cnbc.com/2026/12/10/new-maserati-plan-includes-chinese-tie-ups-and-an-island-in-dubai.html",
           "source": "CNBC",
-          "published": "2026-12-09T23:24:09.000Z"
+          "published": "2026-12-10T14:59:50.000Z"
+        },
+        {
+          "title": "Why Gen Z is choosing screen-free gifts this holiday season",
+          "link": "https://www.cnbc.com/2026/12/10/gen-z-screen-free-gifts-holiday.html",
+          "source": "CNBC",
+          "published": "2026-12-10T14:31:54.000Z"
+        },
+        {
+          "title": "Dow, S&P 500 and Nasdaq open lower after Nvidia filing, inflation data",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=78e7fdca-ec39-4f7d-8b2b-6698c86f9584&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-10T14:31:15.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "I wore Google’s trendy new AI glasses for a week",
-          "link": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+          "title": "The Verge’s 2026 holiday gift guide for travelers",
+          "link": "https://www.theverge.com/gadgets/1021917/best-gifts-for-travelers-2026",
           "source": "The Verge",
-          "published": "2026-12-10T14:00:00.000Z"
+          "published": "2026-12-10T15:00:00.000Z"
         },
         {
-          "title": "Xiaomi 18 boasts the best of the 18 Pro’s camera",
-          "link": "https://www.theverge.com/tech/1053560/xiaomi-18-launch-china-cameras-specs-price",
+          "title": "Meet the man who designed Anthropic’s wild corporate structure",
+          "link": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
           "source": "The Verge",
-          "published": "2026-12-10T13:48:46.000Z"
+          "published": "2026-12-10T15:00:00.000Z"
         },
         {
-          "title": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years",
-          "link": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/",
+          "title": "Eric Schmidt bought a nearly bankrupt rocket company—now it has a $7 billion backlog",
+          "link": "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/",
           "source": "Ars Technica",
-          "published": "2026-12-09T23:04:03.000Z"
+          "published": "2026-12-10T15:00:00.000Z"
         }
       ]
     }
