@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-10T12:20:48.628Z",
+  "updated": "2026-12-10T13:20:47.610Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "GOP leaders at odds on how to fund government. And, Israel to swear in a new government",
+          "link": "https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel",
+          "source": "NPR",
+          "published": "2026-12-10T12:19:15.000Z"
+        },
         {
           "title": "Nigeria demands justice after citizen is shot dead by South African police",
           "link": "https://www.bbc.co.uk/news/articles/c60evy415n7eo?at_medium=RSS&at_campaign=rss",
@@ -17,12 +23,6 @@
           "link": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-10T11:32:50.000Z"
-        },
-        {
-          "title": "This California city already had a soda tax. Voters just agreed to double it",
-          "link": "https://www.npr.org/2026/12/10/nx-s1-6049119/this-california-city-already-had-a-soda-tax-voters-just-agreed-to-double-it",
-          "source": "NPR",
-          "published": "2026-12-10T10:00:00.000Z"
         }
       ]
     },
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
-          "title": "Your boss is buying lunch. Is it rude to order a $54 lobster salad?",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=7c863cfd-9bb0-41b2-b6a6-d359c641b765&mod=mw_rss_bulletins",
+          "title": "All-important inflation report just minutes away — see it here first",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c95ba703-6f6f-4975-8267-0f4923130106&mod=mw_rss_bulletins",
           "source": "MarketWatch",
-          "published": "2026-12-10T00:42:22.000Z"
+          "published": "2026-12-10T13:03:40.000Z"
         },
         {
-          "title": "Coinbase CFO plays down encryption scare, says most of its bitcoins are safe",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=8742dd4f-16a1-4804-9543-8f0dcbc4cea5&mod=mw_rss_bulletins",
+          "title": "Economic calendar: CPI data at 8:30 a.m. Eastern",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2b6e2131-66eb-432f-b339-1121e7e86bda&mod=mw_rss_bulletins",
           "source": "MarketWatch",
-          "published": "2026-12-09T23:36:07.000Z"
+          "published": "2026-12-10T12:24:04.000Z"
         },
         {
           "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
