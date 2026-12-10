@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-10T02:20:46.697Z",
+  "updated": "2026-12-10T03:20:47.086Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
+          "link": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-10T03:04:24.000Z"
+        },
         {
           "title": "House passes bill that would ban lawmakers from buying stocks",
           "link": "https://www.npr.org/2026/12/09/nx-s1-6070728/congress-stock-trading-ban",
@@ -17,12 +23,6 @@
           "link": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary",
           "source": "NPR",
           "published": "2026-12-09T23:47:39.000Z"
-        },
-        {
-          "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
-          "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-09T21:41:34.000Z"
         }
       ]
     },
