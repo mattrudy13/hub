@@ -1,11 +1,33 @@
 {
-  "updated": "2026-12-10T03:20:48.299Z",
+  "updated": "2026-12-10T04:20:50.448Z",
   "minLine": 7,
   "days": [
     "2026-12-08",
     "2026-12-09"
   ],
   "upsets": [
+    {
+      "league": "cbb",
+      "date": "2026-12-09",
+      "id": "401920346",
+      "line": 13.5,
+      "details": "UTAH -13.5",
+      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920346/ca-baptist-utah",
+      "winner": {
+        "id": "2856",
+        "name": "CA Baptist",
+        "abbr": "CBU",
+        "rank": null,
+        "score": 80
+      },
+      "loser": {
+        "id": "254",
+        "name": "Utah",
+        "abbr": "UTAH",
+        "rank": null,
+        "score": 77
+      }
+    },
     {
       "league": "cbb",
       "date": "2026-12-09",
@@ -664,6 +686,11 @@
       "line": null
     },
     "cbb:401917971": {
+      "date": "2026-12-09",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401937682": {
       "date": "2026-12-09",
       "fav": null,
       "line": null
