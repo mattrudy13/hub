@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T11:20:46.985Z",
+  "updated": "2026-12-10T12:20:48.628Z",
   "failed": [],
   "sections": [
     {
@@ -7,16 +7,16 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
-          "link": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
+          "title": "Nigeria demands justice after citizen is shot dead by South African police",
+          "link": "https://www.bbc.co.uk/news/articles/c60evy415n7eo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-10T10:55:51.000Z"
+          "published": "2026-12-10T12:14:04.000Z"
         },
         {
-          "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
-          "link": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
+          "title": "ChatGPT spots man is having stroke in chat about tech support",
+          "link": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-10T10:27:49.000Z"
+          "published": "2026-12-10T11:32:50.000Z"
         },
         {
           "title": "This California city already had a soda tax. Voters just agreed to double it",
@@ -55,16 +55,16 @@
       "name": "Tech",
       "items": [
         {
+          "title": "How do you capture a data center?",
+          "link": "https://www.theverge.com/tech/1048448/data-center-photography-stephen-voss",
+          "source": "The Verge",
+          "published": "2026-12-10T12:00:00.000Z"
+        },
+        {
           "title": "Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs",
           "link": "https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals",
           "source": "The Verge",
           "published": "2026-12-10T10:00:00.000Z"
-        },
-        {
-          "title": "Baseus’ solar-powered dash cam watches your parked car for two weeks, inside and out",
-          "link": "https://www.theverge.com/tech/1053106/baseus-security-v2-pro-dash-cam-4k-parking-sentry-solar-powered",
-          "source": "The Verge",
-          "published": "2026-12-10T05:00:00.000Z"
         },
         {
           "title": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years",
