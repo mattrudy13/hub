@@ -1,37 +1,9 @@
 {
-  "updated": "2026-12-10T00:20:50.994Z",
-  "from": "2026-12-10T00:20:50Z",
-  "to": "2026-12-24T00:20:50Z",
+  "updated": "2026-12-10T01:20:48.105Z",
+  "from": "2026-12-10T01:20:47Z",
+  "to": "2026-12-24T01:20:47Z",
   "radiusMiles": 25,
   "events": [
-    {
-      "id": "vv1AvZkfIGkd8MD6Q",
-      "name": "Men Without Hats",
-      "date": "2026-12-09",
-      "time": "19:30",
-      "status": "onsale",
-      "kind": "Music",
-      "genre": "Pop",
-      "venue": "Elevation 27",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/men-without-hats-virginia-beach-virginia-12-09-2026/event/01006528D0DFB1DA",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/e/179/70b76f09-6fd9-48c4-98a4-acf8b78f1179_RETINA_PORTRAIT_16_9.jpg"
-    },
-    {
-      "id": "Z7r9jZ1AAvoof",
-      "name": "Chris Tomlin",
-      "date": "2026-12-09",
-      "time": "19:30",
-      "status": "onsale",
-      "kind": "Music",
-      "genre": "Pop",
-      "venue": "Ferguson Center for the Arts Concert Hall",
-      "city": "Newport News",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvoof",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/a/5f4/ddbb1841-cde5-4ff2-96da-6b1ee86465f4_RETINA_PORTRAIT_16_9.jpg"
-    },
     {
       "id": "vv1AvZkfgGkdbMzVv",
       "name": "BayPort Credit Union Holiday Trail of Lights",

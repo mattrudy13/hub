@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T00:20:47.277Z",
+  "updated": "2026-12-10T01:20:45.052Z",
   "failed": [],
   "sections": [
     {
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
+          "title": "Your boss is buying lunch. Is it rude to order a $54 lobster salad?",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=7c863cfd-9bb0-41b2-b6a6-d359c641b765&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-10T00:42:22.000Z"
+        },
+        {
           "title": "Coinbase CFO plays down encryption scare, says most of its bitcoins are safe",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=8742dd4f-16a1-4804-9543-8f0dcbc4cea5&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-09T23:36:07.000Z"
-        },
-        {
-          "title": "This ‘mega backdoor’ Roth strategy lets high earners stash more in their 401(k)",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=72014214-a2a0-466f-96db-ce3f909091e3&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-09T23:32:05.000Z"
         },
         {
           "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
@@ -55,6 +55,12 @@
       "name": "Tech",
       "items": [
         {
+          "title": "House House confirms it pulled Untitled Goose Game from Xbox",
+          "link": "https://www.theverge.com/games/1053497/untitled-goose-game-house-house-xbox-store-pulled-boycott",
+          "source": "The Verge",
+          "published": "2026-12-10T00:45:02.000Z"
+        },
+        {
           "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
           "source": "The Verge",
@@ -65,12 +71,6 @@
           "link": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/",
           "source": "Ars Technica",
           "published": "2026-12-09T23:04:03.000Z"
-        },
-        {
-          "title": "Microsoft finally addresses years of complaints about Windows Search",
-          "link": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
-          "source": "Ars Technica",
-          "published": "2026-12-09T22:18:23.000Z"
         }
       ]
     }
