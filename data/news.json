@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T22:20:48.769Z",
+  "updated": "2026-12-10T23:20:45.630Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
+          "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+          "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-10T23:20:10.000Z"
+        },
+        {
+          "title": "Looking back at the career of American Pie singer Don McLean",
+          "link": "https://www.bbc.co.uk/news/videos/c95y1zjd23r0o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-10T22:16:10.000Z"
+        },
+        {
           "title": "'I think I will know exactly how much I'm ready': Diane Rehm on choosing physician-assisted death",
           "link": "https://www.npr.org/2026/12/10/nx-s1-6065742/diane-rehm-cancer-diagnosis-npr-interview-assisted-death-conversation-advocacy",
           "source": "NPR",
           "published": "2026-12-10T22:00:00.000Z"
-        },
-        {
-          "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
-          "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-10T21:51:00.000Z"
-        },
-        {
-          "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
-          "link": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-10T21:05:53.000Z"
         }
       ]
     },
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
+          "title": "Iran war is costing U.S. households $2,340 each. Rate hikes could make it worse.",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=329915fa-56b3-485f-8498-57d9fb3d327c&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-10T22:55:03.000Z"
+        },
+        {
           "title": "Did the Fed go too far in hiking rates? Cracks in AI debt, riskier credit say so",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=95793b10-bbf1-4d14-bd1e-c3cce43f38d2&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-10T21:50:24.000Z"
-        },
-        {
-          "title": "Dow closes nearly 1,600 points lower as U.S. stocks plummet after inflation data",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f1955bab-f0c3-4439-a705-92b29c3d9995&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-10T21:04:06.000Z"
         },
         {
           "title": "Michigan auto industry under pressure from China, Southern states",
@@ -55,6 +55,12 @@
       "name": "Tech",
       "items": [
         {
+          "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+          "link": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
+          "source": "Ars Technica",
+          "published": "2026-12-10T22:31:22.000Z"
+        },
+        {
           "title": "The Odyssey 4K Blu-ray is supposed to look that way",
           "link": "https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice",
           "source": "The Verge",
@@ -65,12 +71,6 @@
           "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
           "source": "The Verge",
           "published": "2026-12-10T21:59:56.000Z"
-        },
-        {
-          "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
-          "link": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
-          "source": "Ars Technica",
-          "published": "2026-12-10T21:02:53.000Z"
         }
       ]
     }
