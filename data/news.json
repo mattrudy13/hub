@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-09T23:20:45.641Z",
+  "updated": "2026-12-10T00:20:47.277Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker",
+          "link": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary",
+          "source": "NPR",
+          "published": "2026-12-09T23:47:39.000Z"
+        },
         {
           "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
           "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
@@ -17,12 +23,6 @@
           "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-09T21:02:37.000Z"
-        },
-        {
-          "title": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
-          "link": "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation",
-          "source": "NPR",
-          "published": "2026-12-09T19:05:41.000Z"
         }
       ]
     },
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
-          "title": "Jensen Huang’s Nvidia pay is now just $1, while his fellow execs get big bonuses",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d39ca6a7-5367-4bff-85fe-d412aa9276de&mod=mw_rss_bulletins",
+          "title": "Coinbase CFO plays down encryption scare, says most of its bitcoins are safe",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=8742dd4f-16a1-4804-9543-8f0dcbc4cea5&mod=mw_rss_bulletins",
           "source": "MarketWatch",
-          "published": "2026-12-09T22:59:45.000Z"
+          "published": "2026-12-09T23:36:07.000Z"
         },
         {
-          "title": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
-          "link": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
+          "title": "This ‘mega backdoor’ Roth strategy lets high earners stash more in their 401(k)",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=72014214-a2a0-466f-96db-ce3f909091e3&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-09T23:32:05.000Z"
+        },
+        {
+          "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
+          "link": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
           "source": "CNBC",
-          "published": "2026-12-09T22:35:23.000Z"
-        },
-        {
-          "title": "Nvidia warns of stock volatility, investor lawsuits as it finally files its 10-Q",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=4aa4592c-78ad-4504-9f46-8146ec3ba098&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-09T22:33:19.000Z"
+          "published": "2026-12-09T23:24:09.000Z"
         }
       ]
     },
