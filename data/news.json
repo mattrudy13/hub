@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T16:20:47.571Z",
+  "updated": "2026-12-10T17:20:46.811Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
+          "title": "How much crime is there on the New York City subway?",
+          "link": "https://www.bbc.co.uk/news/articles/c6y97r848515o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-10T16:46:44.000Z"
+        },
+        {
+          "title": "Trump administration strips ABA's authority to accredit law schools",
+          "link": "https://www.npr.org/2026/12/10/nx-s1-6071683/trump-administration-strips-abas-authority-to-accredit-law-schools",
+          "source": "NPR",
+          "published": "2026-12-10T16:24:06.000Z"
+        },
+        {
           "title": "What can Germany's far-right AfD do with its new power in east?",
           "link": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-10T16:12:12.000Z"
-        },
-        {
-          "title": "ChatGPT spots man is having stroke in chat about tech support",
-          "link": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-10T16:09:02.000Z"
-        },
-        {
-          "title": "Greetings from a Nairobi market, where the West's unwanted clothes begin a second life",
-          "link": "https://www.npr.org/2026/12/10/g-s1-158199/nairobi-gikomba-secondhand-clothing-market-kenya",
-          "source": "NPR",
-          "published": "2026-12-10T14:58:59.000Z"
         }
       ]
     },
@@ -34,19 +34,19 @@
           "title": "Stellantis' Maserati turnaround plan includes Chinese tie-ups, new products and an island in Dubai",
           "link": "https://www.cnbc.com/2026/12/10/new-maserati-plan-includes-chinese-tie-ups-and-an-island-in-dubai.html",
           "source": "CNBC",
-          "published": "2026-12-10T14:59:50.000Z"
+          "published": "2026-12-10T16:52:13.000Z"
+        },
+        {
+          "title": "Dow drops 1,000 points, S&P 500 and Nasdaq skid: live updates",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5f955e1d-2f4c-4b31-9b82-94a15a8092a4&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-10T16:34:59.000Z"
         },
         {
           "title": "Why Gen Z is choosing screen-free gifts this holiday season",
           "link": "https://www.cnbc.com/2026/12/10/gen-z-screen-free-gifts-holiday.html",
           "source": "CNBC",
           "published": "2026-12-10T14:31:54.000Z"
-        },
-        {
-          "title": "Dow, S&P 500 and Nasdaq open lower after Nvidia filing, inflation data",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=78e7fdca-ec39-4f7d-8b2b-6698c86f9584&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-10T14:31:15.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "YouTube is launching a new hub that’s all about books",
+          "title": "Apple’s new ‘managed financing’ will disable iPhone apps if you don’t pay on time",
+          "link": "https://www.theverge.com/tech/1053739/apple-iphone-managed-financing-disable-apps",
+          "source": "The Verge",
+          "published": "2026-12-10T16:50:15.000Z"
+        },
+        {
+          "title": "The 2027 Rivian R2 more than lives up to the hype",
+          "link": "https://arstechnica.com/cars/2026/12/the-2027-rivian-r2-is-the-best-suv-weve-driven-this-year/",
+          "source": "Ars Technica",
+          "published": "2026-12-10T16:19:39.000Z"
+        },
+        {
+          "title": "YouTube’s new hub is all about books",
           "link": "https://www.theverge.com/streaming/1053585/youtube-books-section-launch",
           "source": "The Verge",
           "published": "2026-12-10T16:00:00.000Z"
-        },
-        {
-          "title": "Logitech’s Pro X2 Superstrike is a great PC gaming gift that’s $50 off",
-          "link": "https://www.theverge.com/gadgets/1053642/logitech-superstrike-mouse-pebblebee-hoto-deal-sale",
-          "source": "The Verge",
-          "published": "2026-12-10T15:58:54.000Z"
-        },
-        {
-          "title": "The US needs rare earth minerals. This startup has a cleaner way to get them.",
-          "link": "https://arstechnica.com/science/2026/12/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/",
-          "source": "Ars Technica",
-          "published": "2026-12-10T15:15:14.000Z"
         }
       ]
     }
