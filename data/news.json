@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T15:20:45.970Z",
+  "updated": "2026-12-10T16:20:47.571Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
+          "title": "What can Germany's far-right AfD do with its new power in east?",
+          "link": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-10T16:12:12.000Z"
+        },
+        {
+          "title": "ChatGPT spots man is having stroke in chat about tech support",
+          "link": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-10T16:09:02.000Z"
+        },
+        {
           "title": "Greetings from a Nairobi market, where the West's unwanted clothes begin a second life",
           "link": "https://www.npr.org/2026/12/10/g-s1-158199/nairobi-gikomba-secondhand-clothing-market-kenya",
           "source": "NPR",
           "published": "2026-12-10T14:58:59.000Z"
-        },
-        {
-          "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
-          "link": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-10T14:49:33.000Z"
-        },
-        {
-          "title": "How Nvidia has tried to influence congressional regulation",
-          "link": "https://www.npr.org/2026/12/10/nx-s1-6071580/nvidia-lobbying-congressional-regulation",
-          "source": "NPR",
-          "published": "2026-12-10T14:13:46.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "The Verge’s 2026 holiday gift guide for travelers",
-          "link": "https://www.theverge.com/gadgets/1021917/best-gifts-for-travelers-2026",
+          "title": "YouTube is launching a new hub that’s all about books",
+          "link": "https://www.theverge.com/streaming/1053585/youtube-books-section-launch",
           "source": "The Verge",
-          "published": "2026-12-10T15:00:00.000Z"
+          "published": "2026-12-10T16:00:00.000Z"
         },
         {
-          "title": "Meet the man who designed Anthropic’s wild corporate structure",
-          "link": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+          "title": "Logitech’s Pro X2 Superstrike is a great PC gaming gift that’s $50 off",
+          "link": "https://www.theverge.com/gadgets/1053642/logitech-superstrike-mouse-pebblebee-hoto-deal-sale",
           "source": "The Verge",
-          "published": "2026-12-10T15:00:00.000Z"
+          "published": "2026-12-10T15:58:54.000Z"
         },
         {
-          "title": "Eric Schmidt bought a nearly bankrupt rocket company—now it has a $7 billion backlog",
-          "link": "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/",
+          "title": "The US needs rare earth minerals. This startup has a cleaner way to get them.",
+          "link": "https://arstechnica.com/science/2026/12/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/",
           "source": "Ars Technica",
-          "published": "2026-12-10T15:00:00.000Z"
+          "published": "2026-12-10T15:15:14.000Z"
         }
       ]
     }
