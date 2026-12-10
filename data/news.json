@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T13:20:47.610Z",
+  "updated": "2026-12-10T14:20:52.428Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "GOP leaders at odds on how to fund government. And, Israel to swear in a new government",
-          "link": "https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel",
+          "title": "How Nvidia has tried to influence congressional regulation",
+          "link": "https://www.npr.org/2026/12/10/nx-s1-6071580/nvidia-lobbying-congressional-regulation",
           "source": "NPR",
-          "published": "2026-12-10T12:19:15.000Z"
+          "published": "2026-12-10T14:13:46.000Z"
+        },
+        {
+          "title": "Inflation stays high at 3.7% in November even as gas prices fall",
+          "link": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve",
+          "source": "NPR",
+          "published": "2026-12-10T13:40:28.000Z"
         },
         {
           "title": "Nigeria demands justice after citizen is shot dead by South African police",
           "link": "https://www.bbc.co.uk/news/articles/c60evy415n7eo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-10T12:14:04.000Z"
-        },
-        {
-          "title": "ChatGPT spots man is having stroke in chat about tech support",
-          "link": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-10T11:32:50.000Z"
         }
       ]
     },
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
+          "title": "CPI report showed inflation cooled in November: live updates",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=ea8d1107-ec77-4689-976e-e9c3a5a07ba8&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-10T13:32:38.000Z"
+        },
+        {
           "title": "All-important inflation report just minutes away — see it here first",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c95ba703-6f6f-4975-8267-0f4923130106&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-10T13:03:40.000Z"
-        },
-        {
-          "title": "Economic calendar: CPI data at 8:30 a.m. Eastern",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2b6e2131-66eb-432f-b339-1121e7e86bda&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-10T12:24:04.000Z"
         },
         {
           "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
@@ -55,16 +55,16 @@
       "name": "Tech",
       "items": [
         {
-          "title": "How do you capture a data center?",
-          "link": "https://www.theverge.com/tech/1048448/data-center-photography-stephen-voss",
+          "title": "I wore Google’s trendy new AI glasses for a week",
+          "link": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
           "source": "The Verge",
-          "published": "2026-12-10T12:00:00.000Z"
+          "published": "2026-12-10T14:00:00.000Z"
         },
         {
-          "title": "Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs",
-          "link": "https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals",
+          "title": "Xiaomi 18 boasts the best of the 18 Pro’s camera",
+          "link": "https://www.theverge.com/tech/1053560/xiaomi-18-launch-china-cameras-specs-price",
           "source": "The Verge",
-          "published": "2026-12-10T10:00:00.000Z"
+          "published": "2026-12-10T13:48:46.000Z"
         },
         {
           "title": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years",
