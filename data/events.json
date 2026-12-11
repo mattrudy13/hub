@@ -1,37 +1,9 @@
 {
-  "updated": "2026-12-10T23:20:48.990Z",
-  "from": "2026-12-10T23:20:48Z",
-  "to": "2026-12-24T23:20:48Z",
+  "updated": "2026-12-11T00:20:59.579Z",
+  "from": "2026-12-11T00:20:58Z",
+  "to": "2026-12-25T00:20:58Z",
   "radiusMiles": 25,
   "events": [
-    {
-      "id": "vv177Z_oGkRx0N2_",
-      "name": "White Christmas - 7pm - Classic Movie Nights!",
-      "date": "2026-12-10",
-      "time": "19:00",
-      "status": "onsale",
-      "kind": "Other",
-      "genre": "Music",
-      "venue": "American Theatre",
-      "city": "Hampton",
-      "url": "https://www.ticketmaster.com/white-christmas-7pm-classic-movie-nights-hampton-virginia-12-10-2026/event/0100651BE29233D9",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/c/aae/b503db1a-c908-473b-a218-96d123cd5aae_105501_RETINA_PORTRAIT_16_9.jpg"
-    },
-    {
-      "id": "vvG17Z_ChPF_nB",
-      "name": "Disney On Ice presents Magic in the Stars",
-      "date": "2026-12-10",
-      "time": "19:00",
-      "status": "onsale",
-      "kind": "Other",
-      "genre": "Ice Shows",
-      "venue": "Hampton Coliseum",
-      "city": "Hampton",
-      "url": "https://www.ticketmaster.com/disney-on-ice-presents-magic-in-hampton-virginia-12-10-2026/event/010064E6E5219ABA",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/a/654/b07e2979-e523-483b-a209-ba7c1c04a654_RETINA_PORTRAIT_16_9.jpg"
-    },
     {
       "id": "vv177Z_KGkSFZwkH",
       "name": "Bobby Nsenga",
