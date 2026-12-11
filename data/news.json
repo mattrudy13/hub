@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T22:20:50.136Z",
+  "updated": "2026-12-11T23:20:44.654Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "U.S. draw sets up Sweden showdown at 2027 Women's World Cup",
-          "link": "https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027",
+          "title": "For nine days, millions of Americans have been locked out of their retirement accounts",
+          "link": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage",
           "source": "NPR",
-          "published": "2026-12-11T22:05:31.000Z"
+          "published": "2026-12-11T22:58:14.000Z"
         },
         {
           "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
           "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-11T21:09:39.000Z"
+          "published": "2026-12-11T22:21:56.000Z"
         },
         {
-          "title": "Police respond to Milwaukee shooting, mayor's office says possibly 'multiple victims'",
-          "link": "https://www.npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center",
-          "source": "NPR",
-          "published": "2026-12-11T20:51:10.000Z"
+          "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+          "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-11T22:08:16.000Z"
         }
       ]
     },
@@ -30,6 +30,12 @@
       "key": "business",
       "name": "Business",
       "items": [
+        {
+          "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=8239a841-5c96-4afc-ae45-5050bc6db869&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-11T22:36:26.000Z"
+        },
         {
           "title": "10-year Treasury yield is falling fast as investors flip between relief and fear",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f16e096b-e957-4ea4-a4a6-71b5f109bacd&mod=mw_rss_bulletins",
@@ -41,12 +47,6 @@
           "link": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
           "source": "CNBC",
           "published": "2026-12-11T21:43:24.000Z"
-        },
-        {
-          "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
-          "link": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
-          "source": "CNBC",
-          "published": "2026-12-11T21:41:41.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
-          "link": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
-          "source": "Ars Technica",
-          "published": "2026-12-11T21:44:27.000Z"
-        },
-        {
-          "title": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
-          "link": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy",
+          "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
           "source": "The Verge",
-          "published": "2026-12-11T21:30:00.000Z"
+          "published": "2026-12-11T23:13:05.000Z"
         },
         {
-          "title": "VMware now requires “entitlement-verified logins” to access support articles",
-          "link": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+          "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
+          "link": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
           "source": "Ars Technica",
-          "published": "2026-12-11T21:21:37.000Z"
+          "published": "2026-12-11T22:44:19.000Z"
+        },
+        {
+          "title": "Discord is ditching Electron for a new Rust-based client",
+          "link": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
+          "source": "Ars Technica",
+          "published": "2026-12-11T22:24:07.000Z"
         }
       ]
     }
