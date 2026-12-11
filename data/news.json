@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T14:20:47.649Z",
+  "updated": "2026-12-11T15:20:46.255Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
-          "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+          "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
+          "link": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-11T14:01:33.000Z"
+          "published": "2026-12-11T15:11:21.000Z"
+        },
+        {
+          "title": "God, drugs and rock 'n' roll - the true meaning of Don McLean's American Pie",
+          "link": "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-11T14:55:06.000Z"
         },
         {
           "title": "Indonesia elects new vice president as authorities probe alleged plot",
           "link": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot",
           "source": "NPR",
           "published": "2026-12-11T13:55:39.000Z"
-        },
-        {
-          "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
-          "link": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-11T12:32:25.000Z"
         }
       ]
     },
@@ -30,6 +30,12 @@
       "key": "business",
       "name": "Business",
       "items": [
+        {
+          "title": "Dow, S&P 500 and Nasdaq see cautious start after heavy losses",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5b3762d9-9763-4bac-8388-1256a9e0defb&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-11T14:35:45.000Z"
+        },
         {
           "title": "Four Fed officials speaking after midweek rate hike",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5e0a58ff-b124-42d5-b453-2e9e99db192e&mod=mw_rss_bulletins",
@@ -41,12 +47,6 @@
           "link": "https://www.cnbc.com/2026/12/11/why-retailers-are-turning-to-more-last-mile-delivery-companies.html",
           "source": "CNBC",
           "published": "2026-12-11T12:00:01.000Z"
-        },
-        {
-          "title": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
-          "link": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html",
-          "source": "CNBC",
-          "published": "2026-12-11T09:00:01.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Everything looks like GTA VI now",
-          "link": "https://www.theverge.com/entertainment/1054067/gta-6-real-world",
+          "title": "Marvel’s Wolverine for PS5 is half off for the next several hours",
+          "link": "https://www.theverge.com/gadgets/1054737/marvel-wolverine-playstation-5-deal-sale",
           "source": "The Verge",
-          "published": "2026-12-11T14:00:00.000Z"
+          "published": "2026-12-11T15:03:52.000Z"
+        },
+        {
+          "title": "Nintendo game cartridges just joined the vibe-coding party thanks to Epilogue",
+          "link": "https://www.theverge.com/games/1054215/nintendo-epilogue-operator-sdk-shaders-music-playback-afterplay-steam",
+          "source": "The Verge",
+          "published": "2026-12-11T15:00:00.000Z"
         },
         {
           "title": "Rocket Report: Starlink no longer relies on Falcon 9; Super Heavy heads to KSC",
           "link": "https://arstechnica.com/space/2026/12/rocket-report-super-heavy-on-the-way-to-florida-lockheed-to-test-kill-vehicle/",
           "source": "Ars Technica",
           "published": "2026-12-11T13:34:23.000Z"
-        },
-        {
-          "title": "Meta’s Muse Charm is a little too cute",
-          "link": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
-          "source": "The Verge",
-          "published": "2026-12-11T13:00:00.000Z"
         }
       ]
     }
