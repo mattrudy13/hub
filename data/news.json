@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T05:20:47.100Z",
+  "updated": "2026-12-11T11:20:50.550Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Africa's $10bn startup boom in question as firms close shop",
-          "link": "https://www.bbc.co.uk/news/articles/cw2030nv7e46o?at_medium=RSS&at_campaign=rss",
+          "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+          "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-11T04:57:17.000Z"
+          "published": "2026-12-11T11:15:53.000Z"
         },
         {
-          "title": "Who is Time Person of The Year Dario Amodei?",
-          "link": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-11T04:44:15.000Z"
-        },
-        {
-          "title": "A Birmingham exhibit highlights the 'sacred' U.S. history that exists beyond museums",
-          "link": "https://www.npr.org/2026/12/10/nx-s1-6028767/grassroots-movement-historic-preservation-civil-rights-birmingham",
+          "title": "Life-changing advice from NPR's most popular self-help stories of 2026",
+          "link": "https://www.npr.org/2026/12/11/nx-s1-6065514/life-changing-advice-npr-most-popular-self-help-stories-2026",
           "source": "NPR",
-          "published": "2026-12-10T22:40:57.000Z"
+          "published": "2026-12-11T10:01:00.000Z"
+        },
+        {
+          "title": "Can the lessons of 1929 help us avert another economic crisis?",
+          "link": "https://www.npr.org/2026/12/11/nx-s1-6070688/can-the-lessons-of-1929-help-us-avert-another-economic-crisis",
+          "source": "NPR",
+          "published": "2026-12-11T10:00:00.000Z"
         }
       ]
     },
@@ -30,6 +30,12 @@
       "key": "business",
       "name": "Business",
       "items": [
+        {
+          "title": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
+          "link": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html",
+          "source": "CNBC",
+          "published": "2026-12-11T09:00:01.000Z"
+        },
         {
           "title": "Is tax-loss harvesting worth it as markets dip? Here's when it makes sense.",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e9be6ee7-d18b-488c-a789-3d970bf58b6a&mod=mw_rss_bulletins",
@@ -41,12 +47,6 @@
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d12bf4d4-5f92-4919-98e8-9a53cdaab8f1&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-11T00:10:11.000Z"
-        },
-        {
-          "title": "Michigan auto industry under pressure from China, Southern states",
-          "link": "https://www.cnbc.com/2026/12/10/michigan-auto-industry-competition.html",
-          "source": "CNBC",
-          "published": "2026-12-10T21:00:01.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
+          "title": "The passport data of world leaders was exposed by flaws in border systems",
+          "link": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/",
+          "source": "Ars Technica",
+          "published": "2026-12-11T11:00:59.000Z"
+        },
+        {
+          "title": "After outcry, Chamberlain decides it doesn’t own your data",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+          "source": "The Verge",
+          "published": "2026-12-11T09:07:13.000Z"
+        },
+        {
           "title": "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
           "link": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards",
           "source": "The Verge",
           "published": "2026-12-11T02:57:18.000Z"
-        },
-        {
-          "title": "Fallout season 3 streams in the summer",
-          "link": "https://www.theverge.com/entertainment/1054431/fallout-season-3-trailer-amazon-prime-video",
-          "source": "The Verge",
-          "published": "2026-12-11T01:59:20.000Z"
-        },
-        {
-          "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
-          "link": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
-          "source": "Ars Technica",
-          "published": "2026-12-10T22:31:22.000Z"
         }
       ]
     }
