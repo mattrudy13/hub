@@ -1,23 +1,9 @@
 {
-  "updated": "2026-12-11T00:20:59.579Z",
-  "from": "2026-12-11T00:20:58Z",
-  "to": "2026-12-25T00:20:58Z",
+  "updated": "2026-12-11T01:20:49.167Z",
+  "from": "2026-12-11T01:20:48Z",
+  "to": "2026-12-25T01:20:48Z",
   "radiusMiles": 25,
   "events": [
-    {
-      "id": "vv177Z_KGkSFZwkH",
-      "name": "Bobby Nsenga",
-      "date": "2026-12-10",
-      "time": "20:00",
-      "status": "onsale",
-      "kind": "Music",
-      "genre": "R&B",
-      "venue": "Elevation 27",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/bobby-nsenga-virginia-beach-virginia-12-10-2026/event/0100653CC80321BC",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/e/81b/1c296664-3b09-4104-85b6-8f5412a3a81b_RETINA_PORTRAIT_16_9.jpg"
-    },
     {
       "id": "vv1AvZkfgGkdbzIVq",
       "name": "BayPort Credit Union Holiday Trail of Lights",

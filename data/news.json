@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T00:20:55.762Z",
+  "updated": "2026-12-11T01:20:45.990Z",
   "failed": [],
   "sections": [
     {
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
+          "title": "Is tax-loss harvesting worth it as markets dip? Here's when it makes sense.",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e9be6ee7-d18b-488c-a789-3d970bf58b6a&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-11T01:00:48.000Z"
+        },
+        {
           "title": "Time magazine’s person of the year Dario Amodei is now the face of AI",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d12bf4d4-5f92-4919-98e8-9a53cdaab8f1&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-11T00:10:11.000Z"
-        },
-        {
-          "title": "Iran war is costing U.S. households $2,340 each. Rate hikes could make it worse.",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=329915fa-56b3-485f-8498-57d9fb3d327c&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-10T22:55:03.000Z"
         },
         {
           "title": "Michigan auto industry under pressure from China, Southern states",
@@ -55,6 +55,12 @@
       "name": "Tech",
       "items": [
         {
+          "title": "The Game Awards 2026: All the biggest news and trailers",
+          "link": "https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements",
+          "source": "The Verge",
+          "published": "2026-12-11T00:30:00.000Z"
+        },
+        {
           "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
           "link": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
           "source": "Ars Technica",
@@ -65,12 +71,6 @@
           "link": "https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice",
           "source": "The Verge",
           "published": "2026-12-10T22:01:48.000Z"
-        },
-        {
-          "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-          "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-          "source": "The Verge",
-          "published": "2026-12-10T21:59:56.000Z"
         }
       ]
     }
