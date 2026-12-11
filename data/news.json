@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T13:20:45.655Z",
+  "updated": "2026-12-11T14:20:47.649Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Car bomb kills Ukrainian general in centre of Kyiv",
+          "title": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
           "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-11T13:16:33.000Z"
+          "published": "2026-12-11T14:01:33.000Z"
+        },
+        {
+          "title": "Indonesia elects new vice president as authorities probe alleged plot",
+          "link": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot",
+          "source": "NPR",
+          "published": "2026-12-11T13:55:39.000Z"
         },
         {
           "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
           "link": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-11T12:32:25.000Z"
-        },
-        {
-          "title": "Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death",
-          "link": "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation",
-          "source": "NPR",
-          "published": "2026-12-11T12:14:30.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Everything looks like GTA VI now",
+          "link": "https://www.theverge.com/entertainment/1054067/gta-6-real-world",
+          "source": "The Verge",
+          "published": "2026-12-11T14:00:00.000Z"
+        },
+        {
+          "title": "Rocket Report: Starlink no longer relies on Falcon 9; Super Heavy heads to KSC",
+          "link": "https://arstechnica.com/space/2026/12/rocket-report-super-heavy-on-the-way-to-florida-lockheed-to-test-kill-vehicle/",
+          "source": "Ars Technica",
+          "published": "2026-12-11T13:34:23.000Z"
+        },
+        {
           "title": "Meta’s Muse Charm is a little too cute",
           "link": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
           "source": "The Verge",
           "published": "2026-12-11T13:00:00.000Z"
-        },
-        {
-          "title": "Elizabeth Warren is sharpening her knives for AI industry",
-          "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
-          "source": "The Verge",
-          "published": "2026-12-11T13:00:00.000Z"
-        },
-        {
-          "title": "The passport data of world leaders was exposed by flaws in border systems",
-          "link": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/",
-          "source": "Ars Technica",
-          "published": "2026-12-11T11:00:59.000Z"
         }
       ]
     }
