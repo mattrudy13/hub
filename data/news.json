@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T19:20:45.503Z",
+  "updated": "2026-12-11T20:20:52.764Z",
   "failed": [],
   "sections": [
     {
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
+          "title": "Nasdaq up sharply, Dow gives up gains as stocks aim to end rough week higher",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=708f3cc9-a307-4573-a564-c287d7c3898f&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-11T20:04:29.000Z"
+        },
+        {
+          "title": "U.S. hemp THC restrictions take effect after shoppers rush to stock up",
+          "link": "https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html",
+          "source": "CNBC",
+          "published": "2026-12-11T19:25:30.000Z"
+        },
+        {
           "title": "Why the Fed changed its tune on inflation and started talking tough on rates",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=7a3ebab1-e530-4aa2-ae90-fd96edd14aac&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-11T18:10:26.000Z"
-        },
-        {
-          "title": "Millions of Anthropic shares will land in ‘Trump accounts,’ co-founder says",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=913d4681-a669-4a9f-a2a8-ea598a9549c5&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-11T17:28:15.000Z"
-        },
-        {
-          "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
-          "link": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
-          "source": "CNBC",
-          "published": "2026-12-11T17:19:37.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Amazon’s newest Kindles just received their first big discount",
-          "link": "https://www.theverge.com/gadgets/1054892/amazon-kindle-paperwhite-e-reader-holiday-2026-deal-sale",
-          "source": "The Verge",
-          "published": "2026-12-11T19:05:53.000Z"
-        },
-        {
-          "title": "Trump FCC repeal of TV ownership cap to take effect as court denies stay request",
-          "link": "https://arstechnica.com/tech-policy/2026/12/trump-fcc-repeal-of-tv-ownership-cap-to-take-effect-as-court-denies-stay-request/",
+          "title": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
+          "link": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/",
           "source": "Ars Technica",
-          "published": "2026-12-11T19:05:47.000Z"
+          "published": "2026-12-11T20:07:30.000Z"
         },
         {
-          "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "title": "Resident Evil Requiem is half off for the first time for a few more hours",
+          "link": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
           "source": "The Verge",
-          "published": "2026-12-11T19:00:00.000Z"
+          "published": "2026-12-11T20:00:00.000Z"
+        },
+        {
+          "title": "Harley-Davidson’s electric motorcycle spin-off LiveWire filed for bankruptcy",
+          "link": "https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy",
+          "source": "The Verge",
+          "published": "2026-12-11T19:55:45.000Z"
         }
       ]
     }
