@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T01:20:45.990Z",
+  "updated": "2026-12-11T02:20:45.663Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
-          "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+          "title": "Watch: BBC inside court as Thomas Markle pleads not guilty",
+          "link": "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-11T00:11:25.000Z"
+          "published": "2026-12-11T00:57:03.000Z"
         },
         {
-          "title": "Looking back at the career of American Pie singer Don McLean",
-          "link": "https://www.bbc.co.uk/news/videos/c95y1zjd23r0o?at_medium=RSS&at_campaign=rss",
+          "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+          "link": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-10T22:16:10.000Z"
+          "published": "2026-12-11T00:12:22.000Z"
         },
         {
-          "title": "'I think I will know exactly how much I'm ready': Diane Rehm on choosing physician-assisted death",
-          "link": "https://www.npr.org/2026/12/10/nx-s1-6065742/diane-rehm-cancer-diagnosis-npr-interview-assisted-death-conversation-advocacy",
+          "title": "A Birmingham exhibit highlights the 'sacred' U.S. history that exists beyond museums",
+          "link": "https://www.npr.org/2026/12/10/nx-s1-6028767/grassroots-movement-historic-preservation-civil-rights-birmingham",
           "source": "NPR",
-          "published": "2026-12-10T22:00:00.000Z"
+          "published": "2026-12-10T22:40:57.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "The Game Awards 2026: All the biggest news and trailers",
-          "link": "https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements",
+          "title": "Fallout season 3 streams in the summer",
+          "link": "https://www.theverge.com/entertainment/1054431/fallout-season-3-trailer-amazon-prime-video",
           "source": "The Verge",
-          "published": "2026-12-11T00:30:00.000Z"
+          "published": "2026-12-11T01:59:20.000Z"
+        },
+        {
+          "title": "The next BioShock is a new shooter called Memento Mori",
+          "link": "https://www.theverge.com/games/1054313/bioshock-memento-mori-remake",
+          "source": "The Verge",
+          "published": "2026-12-11T01:29:29.000Z"
         },
         {
           "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
           "link": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
           "source": "Ars Technica",
           "published": "2026-12-10T22:31:22.000Z"
-        },
-        {
-          "title": "The Odyssey 4K Blu-ray is supposed to look that way",
-          "link": "https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice",
-          "source": "The Verge",
-          "published": "2026-12-10T22:01:48.000Z"
         }
       ]
     }

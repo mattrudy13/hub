@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T01:20:48.579Z",
+  "updated": "2026-12-11T02:20:47.830Z",
   "failed": [],
   "channels": [
     {
@@ -138,6 +138,13 @@
       "thumb": "https://yt3.ggpht.com/ytc/AIdro_mJ9qz3DbF-GaARoOKniHXmytSom2KoPqDWuGunOOo7MA=s88-c-k-c0x00ffffff-no-rj",
       "videos": [
         {
+          "id": "uv-nhZZk-60",
+          "title": "Buggs, Jeff and I Nerd out over GTA 6 *CONTAINS SPOILERS* | F8 Quit",
+          "published": "2026-12-11T02:03:00Z",
+          "thumb": "https://i.ytimg.com/vi/uv-nhZZk-60/mqdefault.jpg",
+          "seen": "2026-12-11T02:20:46.184Z"
+        },
+        {
           "id": "Ez_0i0N8gxY",
           "title": "Terry, The Most Unhinged Golfer in GTA 6",
           "published": "2026-12-05T14:11:37Z",
@@ -164,13 +171,6 @@
           "published": "2026-10-01T23:30:04Z",
           "thumb": "https://i.ytimg.com/vi/GevewdWyBhc/mqdefault.jpg",
           "seen": "2026-10-01T23:30:04Z"
-        },
-        {
-          "id": "o07jMQKC5BQ",
-          "title": "I Become a Professional Victim in GTA RP",
-          "published": "2026-07-01T15:39:14Z",
-          "thumb": "https://i.ytimg.com/vi/o07jMQKC5BQ/mqdefault.jpg",
-          "seen": "2026-07-01T15:39:14Z"
         }
       ]
     }
