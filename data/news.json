@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T18:20:58.402Z",
+  "updated": "2026-12-11T19:20:45.503Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Public Square: How a story about an election became a series about community",
-          "link": "https://www.npr.org/sections/the-picture-show/2026/12/11/g-s1-156834/how-a-story-about-election-became-series-about-community",
+          "title": "Sports romance is scoring big right now — and real-life teams are trying to cash in",
+          "link": "https://www.npr.org/2026/12/11/nx-s1-6060359/sports-romance-books",
           "source": "NPR",
-          "published": "2026-12-11T17:55:20.000Z"
+          "published": "2026-12-11T19:02:25.000Z"
         },
         {
-          "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-          "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+          "title": "Eritreans flee to the mountains as military call-up intensifies",
+          "link": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-11T17:03:26.000Z"
+          "published": "2026-12-11T18:56:18.000Z"
         },
         {
-          "title": "What to know about the new US ban on popular hemp products",
-          "link": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss",
+          "title": "Zelensky condemns 'insane' Russian strike on bus as Trump and Putin discuss 'Christmas ceasefire'",
+          "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-11T16:54:17.000Z"
+          "published": "2026-12-11T18:47:24.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Why I didn’t miss CarPlay while driving the Rivian R2",
-          "link": "https://arstechnica.com/cars/2026/12/why-i-didnt-miss-carplay-while-driving-the-rivian-r2/",
+          "title": "Amazon’s newest Kindles just received their first big discount",
+          "link": "https://www.theverge.com/gadgets/1054892/amazon-kindle-paperwhite-e-reader-holiday-2026-deal-sale",
+          "source": "The Verge",
+          "published": "2026-12-11T19:05:53.000Z"
+        },
+        {
+          "title": "Trump FCC repeal of TV ownership cap to take effect as court denies stay request",
+          "link": "https://arstechnica.com/tech-policy/2026/12/trump-fcc-repeal-of-tv-ownership-cap-to-take-effect-as-court-denies-stay-request/",
           "source": "Ars Technica",
-          "published": "2026-12-11T18:13:47.000Z"
+          "published": "2026-12-11T19:05:47.000Z"
         },
         {
-          "title": "This is Microsoft’s new Windows 11 wallpaper",
-          "link": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper",
+          "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
           "source": "The Verge",
-          "published": "2026-12-11T18:10:38.000Z"
-        },
-        {
-          "title": "Logitech’s Harmony remotes are unresponsive or slow due to an ongoing server issue",
-          "link": "https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google",
-          "source": "The Verge",
-          "published": "2026-12-11T18:09:24.000Z"
+          "published": "2026-12-11T19:00:00.000Z"
         }
       ]
     }
