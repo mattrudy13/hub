@@ -1,382 +1,12 @@
 {
-  "updated": "2026-12-11T04:20:48.805Z",
+  "updated": "2026-12-11T05:20:47.606Z",
   "minLine": 7,
   "days": [
-    "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
   ],
-  "upsets": [
-    {
-      "league": "cbb",
-      "date": "2026-12-09",
-      "id": "401920346",
-      "line": 13.5,
-      "details": "UTAH -13.5",
-      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920346/ca-baptist-utah",
-      "winner": {
-        "id": "2856",
-        "name": "CA Baptist",
-        "abbr": "CBU",
-        "rank": null,
-        "score": 80
-      },
-      "loser": {
-        "id": "254",
-        "name": "Utah",
-        "abbr": "UTAH",
-        "rank": null,
-        "score": 77
-      }
-    },
-    {
-      "league": "cbb",
-      "date": "2026-12-09",
-      "id": "401925951",
-      "line": 7.5,
-      "details": "WSU -7.5",
-      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401925951/washington-st-weber-st",
-      "winner": {
-        "id": "2692",
-        "name": "Weber St",
-        "abbr": "WEB",
-        "rank": null,
-        "score": 76
-      },
-      "loser": {
-        "id": "265",
-        "name": "Washington St",
-        "abbr": "WSU",
-        "rank": null,
-        "score": 75
-      }
-    },
-    {
-      "league": "cbb",
-      "date": "2026-12-09",
-      "id": "401921887",
-      "line": 7.5,
-      "details": "MICH -7.5",
-      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921887/michigan-rutgers",
-      "winner": {
-        "id": "164",
-        "name": "Rutgers",
-        "abbr": "RUTG",
-        "rank": null,
-        "score": 83
-      },
-      "loser": {
-        "id": "130",
-        "name": "Michigan",
-        "abbr": "MICH",
-        "rank": null,
-        "score": 73
-      }
-    }
-  ],
+  "upsets": [],
   "lines": {
-    "cbb:401923326": {
-      "date": "2026-12-09",
-      "fav": "2349",
-      "line": 3.5,
-      "details": "UML -3.5"
-    },
-    "cbb:401925951": {
-      "date": "2026-12-09",
-      "fav": "265",
-      "line": 7.5,
-      "details": "WSU -7.5"
-    },
-    "cbb:401926230": {
-      "date": "2026-12-09",
-      "fav": "2534",
-      "line": 7.5,
-      "details": "SHSU -7.5"
-    },
-    "cbb:401909712": {
-      "date": "2026-12-09",
-      "fav": "277",
-      "line": 2.5,
-      "details": "WVU -2.5"
-    },
-    "cbb:401921034": {
-      "date": "2026-12-09",
-      "fav": "2747",
-      "line": 5.5,
-      "details": "WOF -5.5"
-    },
-    "cbb:401921887": {
-      "date": "2026-12-09",
-      "fav": "130",
-      "line": 7.5,
-      "details": "MICH -7.5"
-    },
-    "cbb:401921013": {
-      "date": "2026-12-09",
-      "fav": "140",
-      "line": 10.5,
-      "details": "KC -10.5"
-    },
-    "cbb:401909519": {
-      "date": "2026-12-09",
-      "fav": "46",
-      "line": 28.5,
-      "details": "GTWN -28.5"
-    },
-    "cbb:401926790": {
-      "date": "2026-12-09",
-      "fav": "338",
-      "line": 1.5,
-      "details": "KENN -1.5"
-    },
-    "cbb:401926148": {
-      "date": "2026-12-09",
-      "fav": "2565",
-      "line": 2.5,
-      "details": "SIUE -2.5"
-    },
-    "cbb:401921161": {
-      "date": "2026-12-09",
-      "fav": "256",
-      "line": 4.5,
-      "details": "JMU -4.5"
-    },
-    "cbb:401920872": {
-      "date": "2026-12-09",
-      "fav": "2441",
-      "line": 1.5,
-      "details": "NHVN -1.5"
-    },
-    "cbb:401920312": {
-      "date": "2026-12-09",
-      "fav": "59",
-      "line": 14.5,
-      "details": "GT -14.5"
-    },
-    "cbb:401918998": {
-      "date": "2026-12-09",
-      "fav": "58",
-      "line": 17.5,
-      "details": "USF -17.5"
-    },
-    "cbb:401918982": {
-      "date": "2026-12-09",
-      "fav": "151",
-      "line": 5.5,
-      "details": "ECU -5.5"
-    },
-    "cbb:401911266": {
-      "date": "2026-12-09",
-      "fav": "179",
-      "line": 1.5,
-      "details": "SBU -1.5"
-    },
-    "cbb:401911214": {
-      "date": "2026-12-09",
-      "fav": "45",
-      "line": 13.5,
-      "details": "GW -13.5"
-    },
-    "cbb:401911047": {
-      "date": "2026-12-09",
-      "fav": "2309",
-      "line": 4.5,
-      "details": "KENT -4.5"
-    },
-    "cbb:401911045": {
-      "date": "2026-12-09",
-      "fav": "2649",
-      "line": 2.5,
-      "details": "TOL -2.5"
-    },
-    "cbb:401911044": {
-      "date": "2026-12-09",
-      "fav": "113",
-      "line": 2.5,
-      "details": "MASS -2.5"
-    },
-    "cbb:401909548": {
-      "date": "2026-12-09",
-      "fav": "2752",
-      "line": 27.5,
-      "details": "XAV -27.5"
-    },
-    "cbb:401926736": {
-      "date": "2026-12-09",
-      "fav": "2630",
-      "line": 4.5,
-      "details": "UTM -4.5"
-    },
-    "cbb:401925090": {
-      "date": "2026-12-09",
-      "fav": "2617",
-      "line": 7.5,
-      "details": "SFA -7.5"
-    },
-    "cbb:401920745": {
-      "date": "2026-12-09",
-      "fav": "2166",
-      "line": 11.5,
-      "details": "DAV -11.5"
-    },
-    "cbb:401909530": {
-      "date": "2026-12-09",
-      "fav": "269",
-      "line": 33.5,
-      "details": "MARQ -33.5"
-    },
-    "cbb:401927384": {
-      "date": "2026-12-09",
-      "fav": "93",
-      "line": 46.5,
-      "details": "MUR -46.5"
-    },
-    "cbb:401920956": {
-      "date": "2026-12-09",
-      "fav": "79",
-      "line": 10.5,
-      "details": "SIU -10.5"
-    },
-    "cbb:401909755": {
-      "date": "2026-12-09",
-      "fav": "239",
-      "line": 23.5,
-      "details": "BAY -23.5"
-    },
-    "cbb:401921886": {
-      "date": "2026-12-09",
-      "fav": "127",
-      "line": 3.5,
-      "details": "MSU -3.5"
-    },
-    "cbb:401921688": {
-      "date": "2026-12-09",
-      "fav": "2184",
-      "line": 9.5,
-      "details": "DUQ -9.5"
-    },
-    "cbb:401929188": {
-      "date": "2026-12-09",
-      "fav": "2250",
-      "line": 35.5,
-      "details": "GONZ -35.5"
-    },
-    "cbb:401920346": {
-      "date": "2026-12-09",
-      "fav": "254",
-      "line": 13.5,
-      "details": "UTAH -13.5"
-    },
-    "cbb:401920300": {
-      "date": "2026-12-09",
-      "fav": "278",
-      "line": 2.5,
-      "details": "FRES -2.5"
-    },
-    "cbb:401909558": {
-      "date": "2026-12-09",
-      "fav": "103",
-      "line": 14.5,
-      "details": "BC -14.5"
-    },
-    "cbb:401926120": {
-      "date": "2026-12-09",
-      "fav": "2492",
-      "line": 19.5,
-      "details": "PEPP -19.5"
-    },
-    "cbb:401921743": {
-      "date": "2026-12-09",
-      "fav": "252",
-      "line": 3.5,
-      "details": "BYU -3.5"
-    },
-    "cbb:401917564": {
-      "date": "2026-12-09",
-      "fav": "2608",
-      "line": 17.5,
-      "details": "SMC -17.5"
-    },
-    "cbb:401911461": {
-      "date": "2026-12-09",
-      "fav": "2440",
-      "line": 13.5,
-      "details": "NEV -13.5"
-    },
-    "cbb:401919010": {
-      "date": "2026-12-09",
-      "fav": null,
-      "line": null
-    },
-    "cbb:401911316": {
-      "date": "2026-12-09",
-      "fav": null,
-      "line": null
-    },
-    "cbb:401925859": {
-      "date": "2026-12-09",
-      "fav": null,
-      "line": null
-    },
-    "cbb:401937694": {
-      "date": "2026-12-09",
-      "fav": null,
-      "line": null
-    },
-    "cbb:401931656": {
-      "date": "2026-12-09",
-      "fav": null,
-      "line": null
-    },
-    "cbb:401928832": {
-      "date": "2026-12-09",
-      "fav": null,
-      "line": null
-    },
-    "cbb:401925900": {
-      "date": "2026-12-09",
-      "fav": null,
-      "line": null
-    },
-    "cbb:401924746": {
-      "date": "2026-12-09",
-      "fav": null,
-      "line": null
-    },
-    "cbb:401923265": {
-      "date": "2026-12-09",
-      "fav": null,
-      "line": null
-    },
-    "cbb:401928470": {
-      "date": "2026-12-09",
-      "fav": null,
-      "line": null
-    },
-    "cbb:401932955": {
-      "date": "2026-12-09",
-      "fav": null,
-      "line": null
-    },
-    "cbb:401920767": {
-      "date": "2026-12-09",
-      "fav": null,
-      "line": null
-    },
-    "cbb:401917971": {
-      "date": "2026-12-09",
-      "fav": null,
-      "line": null
-    },
-    "cbb:401937682": {
-      "date": "2026-12-09",
-      "fav": null,
-      "line": null
-    },
-    "cbb:401920351": {
-      "date": "2026-12-09",
-      "fav": null,
-      "line": null
-    },
     "cbb:401917565": {
       "date": "2026-12-10",
       "fav": "2320",
@@ -467,11 +97,6 @@
       "line": 18.5,
       "details": "CAL -18.5"
     },
-    "cbb:401929006": {
-      "date": "2026-12-09",
-      "fav": null,
-      "line": null
-    },
     "cbb:401926205": {
       "date": "2026-12-10",
       "fav": null,
@@ -491,6 +116,90 @@
       "date": "2026-12-10",
       "fav": null,
       "line": null
+    },
+    "cbb:401926231": {
+      "date": "2026-12-11",
+      "fav": "2636",
+      "line": 2.5,
+      "details": "UTSA -2.5"
+    },
+    "cbb:401925928": {
+      "date": "2026-12-11",
+      "fav": "94",
+      "line": 9.5,
+      "details": "NKU -9.5"
+    },
+    "cbb:401918963": {
+      "date": "2026-12-11",
+      "fav": "152",
+      "line": 24.5,
+      "details": "NCSU -24.5"
+    },
+    "cbb:401912236": {
+      "date": "2026-12-11",
+      "fav": "171",
+      "line": 9.5,
+      "details": "COLU -9.5"
+    },
+    "cbb:401911710": {
+      "date": "2026-12-11",
+      "fav": "2634",
+      "line": 12.5,
+      "details": "TNST -12.5"
+    },
+    "cbb:401927355": {
+      "date": "2026-12-11",
+      "fav": "2181",
+      "line": 17.5,
+      "details": "DRKE -17.5"
+    },
+    "cbb:401906856": {
+      "date": "2026-12-11",
+      "fav": "2633",
+      "line": 2.5,
+      "details": "TENN -2.5"
+    },
+    "cbb:401924923": {
+      "date": "2026-12-11",
+      "fav": "36",
+      "line": 1.5,
+      "details": "CSU -1.5"
+    },
+    "cbb:401911402": {
+      "date": "2026-12-11",
+      "fav": "235",
+      "line": 1.5,
+      "details": "MEM -1.5"
+    },
+    "cbb:401909803": {
+      "date": "2026-12-11",
+      "fav": "2724",
+      "line": 7.5,
+      "details": "WICH -7.5"
+    },
+    "cbb:401925016": {
+      "date": "2026-12-11",
+      "fav": "204",
+      "line": 12.5,
+      "details": "ORST -12.5"
+    },
+    "cbb:401917566": {
+      "date": "2026-12-11",
+      "fav": "301",
+      "line": 17.5,
+      "details": "USD -17.5"
+    },
+    "cbb:401927391": {
+      "date": "2026-12-11",
+      "fav": "300",
+      "line": 11.5,
+      "details": "UCI -11.5"
+    },
+    "cbb:401925883": {
+      "date": "2026-12-11",
+      "fav": "21",
+      "line": 14.5,
+      "details": "SDSU -14.5"
     }
   }
 }
