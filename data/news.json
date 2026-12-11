@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T11:20:50.550Z",
+  "updated": "2026-12-11T12:20:45.990Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-          "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+          "title": "Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death",
+          "link": "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation",
+          "source": "NPR",
+          "published": "2026-12-11T12:14:30.000Z"
+        },
+        {
+          "title": "Car bomb rocks central Kyiv, killing four in apparent targeted attack",
+          "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-11T11:15:53.000Z"
+          "published": "2026-12-11T12:07:21.000Z"
         },
         {
-          "title": "Life-changing advice from NPR's most popular self-help stories of 2026",
-          "link": "https://www.npr.org/2026/12/11/nx-s1-6065514/life-changing-advice-npr-most-popular-self-help-stories-2026",
+          "title": "Will this law lower your electricity bill?",
+          "link": "https://www.npr.org/sections/planet-money/2026/12/11/nx-s1-6072179/will-this-law-lower-your-electricity-bill",
           "source": "NPR",
-          "published": "2026-12-11T10:01:00.000Z"
-        },
-        {
-          "title": "Can the lessons of 1929 help us avert another economic crisis?",
-          "link": "https://www.npr.org/2026/12/11/nx-s1-6070688/can-the-lessons-of-1929-help-us-avert-another-economic-crisis",
-          "source": "NPR",
-          "published": "2026-12-11T10:00:00.000Z"
+          "published": "2026-12-11T12:00:00.000Z"
         }
       ]
     },
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
+          "title": "Four Fed officials speaking after midweek rate hike",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5e0a58ff-b124-42d5-b453-2e9e99db192e&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-11T12:13:36.000Z"
+        },
+        {
+          "title": "Last-mile delivery companies gain ground as retailers diversify carriers",
+          "link": "https://www.cnbc.com/2026/12/11/why-retailers-are-turning-to-more-last-mile-delivery-companies.html",
+          "source": "CNBC",
+          "published": "2026-12-11T12:00:01.000Z"
+        },
+        {
           "title": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
           "link": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html",
           "source": "CNBC",
           "published": "2026-12-11T09:00:01.000Z"
-        },
-        {
-          "title": "Is tax-loss harvesting worth it as markets dip? Here's when it makes sense.",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e9be6ee7-d18b-488c-a789-3d970bf58b6a&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-11T01:00:48.000Z"
-        },
-        {
-          "title": "Time magazine’s person of the year Dario Amodei is now the face of AI",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d12bf4d4-5f92-4919-98e8-9a53cdaab8f1&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-11T00:10:11.000Z"
         }
       ]
     },
@@ -54,6 +54,12 @@
       "key": "tech",
       "name": "Tech",
       "items": [
+        {
+          "title": "2026 was a year for the film nerds",
+          "link": "https://www.theverge.com/entertainment/1048359/film-2026",
+          "source": "The Verge",
+          "published": "2026-12-11T12:00:00.000Z"
+        },
         {
           "title": "The passport data of world leaders was exposed by flaws in border systems",
           "link": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/",
@@ -65,12 +71,6 @@
           "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
           "source": "The Verge",
           "published": "2026-12-11T09:07:13.000Z"
-        },
-        {
-          "title": "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
-          "link": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards",
-          "source": "The Verge",
-          "published": "2026-12-11T02:57:18.000Z"
         }
       ]
     }
