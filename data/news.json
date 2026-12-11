@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T15:20:46.255Z",
+  "updated": "2026-12-11T16:20:47.076Z",
   "failed": [],
   "sections": [
     {
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
-          "title": "Dow, S&P 500 and Nasdaq see cautious start after heavy losses",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5b3762d9-9763-4bac-8388-1256a9e0defb&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-11T14:35:45.000Z"
-        },
-        {
-          "title": "Four Fed officials speaking after midweek rate hike",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5e0a58ff-b124-42d5-b453-2e9e99db192e&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-11T12:13:36.000Z"
-        },
-        {
-          "title": "Last-mile delivery companies gain ground as retailers diversify carriers",
-          "link": "https://www.cnbc.com/2026/12/11/why-retailers-are-turning-to-more-last-mile-delivery-companies.html",
+          "title": "U.S. hemp THC restrictions take effect after shoppers rush to stock up",
+          "link": "https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html",
           "source": "CNBC",
-          "published": "2026-12-11T12:00:01.000Z"
+          "published": "2026-12-11T16:07:17.000Z"
+        },
+        {
+          "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+          "link": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
+          "source": "CNBC",
+          "published": "2026-12-11T15:49:38.000Z"
+        },
+        {
+          "title": "Inside Texas’ AI data-center boom: 286 projects and zero customers",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a3768d7d-9592-400f-998d-a9cd118952b7&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-11T15:21:30.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
+          "title": "We may have spotted the first exomoons",
+          "link": "https://arstechnica.com/science/2026/12/we-may-have-spotted-the-first-exomoons/",
+          "source": "Ars Technica",
+          "published": "2026-12-11T16:08:58.000Z"
+        },
+        {
+          "title": "The Alexa Photo Frame is a great gift now that it’s nearly 50 percent off",
+          "link": "https://www.theverge.com/gadgets/1054043/amazon-alexa-photo-frame-govee-floor-lamp-3-deal-sale",
+          "source": "The Verge",
+          "published": "2026-12-11T15:42:37.000Z"
+        },
+        {
           "title": "Marvel’s Wolverine for PS5 is half off for the next several hours",
           "link": "https://www.theverge.com/gadgets/1054737/marvel-wolverine-playstation-5-deal-sale",
           "source": "The Verge",
           "published": "2026-12-11T15:03:52.000Z"
-        },
-        {
-          "title": "Nintendo game cartridges just joined the vibe-coding party thanks to Epilogue",
-          "link": "https://www.theverge.com/games/1054215/nintendo-epilogue-operator-sdk-shaders-music-playback-afterplay-steam",
-          "source": "The Verge",
-          "published": "2026-12-11T15:00:00.000Z"
-        },
-        {
-          "title": "Rocket Report: Starlink no longer relies on Falcon 9; Super Heavy heads to KSC",
-          "link": "https://arstechnica.com/space/2026/12/rocket-report-super-heavy-on-the-way-to-florida-lockheed-to-test-kill-vehicle/",
-          "source": "Ars Technica",
-          "published": "2026-12-11T13:34:23.000Z"
         }
       ]
     }
