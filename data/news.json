@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-11T20:20:52.764Z",
+  "updated": "2026-12-11T21:04:04.641Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "Police respond to Milwaukee shooting, mayor's office says possibly 'multiple victims'",
+          "link": "https://www.npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center",
+          "source": "NPR",
+          "published": "2026-12-11T20:51:10.000Z"
+        },
         {
           "title": "Sports romance is scoring big right now — and real-life teams are trying to cash in",
           "link": "https://www.npr.org/2026/12/11/nx-s1-6060359/sports-romance-books",
@@ -17,12 +23,6 @@
           "link": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-11T18:56:18.000Z"
-        },
-        {
-          "title": "Zelensky condemns 'insane' Russian strike on bus as Trump and Putin discuss 'Christmas ceasefire'",
-          "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-11T18:47:24.000Z"
         }
       ]
     },
@@ -30,6 +30,12 @@
       "key": "business",
       "name": "Business",
       "items": [
+        {
+          "title": "Nvidia’s Jensen Huang frustrates Congress again. Could Washington oust him?",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=0f13bfc7-fe72-4225-8c28-ca68d4071f33&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-11T20:39:31.000Z"
+        },
         {
           "title": "Nasdaq up sharply, Dow gives up gains as stocks aim to end rough week higher",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=708f3cc9-a307-4573-a564-c287d7c3898f&mod=mw_rss_bulletins",
@@ -41,12 +47,6 @@
           "link": "https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html",
           "source": "CNBC",
           "published": "2026-12-11T19:25:30.000Z"
-        },
-        {
-          "title": "Why the Fed changed its tune on inflation and started talking tough on rates",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=7a3ebab1-e530-4aa2-ae90-fd96edd14aac&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-11T18:10:26.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Matic is making a robot with arms",
+          "link": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
+          "source": "The Verge",
+          "published": "2026-12-11T20:46:00.000Z"
+        },
+        {
           "title": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
           "link": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/",
           "source": "Ars Technica",
           "published": "2026-12-11T20:07:30.000Z"
         },
         {
-          "title": "Resident Evil Requiem is half off for the first time for a few more hours",
-          "link": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
+          "title": "The Verge’s 2026 holiday gift guide",
+          "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
           "source": "The Verge",
           "published": "2026-12-11T20:00:00.000Z"
-        },
-        {
-          "title": "Harley-Davidson’s electric motorcycle spin-off LiveWire filed for bankruptcy",
-          "link": "https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy",
-          "source": "The Verge",
-          "published": "2026-12-11T19:55:45.000Z"
         }
       ]
     }
