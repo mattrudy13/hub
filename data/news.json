@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-11T17:20:48.585Z",
+  "updated": "2026-12-11T18:20:58.402Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "Public Square: How a story about an election became a series about community",
+          "link": "https://www.npr.org/sections/the-picture-show/2026/12/11/g-s1-156834/how-a-story-about-election-became-series-about-community",
+          "source": "NPR",
+          "published": "2026-12-11T17:55:20.000Z"
+        },
         {
           "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
           "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
@@ -17,12 +23,6 @@
           "link": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-11T16:54:17.000Z"
-        },
-        {
-          "title": "Indonesia elects new vice president as authorities probe alleged plot",
-          "link": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot",
-          "source": "NPR",
-          "published": "2026-12-11T13:55:39.000Z"
         }
       ]
     },
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
+          "title": "Why the Fed changed its tune on inflation and started talking tough on rates",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=7a3ebab1-e530-4aa2-ae90-fd96edd14aac&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-11T18:10:26.000Z"
+        },
+        {
+          "title": "Millions of Anthropic shares will land in ‘Trump accounts,’ co-founder says",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=913d4681-a669-4a9f-a2a8-ea598a9549c5&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-11T17:28:15.000Z"
+        },
+        {
           "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
           "link": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
           "source": "CNBC",
           "published": "2026-12-11T17:19:37.000Z"
-        },
-        {
-          "title": "A tweak in Nvidia’s supply model could mean a decrease in revenue",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=dd253ef0-ea14-4698-9789-5f35c5ba0c4f&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-11T16:42:20.000Z"
-        },
-        {
-          "title": "U.S. hemp THC restrictions take effect after shoppers rush to stock up",
-          "link": "https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html",
-          "source": "CNBC",
-          "published": "2026-12-11T16:07:17.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Researcher accessed Sam Altman, Bill Gates, and world leaders’ passports after uncovering border control flaws",
-          "link": "https://www.theverge.com/tech/1054819/cybersecurity-researcher-passport-immigration-system-flaws",
+          "title": "Why I didn’t miss CarPlay while driving the Rivian R2",
+          "link": "https://arstechnica.com/cars/2026/12/why-i-didnt-miss-carplay-while-driving-the-rivian-r2/",
+          "source": "Ars Technica",
+          "published": "2026-12-11T18:13:47.000Z"
+        },
+        {
+          "title": "This is Microsoft’s new Windows 11 wallpaper",
+          "link": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper",
           "source": "The Verge",
-          "published": "2026-12-11T16:40:45.000Z"
+          "published": "2026-12-11T18:10:38.000Z"
         },
         {
-          "title": "Want to avoid mosquito bites? Skip the beer and sleep alone.",
-          "link": "https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/",
-          "source": "Ars Technica",
-          "published": "2026-12-11T16:25:10.000Z"
-        },
-        {
-          "title": "We may have spotted the first exomoons",
-          "link": "https://arstechnica.com/science/2026/12/we-may-have-spotted-the-first-exomoons/",
-          "source": "Ars Technica",
-          "published": "2026-12-11T16:08:58.000Z"
+          "title": "Logitech’s Harmony remotes are unresponsive or slow due to an ongoing server issue",
+          "link": "https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google",
+          "source": "The Verge",
+          "published": "2026-12-11T18:09:24.000Z"
         }
       ]
     }
