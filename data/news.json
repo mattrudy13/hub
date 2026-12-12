@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T15:20:45.975Z",
+  "updated": "2026-12-12T16:20:45.813Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-          "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+          "title": "Belgium's prime minister resigns after failed budget negotiations",
+          "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-12T14:21:38.000Z"
+          "published": "2026-12-12T15:57:25.000Z"
+        },
+        {
+          "title": "Serbia explosion survivor describes waking to screams as blasts rocked homes",
+          "link": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-12T15:35:50.000Z"
         },
         {
           "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
           "link": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
           "source": "NPR",
           "published": "2026-12-12T14:05:15.000Z"
-        },
-        {
-          "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
-          "link": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-12T13:56:31.000Z"
         }
       ]
     },
@@ -55,16 +55,16 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Boys Noize on his tech obsessions and investing in yourself",
+          "link": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
+          "source": "The Verge",
+          "published": "2026-12-12T16:00:00.000Z"
+        },
+        {
           "title": "Why the SpaceX-Tesla merger fell apart",
           "link": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
           "source": "The Verge",
           "published": "2026-12-12T15:00:00.000Z"
-        },
-        {
-          "title": "Teenage Engineering’s KO-Amp is almost a knockout",
-          "link": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
-          "source": "The Verge",
-          "published": "2026-12-12T14:00:00.000Z"
         },
         {
           "title": "For sale: Custom space program, ready to launch",
