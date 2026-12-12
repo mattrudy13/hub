@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T11:14:49.509Z",
+  "updated": "2026-12-12T11:20:45.638Z",
   "failed": [],
   "sections": [
     {
@@ -7,10 +7,10 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Women drivers love these autorickshaws. So does Prince William's Earthshot Prize",
-          "link": "https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws",
-          "source": "NPR",
-          "published": "2026-12-12T10:00:00.000Z"
+          "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+          "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-12T11:14:55.000Z"
         },
         {
           "title": "When people with eating disorders turn to AI chatbots, 'sick choices' can happen",
@@ -19,10 +19,10 @@
           "published": "2026-12-12T10:00:00.000Z"
         },
         {
-          "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
-          "link": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-12T07:42:08.000Z"
+          "title": "Women drivers love these autorickshaws. So does Prince William's Earthshot Prize",
+          "link": "https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws",
+          "source": "NPR",
+          "published": "2026-12-12T10:00:00.000Z"
         }
       ]
     },
