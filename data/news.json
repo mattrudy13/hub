@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-12T02:20:51.462Z",
+  "updated": "2026-12-12T03:20:44.625Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "Senate passes funding bill to avert US government shutdown",
+          "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-12T02:16:56.000Z"
+        },
         {
           "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
           "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
@@ -17,12 +23,6 @@
           "link": "https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque",
           "source": "NPR",
           "published": "2026-12-11T22:58:23.000Z"
-        },
-        {
-          "title": "For nine days, millions of Americans have been locked out of their retirement accounts",
-          "link": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage",
-          "source": "NPR",
-          "published": "2026-12-11T22:58:14.000Z"
         }
       ]
     },
