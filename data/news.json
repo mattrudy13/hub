@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T12:20:45.933Z",
+  "updated": "2026-12-12T13:20:45.019Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Data centers are eyesores. Better design could help more than just their looks",
-          "link": "https://www.npr.org/2026/12/12/nx-s1-6068166/ai-data-center-design-architecture",
+          "title": "Perspective: Let the woman have her lobster salad!",
+          "link": "https://www.npr.org/2026/12/12/nx-s1-6067192/perspective-let-the-woman-have-her-lobster-salad",
           "source": "NPR",
-          "published": "2026-12-12T12:00:00.000Z"
-        },
-        {
-          "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-          "link": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-12T11:33:13.000Z"
+          "published": "2026-12-12T13:00:00.000Z"
         },
         {
           "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
           "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-12T11:25:39.000Z"
+          "published": "2026-12-12T12:44:39.000Z"
+        },
+        {
+          "title": "Ex-Catalan separatist leader returns to Spain from self-imposed exile",
+          "link": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-12T12:33:50.000Z"
         }
       ]
     },
@@ -55,6 +55,12 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Time to get back into Fortnite",
+          "link": "https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer",
+          "source": "The Verge",
+          "published": "2026-12-12T13:00:00.000Z"
+        },
+        {
           "title": "For sale: Custom space program, ready to launch",
           "link": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
           "source": "Ars Technica",
@@ -65,12 +71,6 @@
           "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
           "source": "The Verge",
           "published": "2026-12-12T12:00:00.000Z"
-        },
-        {
-          "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
-          "link": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
-          "source": "Ars Technica",
-          "published": "2026-12-12T11:00:57.000Z"
         }
       ]
     }
