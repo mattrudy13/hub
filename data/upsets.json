@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T21:20:46.549Z",
+  "updated": "2026-12-12T22:20:45.960Z",
   "minLine": 7,
   "days": [
     "2026-12-11",
@@ -26,6 +26,28 @@
         "abbr": "UML",
         "rank": null,
         "score": 66
+      }
+    },
+    {
+      "league": "cbb",
+      "date": "2026-12-12",
+      "id": "401922227",
+      "line": 7.5,
+      "details": "SDAK -7.5",
+      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401922227/north-florida-south-dakota",
+      "winner": {
+        "id": "2454",
+        "name": "North Florida",
+        "abbr": "UNF",
+        "rank": null,
+        "score": 89
+      },
+      "loser": {
+        "id": "233",
+        "name": "South Dakota",
+        "abbr": "SDAK",
+        "rank": null,
+        "score": 82
       }
     }
   ],
@@ -515,9 +537,9 @@
     },
     "cbb:401906872": {
       "date": "2026-12-12",
-      "fav": "251",
+      "fav": "2390",
       "line": 1.5,
-      "details": "TEX -1.5"
+      "details": "MIA -1.5"
     },
     "cbb:401922266": {
       "date": "2026-12-12",
@@ -576,8 +598,8 @@
     "cbb:401923319": {
       "date": "2026-12-12",
       "fav": "2561",
-      "line": 10.5,
-      "details": "SIE -10.5"
+      "line": 11.5,
+      "details": "SIE -11.5"
     },
     "cbb:401920778": {
       "date": "2026-12-12",
@@ -678,8 +700,8 @@
     "cbb:401917570": {
       "date": "2026-12-12",
       "fav": "93",
-      "line": 3.5,
-      "details": "MUR -3.5"
+      "line": 4.5,
+      "details": "MUR -4.5"
     },
     "cbb:401926213": {
       "date": "2026-12-12",
@@ -687,6 +709,11 @@
       "line": null
     },
     "cbb:401924781": {
+      "date": "2026-12-12",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401920882": {
       "date": "2026-12-12",
       "fav": null,
       "line": null
