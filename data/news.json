@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T00:20:55.633Z",
+  "updated": "2026-12-12T01:20:45.279Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
+          "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+          "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-11T23:53:09.000Z"
+        },
+        {
+          "title": "What we know about the Milwaukee Islamic center shooting",
+          "link": "https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque",
+          "source": "NPR",
+          "published": "2026-12-11T22:58:23.000Z"
+        },
+        {
           "title": "For nine days, millions of Americans have been locked out of their retirement accounts",
           "link": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage",
           "source": "NPR",
           "published": "2026-12-11T22:58:14.000Z"
-        },
-        {
-          "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-          "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-11T22:21:56.000Z"
-        },
-        {
-          "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-          "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-11T22:08:16.000Z"
         }
       ]
     },
