@@ -1,37 +1,9 @@
 {
-  "updated": "2026-12-11T23:20:47.015Z",
-  "from": "2026-12-11T23:20:46Z",
-  "to": "2026-12-25T23:20:46Z",
+  "updated": "2026-12-12T00:20:58.358Z",
+  "from": "2026-12-12T00:20:57Z",
+  "to": "2026-12-26T00:20:57Z",
   "radiusMiles": 25,
   "events": [
-    {
-      "id": "vvG17Z_CrEAGD0",
-      "name": "Disney On Ice presents Magic in the Stars",
-      "date": "2026-12-11",
-      "time": "19:00",
-      "status": "onsale",
-      "kind": "Other",
-      "genre": "Ice Shows",
-      "venue": "Hampton Coliseum",
-      "city": "Hampton",
-      "url": "https://www.ticketmaster.com/disney-on-ice-presents-magic-in-hampton-virginia-12-11-2026/event/010064E7A714CEE4",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/a/654/b07e2979-e523-483b-a209-ba7c1c04a654_RETINA_PORTRAIT_16_9.jpg"
-    },
-    {
-      "id": "vv1AvZkfAGkdpoFJO",
-      "name": "Norfolk Admirals vs. Maine Mariners",
-      "date": "2026-12-11",
-      "time": "19:05",
-      "status": "onsale",
-      "kind": "Sports",
-      "genre": "Hockey",
-      "venue": "Scope Arena",
-      "city": "Norfolk",
-      "url": "https://www.ticketmaster.com/norfolk-admirals-vs-maine-mariners-norfolk-virginia-12-11-2026/event/01006505D64489A0",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/a/a82/1bbe9229-3e86-41b2-89a6-3f9ee9488a82_RETINA_PORTRAIT_16_9.jpg"
-    },
     {
       "id": "vv177Z_8Gkna9Uqk",
       "name": "Ballet Virginia: The Nutcracker",
