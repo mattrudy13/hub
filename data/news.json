@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T05:20:45.248Z",
+  "updated": "2026-12-12T11:14:49.509Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Senate passes funding bill to avert US government shutdown",
-          "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-12T03:54:14.000Z"
-        },
-        {
-          "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-          "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-12T01:25:30.000Z"
-        },
-        {
-          "title": "What we know about the Milwaukee Islamic center shooting",
-          "link": "https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque",
+          "title": "Women drivers love these autorickshaws. So does Prince William's Earthshot Prize",
+          "link": "https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws",
           "source": "NPR",
-          "published": "2026-12-11T22:58:23.000Z"
+          "published": "2026-12-12T10:00:00.000Z"
+        },
+        {
+          "title": "When people with eating disorders turn to AI chatbots, 'sick choices' can happen",
+          "link": "https://www.npr.org/2026/12/12/nx-s1-6068150/eating-disorders-open-ai-chatgpt-gemini-claude",
+          "source": "NPR",
+          "published": "2026-12-12T10:00:00.000Z"
+        },
+        {
+          "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+          "link": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-12T07:42:08.000Z"
         }
       ]
     },
@@ -55,6 +55,12 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
+          "link": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
+          "source": "Ars Technica",
+          "published": "2026-12-12T11:00:57.000Z"
+        },
+        {
           "title": "Google’s SynthID Detector is checking for C2PA metadata now",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
           "source": "The Verge",
@@ -65,12 +71,6 @@
           "link": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
           "source": "Ars Technica",
           "published": "2026-12-11T22:44:19.000Z"
-        },
-        {
-          "title": "Discord is ditching Electron for a new Rust-based client",
-          "link": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
-          "source": "Ars Technica",
-          "published": "2026-12-11T22:24:07.000Z"
         }
       ]
     }
