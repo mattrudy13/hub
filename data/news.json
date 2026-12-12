@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T18:20:44.623Z",
+  "updated": "2026-12-12T19:20:48.834Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
-          "link": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+          "title": "Belgium's prime minister resigns after failed budget negotiations",
+          "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-12T18:04:30.000Z"
+          "published": "2026-12-12T19:03:04.000Z"
         },
         {
-          "title": "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast",
-          "link": "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo?at_medium=RSS&at_campaign=rss",
+          "title": "Senate passes funding bill to avert US government shutdown",
+          "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-12T17:59:21.000Z"
+          "published": "2026-12-12T18:35:31.000Z"
         },
         {
-          "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
-          "link": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
+          "title": "Nationwide rallies to honor Jacky Liang, Chinese chef killed in the New York subway",
+          "link": "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally",
           "source": "NPR",
-          "published": "2026-12-12T14:05:15.000Z"
+          "published": "2026-12-12T18:21:24.000Z"
         }
       ]
     },
@@ -55,16 +55,16 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Researchers derailed AI cyberattacks with video games",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+          "source": "The Verge",
+          "published": "2026-12-12T19:13:02.000Z"
+        },
+        {
           "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
           "link": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
           "source": "The Verge",
           "published": "2026-12-12T18:00:00.000Z"
-        },
-        {
-          "title": "OpenAI’s new water and power numbers are missing the big picture",
-          "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-          "source": "The Verge",
-          "published": "2026-12-12T17:24:57.000Z"
         },
         {
           "title": "For sale: Custom space program, ready to launch",

@@ -1,23 +1,9 @@
 {
-  "updated": "2026-12-12T18:20:47.177Z",
-  "from": "2026-12-12T18:20:46Z",
-  "to": "2026-12-26T18:20:46Z",
+  "updated": "2026-12-12T19:20:52.857Z",
+  "from": "2026-12-12T19:20:52Z",
+  "to": "2026-12-26T19:20:52Z",
   "radiusMiles": 25,
   "events": [
-    {
-      "id": "vv177Z_8GknabpqG",
-      "name": "Ballet Virginia: The Nutcracker",
-      "date": "2026-12-12",
-      "time": "14:00",
-      "status": "onsale",
-      "kind": "Arts",
-      "genre": "Dance",
-      "venue": "Sandler Center For The Performing Arts",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/ballet-virginia-the-nutcracker-virginia-beach-virginia-12-12-2026/event/0100650A8961674C",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/e/0dc/40403139-e795-4e83-9ea4-5f3b3ef120dc_RETINA_PORTRAIT_16_9.jpg"
-    },
     {
       "id": "vvG17Z_CrWyebn",
       "name": "Disney On Ice presents Magic in the Stars",
