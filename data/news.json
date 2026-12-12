@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T20:20:45.338Z",
+  "updated": "2026-12-12T21:20:45.996Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
+          "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+          "link": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-12T21:08:28.000Z"
+        },
+        {
+          "title": "One of the biggest meteor showers of the year peaks Sunday. Here's how to see it",
+          "link": "https://www.npr.org/2026/12/12/nx-s1-6076837/geminids-meteor-shower-peaks",
+          "source": "NPR",
+          "published": "2026-12-12T20:20:28.000Z"
+        },
+        {
           "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
           "link": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-12T19:36:43.000Z"
-        },
-        {
-          "title": "Belgium's prime minister resigns after failed budget negotiations",
-          "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-12T19:03:04.000Z"
-        },
-        {
-          "title": "Nationwide rallies to honor Jacky Liang, Chinese chef killed in the New York subway",
-          "link": "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally",
-          "source": "NPR",
-          "published": "2026-12-12T18:21:24.000Z"
         }
       ]
     },

@@ -1,11 +1,34 @@
 {
-  "updated": "2026-12-12T20:20:46.302Z",
+  "updated": "2026-12-12T21:20:46.549Z",
   "minLine": 7,
   "days": [
     "2026-12-11",
     "2026-12-12"
   ],
-  "upsets": [],
+  "upsets": [
+    {
+      "league": "cbb",
+      "date": "2026-12-12",
+      "id": "401919853",
+      "line": 9.5,
+      "details": "UML -9.5",
+      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401919853/stonehill-umass-lowell",
+      "winner": {
+        "id": "284",
+        "name": "Stonehill",
+        "abbr": "STO",
+        "rank": null,
+        "score": 72
+      },
+      "loser": {
+        "id": "2349",
+        "name": "UMass Lowell",
+        "abbr": "UML",
+        "rank": null,
+        "score": 66
+      }
+    }
+  ],
   "lines": {
     "cbb:401926231": {
       "date": "2026-12-11",
@@ -517,20 +540,20 @@
     "cbb:401909549": {
       "date": "2026-12-12",
       "fav": "2752",
-      "line": 23.5,
-      "details": "XAV -23.5"
+      "line": 24.5,
+      "details": "XAV -24.5"
     },
     "cbb:401917568": {
       "date": "2026-12-12",
       "fav": "167",
-      "line": 5.5,
-      "details": "UNM -5.5"
+      "line": 6.5,
+      "details": "UNM -6.5"
     },
     "cbb:401909510": {
       "date": "2026-12-12",
       "fav": "139",
-      "line": 3.5,
-      "details": "SLU -3.5"
+      "line": 2.5,
+      "details": "SLU -2.5"
     },
     "cbb:401906797": {
       "date": "2026-12-12",
@@ -625,8 +648,8 @@
     "cbb:401925714": {
       "date": "2026-12-12",
       "fav": "328",
-      "line": 32.5,
-      "details": "USU -32.5"
+      "line": 31.5,
+      "details": "USU -31.5"
     },
     "cbb:401920301": {
       "date": "2026-12-12",
@@ -659,6 +682,11 @@
       "details": "MUR -3.5"
     },
     "cbb:401926213": {
+      "date": "2026-12-12",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401924781": {
       "date": "2026-12-12",
       "fav": null,
       "line": null
