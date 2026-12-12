@@ -1,23 +1,9 @@
 {
-  "updated": "2026-12-12T04:20:54.544Z",
-  "from": "2026-12-12T04:20:54Z",
-  "to": "2026-12-26T04:20:54Z",
+  "updated": "2026-12-12T05:20:48.664Z",
+  "from": "2026-12-12T05:20:48Z",
+  "to": "2026-12-26T05:20:48Z",
   "radiusMiles": 25,
   "events": [
-    {
-      "id": "vv1A8vPu8GAGYphI",
-      "name": "BayPort Credit Union Holiday Trail of Lights",
-      "date": "2026-12-11",
-      "time": null,
-      "status": "offsale",
-      "kind": "Other",
-      "genre": "Holiday",
-      "venue": "Virginia Aquarium",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/bayport-credit-union-holiday-trail-of-virginia-beach-virginia-12-11-2026/event/010065350CC166E8",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/a/cfd/a9f98386-edad-4051-94f7-f1d811ea1cfd_RETINA_PORTRAIT_16_9.jpg"
-    },
     {
       "id": "vvG17Z_CrWM3bk",
       "name": "Disney On Ice presents Magic in the Stars",
@@ -953,6 +939,20 @@
       "venue": "Virginia Aquarium",
       "city": "Virginia Beach",
       "url": "https://www.ticketmaster.com/bayport-credit-union-holiday-trail-of-virginia-beach-virginia-12-24-2026/event/010065350CE46798",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/a/cfd/a9f98386-edad-4051-94f7-f1d811ea1cfd_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "vv1A8vPu8GAGBJrc",
+      "name": "BayPort Credit Union Holiday Trail of Lights",
+      "date": "2026-12-25",
+      "time": null,
+      "status": "onsale",
+      "kind": "Other",
+      "genre": "Holiday",
+      "venue": "Virginia Aquarium",
+      "city": "Virginia Beach",
+      "url": "https://www.ticketmaster.com/bayport-credit-union-holiday-trail-of-virginia-beach-virginia-12-25-2026/event/010065350CEA67AD",
       "priceMin": null,
       "image": "https://s1.ticketm.net/dam/a/cfd/a9f98386-edad-4051-94f7-f1d811ea1cfd_RETINA_PORTRAIT_16_9.jpg"
     }
