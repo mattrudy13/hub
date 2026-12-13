@@ -1,23 +1,9 @@
 {
-  "updated": "2026-12-13T15:20:47.681Z",
-  "from": "2026-12-13T15:20:47Z",
-  "to": "2026-12-27T15:20:47Z",
+  "updated": "2026-12-13T16:20:50.694Z",
+  "from": "2026-12-13T16:20:50Z",
+  "to": "2026-12-27T16:20:50Z",
   "radiusMiles": 25,
   "events": [
-    {
-      "id": "vvG17Z_CrWBx_8",
-      "name": "Disney On Ice presents Magic in the Stars",
-      "date": "2026-12-13",
-      "time": "11:00",
-      "status": "onsale",
-      "kind": "Other",
-      "genre": "Ice Shows",
-      "venue": "Hampton Coliseum",
-      "city": "Hampton",
-      "url": "https://www.ticketmaster.com/disney-on-ice-presents-magic-in-hampton-virginia-12-13-2026/event/010064E7BDEA2650",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/a/654/b07e2979-e523-483b-a209-ba7c1c04a654_RETINA_PORTRAIT_16_9.jpg"
-    },
     {
       "id": "vv177Z_8Gkna_kqj",
       "name": "Ballet Virginia : The Nutcracker",
