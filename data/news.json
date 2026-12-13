@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T12:20:45.251Z",
+  "updated": "2026-12-13T13:20:45.994Z",
   "failed": [],
   "sections": [
     {
@@ -7,16 +7,16 @@
       "name": "US & World",
       "items": [
         {
+          "title": "A 116-year-old Pennsylvania woman has been named the world's oldest person",
+          "link": "https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116",
+          "source": "NPR",
+          "published": "2026-12-13T12:45:12.000Z"
+        },
+        {
           "title": "Judge blocks Trump's DC golf course redo, in latest setback for the president's Washington revamp",
           "link": "https://www.npr.org/2026/12/13/nx-s1-6077377/judge-blocks-trumps-dc-golf-course-redo",
           "source": "NPR",
           "published": "2026-12-13T12:04:23.000Z"
-        },
-        {
-          "title": "Protest against Israel's new government leads to arrests",
-          "link": "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government",
-          "source": "NPR",
-          "published": "2026-12-13T11:52:27.000Z"
         },
         {
           "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
@@ -31,6 +31,12 @@
       "name": "Business",
       "items": [
         {
+          "title": "AI is changing how shoppers find gifts this holiday season",
+          "link": "https://www.cnbc.com/2026/12/13/ai-shopping-product-discovery-holiday-retail.html",
+          "source": "CNBC",
+          "published": "2026-12-13T13:00:01.000Z"
+        },
+        {
           "title": "Government shutdown averted, but new budget battles loom in new year",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=7e224146-ccfd-4bc2-893b-6d13781cf9b9&mod=mw_rss_bulletins",
           "source": "MarketWatch",
@@ -41,12 +47,6 @@
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d6d7b2e2-6b39-413f-8dc4-b04a93cecb78&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-12T14:07:02.000Z"
-        },
-        {
-          "title": "'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres",
-          "link": "https://www.cnbc.com/2026/12/12/avengers-doomsday-dune-resale-tickets.html",
-          "source": "CNBC",
-          "published": "2026-12-12T12:00:01.000Z"
         }
       ]
     },
@@ -54,6 +54,12 @@
       "key": "tech",
       "name": "Tech",
       "items": [
+        {
+          "title": "Dune vs. Avengers is a fight for the soul of blockbuster movies",
+          "link": "https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend",
+          "source": "The Verge",
+          "published": "2026-12-13T13:00:00.000Z"
+        },
         {
           "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
           "link": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
@@ -65,12 +71,6 @@
           "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
           "source": "The Verge",
           "published": "2026-12-12T19:13:02.000Z"
-        },
-        {
-          "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
-          "link": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
-          "source": "The Verge",
-          "published": "2026-12-12T18:00:00.000Z"
         }
       ]
     }
