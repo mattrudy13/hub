@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-13T03:01:55.008Z",
+  "updated": "2026-12-13T03:20:52.270Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "Milwaukee mosque leaders praise sacrifice of man killed by gunman",
+          "link": "https://www.npr.org/2026/12/12/g-s1-159087/milwaukee-mosque-victim-gunman",
+          "source": "NPR",
+          "published": "2026-12-13T03:02:46.000Z"
+        },
         {
           "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
           "link": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
@@ -17,12 +23,6 @@
           "link": "https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-13T00:33:20.000Z"
-        },
-        {
-          "title": "How poetry can help you when you have a beauty emergency",
-          "link": "https://www.npr.org/2026/12/12/nx-s1-6070981/how-poetry-can-help-you-when-you-have-a-beauty-emergency",
-          "source": "NPR",
-          "published": "2026-12-12T22:35:43.000Z"
         }
       ]
     },
