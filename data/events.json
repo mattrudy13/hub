@@ -1,23 +1,9 @@
 {
-  "updated": "2026-12-13T18:20:59.679Z",
-  "from": "2026-12-13T18:20:59Z",
-  "to": "2026-12-27T18:20:59Z",
+  "updated": "2026-12-13T19:20:54.104Z",
+  "from": "2026-12-13T19:20:53Z",
+  "to": "2026-12-27T19:20:53Z",
   "radiusMiles": 25,
   "events": [
-    {
-      "id": "vv177Z_8Gkna_kqj",
-      "name": "Ballet Virginia : The Nutcracker",
-      "date": "2026-12-13",
-      "time": "14:00",
-      "status": "onsale",
-      "kind": "Arts",
-      "genre": "Dance",
-      "venue": "Sandler Center For The Performing Arts",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/ballet-virginia-the-nutcracker-virginia-beach-virginia-12-13-2026/event/0100650A8964675C",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/e/ea4/a8c41bcb-d077-43c1-b54f-dfbc781f2ea4_RETINA_PORTRAIT_16_9.jpg"
-    },
     {
       "id": "vv177Z_oGkSenGtJ",
       "name": "Hampton Roads Philharmonic: Winter Classics & Holiday Favorites",
