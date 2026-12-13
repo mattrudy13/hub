@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-13T19:20:48.462Z",
+  "updated": "2026-12-13T20:20:50.094Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+          "link": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-13T19:22:18.000Z"
+        },
         {
           "title": "New York Archbishop named among Pope Leo's first new cardinals",
           "link": "https://www.npr.org/2026/12/13/nx-s1-6077452/new-york-archbishop-named-among-pope-leos-first-new-cardinals",
@@ -17,12 +23,6 @@
           "link": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-13T16:43:12.000Z"
-        },
-        {
-          "title": "Lee Majors, who starred in 'The Fall Guy' and 'The Six Million Dollar Man,' has died",
-          "link": "https://www.npr.org/2026/12/13/nx-s1-105577/lee-majors-six-million-dollar-man-actor-died",
-          "source": "NPR",
-          "published": "2026-12-13T16:15:09.000Z"
         }
       ]
     },
@@ -55,16 +55,16 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Justice made more music for GTA VI than the rest of their albums combined",
+          "link": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
+          "source": "The Verge",
+          "published": "2026-12-13T19:43:13.000Z"
+        },
+        {
           "title": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
           "link": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
           "source": "The Verge",
           "published": "2026-12-13T15:34:23.000Z"
-        },
-        {
-          "title": "My favorite albums of 2026",
-          "link": "https://www.theverge.com/entertainment/1055235/best-albums-of-2026",
-          "source": "The Verge",
-          "published": "2026-12-13T15:30:00.000Z"
         },
         {
           "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
