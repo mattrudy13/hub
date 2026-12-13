@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T11:20:45.317Z",
+  "updated": "2026-12-13T12:20:45.251Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Smoke rises from site of Serbia blast as cause remains unclear",
-          "link": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
+          "title": "Judge blocks Trump's DC golf course redo, in latest setback for the president's Washington revamp",
+          "link": "https://www.npr.org/2026/12/13/nx-s1-6077377/judge-blocks-trumps-dc-golf-course-redo",
+          "source": "NPR",
+          "published": "2026-12-13T12:04:23.000Z"
+        },
+        {
+          "title": "Protest against Israel's new government leads to arrests",
+          "link": "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government",
+          "source": "NPR",
+          "published": "2026-12-13T11:52:27.000Z"
+        },
+        {
+          "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
+          "link": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-13T10:38:08.000Z"
-        },
-        {
-          "title": "A nun accused a bishop of rape, questioned her faith -- and then found it anew",
-          "link": "https://www.npr.org/2026/12/13/g-s1-158884/nun-rape-faith-india-clothing",
-          "source": "NPR",
-          "published": "2026-12-13T10:00:00.000Z"
-        },
-        {
-          "title": "This Paralympian fled Afghanistan in 2021. Now he welcomes refugees to the U.S.",
-          "link": "https://www.npr.org/2026/12/13/nx-s1-6060208/refugee-afghanistan",
-          "source": "NPR",
-          "published": "2026-12-13T10:00:00.000Z"
+          "published": "2026-12-13T11:33:40.000Z"
         }
       ]
     },
@@ -55,6 +55,12 @@
       "name": "Tech",
       "items": [
         {
+          "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
+          "link": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
+          "source": "Ars Technica",
+          "published": "2026-12-13T12:05:14.000Z"
+        },
+        {
           "title": "Researchers derailed AI cyberattacks with video games",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
           "source": "The Verge",
@@ -65,12 +71,6 @@
           "link": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
           "source": "The Verge",
           "published": "2026-12-12T18:00:00.000Z"
-        },
-        {
-          "title": "For sale: Custom space program, ready to launch",
-          "link": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
-          "source": "Ars Technica",
-          "published": "2026-12-12T12:11:14.000Z"
         }
       ]
     }
