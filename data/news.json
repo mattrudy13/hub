@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-13T18:02:02.635Z",
+  "updated": "2026-12-13T18:20:55.612Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "New York Archbishop named among Pope Leo's first new cardinals",
+          "link": "https://www.npr.org/2026/12/13/nx-s1-6077452/new-york-archbishop-named-among-pope-leos-first-new-cardinals",
+          "source": "NPR",
+          "published": "2026-12-13T17:58:29.000Z"
+        },
         {
           "title": "TV actor Lee Majors dies aged 87",
           "link": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
@@ -17,12 +23,6 @@
           "link": "https://www.npr.org/2026/12/13/nx-s1-105577/lee-majors-six-million-dollar-man-actor-died",
           "source": "NPR",
           "published": "2026-12-13T16:15:09.000Z"
-        },
-        {
-          "title": "A 116-year-old Pennsylvania woman has been named the world's oldest person",
-          "link": "https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116",
-          "source": "NPR",
-          "published": "2026-12-13T12:45:12.000Z"
         }
       ]
     },
