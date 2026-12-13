@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-13T16:20:46.857Z",
+  "updated": "2026-12-13T17:20:47.571Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "TV actor Lee Majors dies aged 87",
+          "link": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-13T16:43:12.000Z"
+        },
         {
           "title": "Lee Majors, who starred in 'The Fall Guy' and 'The Six Million Dollar Man,' has died",
           "link": "https://www.npr.org/2026/12/13/nx-s1-105577/lee-majors-six-million-dollar-man-actor-died",
@@ -17,12 +23,6 @@
           "link": "https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116",
           "source": "NPR",
           "published": "2026-12-13T12:45:12.000Z"
-        },
-        {
-          "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
-          "link": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-13T11:33:40.000Z"
         }
       ]
     },
