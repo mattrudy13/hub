@@ -1,11 +1,33 @@
 {
-  "updated": "2026-12-13T03:20:52.830Z",
+  "updated": "2026-12-13T04:20:46.238Z",
   "minLine": 7,
   "days": [
     "2026-12-11",
     "2026-12-12"
   ],
   "upsets": [
+    {
+      "league": "cbb",
+      "date": "2026-12-12",
+      "id": "401909766",
+      "line": 11.5,
+      "details": "COLO -11.5",
+      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401909766/c-arkansas-colorado",
+      "winner": {
+        "id": "2110",
+        "name": "C Arkansas",
+        "abbr": "CARK",
+        "rank": null,
+        "score": 72
+      },
+      "loser": {
+        "id": "38",
+        "name": "Colorado",
+        "abbr": "COLO",
+        "rank": null,
+        "score": 70
+      }
+    },
     {
       "league": "cbb",
       "date": "2026-12-12",
@@ -744,6 +766,11 @@
       "line": null
     },
     "cbb:401917567": {
+      "date": "2026-12-12",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401920374": {
       "date": "2026-12-12",
       "fav": null,
       "line": null
