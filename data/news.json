@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T14:20:56.886Z",
+  "updated": "2026-12-13T15:20:45.040Z",
   "failed": [],
   "sections": [
     {
@@ -31,6 +31,12 @@
       "name": "Business",
       "items": [
         {
+          "title": "Micron may be set to supplant Nvidia as top profit grower among S&P 500",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c3ea929b-429b-4cd1-9034-83a4dd176ac4&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-13T15:09:43.000Z"
+        },
+        {
           "title": "AI is changing how shoppers find gifts this holiday season",
           "link": "https://www.cnbc.com/2026/12/13/ai-shopping-product-discovery-holiday-retail.html",
           "source": "CNBC",
@@ -41,12 +47,6 @@
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=7e224146-ccfd-4bc2-893b-6d13781cf9b9&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-12T14:59:17.000Z"
-        },
-        {
-          "title": "The next stock-market winners are revealing themselves. Here’s where to look.",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d6d7b2e2-6b39-413f-8dc4-b04a93cecb78&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-12T14:07:02.000Z"
         }
       ]
     },
@@ -55,16 +55,16 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Boox’s Picco takes the tiny e-reader crown",
+          "link": "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on",
+          "source": "The Verge",
+          "published": "2026-12-13T15:00:00.000Z"
+        },
+        {
           "title": "Why I’m returning the hottest cameras of the year",
           "link": "https://www.theverge.com/tech/1055366/dji-osmo-pocket-4p-vs-insta360-luna-ultra-neither-wins",
           "source": "The Verge",
           "published": "2026-12-13T14:00:00.000Z"
-        },
-        {
-          "title": "Dune vs. Avengers is a fight for the soul of blockbuster movies",
-          "link": "https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend",
-          "source": "The Verge",
-          "published": "2026-12-13T13:00:00.000Z"
         },
         {
           "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
