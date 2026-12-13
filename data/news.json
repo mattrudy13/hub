@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T05:20:45.636Z",
+  "updated": "2026-12-13T11:20:45.317Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Milwaukee mosque leaders praise sacrifice of man killed by gunman",
-          "link": "https://www.npr.org/2026/12/12/g-s1-159087/milwaukee-mosque-victim-gunman",
+          "title": "Smoke rises from site of Serbia blast as cause remains unclear",
+          "link": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-13T10:38:08.000Z"
+        },
+        {
+          "title": "A nun accused a bishop of rape, questioned her faith -- and then found it anew",
+          "link": "https://www.npr.org/2026/12/13/g-s1-158884/nun-rape-faith-india-clothing",
           "source": "NPR",
-          "published": "2026-12-13T03:02:46.000Z"
+          "published": "2026-12-13T10:00:00.000Z"
         },
         {
-          "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
-          "link": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-13T02:09:38.000Z"
-        },
-        {
-          "title": "It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
-          "link": "https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-13T00:33:20.000Z"
+          "title": "This Paralympian fled Afghanistan in 2021. Now he welcomes refugees to the U.S.",
+          "link": "https://www.npr.org/2026/12/13/nx-s1-6060208/refugee-afghanistan",
+          "source": "NPR",
+          "published": "2026-12-13T10:00:00.000Z"
         }
       ]
     },
