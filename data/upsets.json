@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T22:20:46.109Z",
+  "updated": "2026-12-13T23:20:47.055Z",
   "minLine": 7,
   "days": [
     "2026-12-12",
@@ -26,6 +26,28 @@
         "abbr": "COLO",
         "rank": null,
         "score": 70
+      }
+    },
+    {
+      "league": "cbb",
+      "date": "2026-12-13",
+      "id": "401921705",
+      "line": 10.5,
+      "details": "HOU -10.5",
+      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921705/lsu-houston",
+      "winner": {
+        "id": "99",
+        "name": "LSU",
+        "abbr": "LSU",
+        "rank": 14,
+        "score": 76
+      },
+      "loser": {
+        "id": "248",
+        "name": "Houston",
+        "abbr": "HOU",
+        "rank": 1,
+        "score": 63
       }
     },
     {
@@ -1110,6 +1132,21 @@
       "line": null
     },
     "cbb:401925824": {
+      "date": "2026-12-13",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401928846": {
+      "date": "2026-12-13",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401928805": {
+      "date": "2026-12-13",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401926149": {
       "date": "2026-12-13",
       "fav": null,
       "line": null

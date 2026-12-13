@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-13T22:20:45.707Z",
+  "updated": "2026-12-13T23:20:46.366Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "After 8 days on the lam in an Indian forest, an escaped tiger has been captured",
+          "link": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
+          "source": "NPR",
+          "published": "2026-12-13T22:28:54.000Z"
+        },
         {
           "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
           "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
@@ -17,12 +23,6 @@
           "link": "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-13T20:10:42.000Z"
-        },
-        {
-          "title": "New York Archbishop named among Pope Leo's first new cardinals",
-          "link": "https://www.npr.org/2026/12/13/nx-s1-6077452/new-york-archbishop-named-among-pope-leos-first-new-cardinals",
-          "source": "NPR",
-          "published": "2026-12-13T17:58:29.000Z"
         }
       ]
     },
