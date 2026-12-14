@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T05:20:49.714Z",
+  "updated": "2026-12-14T08:02:07.510Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Watch: Bondi surf lifesavers reflect on first anniversary of shooting",
-          "link": "https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-14T01:45:17.000Z"
-        },
-        {
-          "title": "Burnham will call out Putin if he joins G20 via video",
-          "link": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-14T01:18:38.000Z"
-        },
-        {
-          "title": "After 8 days on the lam in an Indian forest, an escaped tiger has been captured",
-          "link": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
+          "title": "Earthquake in China kills at least 61 as rescuers search in freezing temperatures",
+          "link": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
           "source": "NPR",
-          "published": "2026-12-13T22:28:54.000Z"
+          "published": "2026-12-14T06:46:24.000Z"
+        },
+        {
+          "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+          "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-14T05:33:36.000Z"
+        },
+        {
+          "title": "Trump to host new Israeli PM in Florida next week",
+          "link": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-14T05:17:58.000Z"
         }
       ]
     },
