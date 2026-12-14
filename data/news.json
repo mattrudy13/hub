@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T20:20:54.000Z",
+  "updated": "2026-12-14T21:20:47.621Z",
   "failed": [],
   "sections": [
     {
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
-          "title": "U.S. stocks down in final hour as tech sector falls ahead of Oracle earnings",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=0b289674-3a05-4757-a91f-718c761df569&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-14T20:14:38.000Z"
-        },
-        {
-          "title": "Senators push for immediate halt of Nvidia chip sales to China, Southeast Asia",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d68be03e-f613-4538-b16a-cb281a50ae8e&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-14T19:44:17.000Z"
-        },
-        {
-          "title": "Boeing to cut more than 800 workers in Washington state",
-          "link": "https://www.cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html",
+          "title": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
+          "link": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
           "source": "CNBC",
-          "published": "2026-12-14T19:25:52.000Z"
+          "published": "2026-12-14T21:18:33.000Z"
+        },
+        {
+          "title": "Dow, S&P 500 and Nasdaq close sharply lower as Oracle set to release earnings",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=90211e8a-a064-42d4-946a-bb0f6859e420&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-14T21:02:45.000Z"
+        },
+        {
+          "title": "Here’s how we will know if know U.S. inflation is actually starting to slow",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=cba9fa06-cc4a-459b-a427-85ee08eb223f&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-14T20:39:38.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Two of NASA’s next three private astronaut missions have no ride to space",
-          "link": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/",
+          "title": "Apple’s messy compliance with Russia sanctions hits developers who left country",
+          "link": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/",
           "source": "Ars Technica",
-          "published": "2026-12-14T20:12:41.000Z"
+          "published": "2026-12-14T21:18:21.000Z"
         },
         {
-          "title": "A month after declaring \"Code Red,\" Microsoft suffers another outage",
-          "link": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/",
+          "title": "R.I.P. Lee Majors: Remembering our Six Million Dollar Man",
+          "link": "https://arstechnica.com/culture/2026/12/r-i-p-lee-majors-remembering-our-six-million-dollar-man/",
           "source": "Ars Technica",
-          "published": "2026-12-14T19:47:27.000Z"
+          "published": "2026-12-14T21:00:25.000Z"
         },
         {
-          "title": "One label is about to change how you shop online",
-          "link": "https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok",
+          "title": "The EPA is about to pull the plug on 30 years of environmental records",
+          "link": "https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters",
           "source": "The Verge",
-          "published": "2026-12-14T19:41:50.000Z"
+          "published": "2026-12-14T20:48:44.000Z"
         }
       ]
     }
