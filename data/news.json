@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T16:21:01.264Z",
+  "updated": "2026-12-14T17:20:47.133Z",
   "failed": [],
   "sections": [
     {
@@ -7,16 +7,16 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-          "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+          "title": "Japanese choose 'storm' as nation's word of the year",
+          "link": "https://www.bbc.co.uk/news/articles/cw7823kyn30xo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-14T16:03:02.000Z"
+          "published": "2026-12-14T17:17:00.000Z"
         },
         {
-          "title": "At least 13 killed in armed attack in Colombia, president says",
-          "link": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+          "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+          "link": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-14T15:59:13.000Z"
+          "published": "2026-12-14T16:23:19.000Z"
         },
         {
           "title": "Cosmic ray neutron sensors sound like sci-fi. They're real and a boon to humans",
@@ -31,6 +31,12 @@
       "name": "Business",
       "items": [
         {
+          "title": "Why Gen Z is choosing screen-free gifts this holiday season",
+          "link": "https://www.cnbc.com/2026/12/10/gen-z-screen-free-gifts-holiday.html",
+          "source": "CNBC",
+          "published": "2026-12-14T17:20:01.000Z"
+        },
+        {
           "title": "Inside Marc Benioff’s race to save Salesforce from software doom",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a37d908a-22a2-42be-abea-f27642c74b99&mod=mw_rss_bulletins",
           "source": "MarketWatch",
@@ -41,12 +47,6 @@
           "link": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
           "source": "CNBC",
           "published": "2026-12-14T15:30:36.000Z"
-        },
-        {
-          "title": "Why Gen Z is choosing screen-free gifts this holiday season",
-          "link": "https://www.cnbc.com/2026/12/10/gen-z-screen-free-gifts-holiday.html",
-          "source": "CNBC",
-          "published": "2026-12-14T15:19:49.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "The PlayStation 5 and PS5 Pro are back in stock (update: sold out)",
-          "link": "https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026",
-          "source": "The Verge",
-          "published": "2026-12-14T15:59:39.000Z"
-        },
-        {
-          "title": "\"Zombie Planets\" appear to harbor life, but that may be an illusion",
-          "link": "https://arstechnica.com/science/2026/12/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/",
+          "title": "Monkeys solve the \"knapsack problem\" using approaches like algorithms",
+          "link": "https://arstechnica.com/science/2026/12/monkeys-solve-the-knapsack-problem-using-approaches-like-algorithms/",
           "source": "Ars Technica",
-          "published": "2026-12-14T15:38:29.000Z"
+          "published": "2026-12-14T17:10:12.000Z"
         },
         {
-          "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
-          "link": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+          "title": "The free Gemini Agent begins rolling out in Gemini app today",
+          "link": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+          "source": "Ars Technica",
+          "published": "2026-12-14T17:00:04.000Z"
+        },
+        {
+          "title": "Gemini AI is getting a Muse-like agentic makeover",
+          "link": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
           "source": "The Verge",
-          "published": "2026-12-14T15:27:04.000Z"
+          "published": "2026-12-14T17:00:00.000Z"
         }
       ]
     }
