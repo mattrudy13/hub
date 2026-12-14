@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-14T11:20:46.888Z",
+  "updated": "2026-12-14T12:20:46.589Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook",
+          "link": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing",
+          "source": "NPR",
+          "published": "2026-12-14T12:02:02.000Z"
+        },
         {
           "title": "In pictures: Lagos holds fancy pet carnival in bid for Guinness World Record",
           "link": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&at_campaign=rss",
@@ -17,12 +23,6 @@
           "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-14T11:03:53.000Z"
-        },
-        {
-          "title": "Meat grown from animal cells is showing up on menus. What is it?",
-          "link": "https://www.npr.org/2026/12/14/nx-s1-6071930/chicken-lab-meat-cultivated-cells",
-          "source": "NPR",
-          "published": "2026-12-14T10:00:00.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
+          "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+          "link": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+          "source": "Ars Technica",
+          "published": "2026-12-14T12:00:59.000Z"
+        },
+        {
+          "title": "The best games of 2026",
+          "link": "https://www.theverge.com/entertainment/1048609/best-games-2026",
+          "source": "The Verge",
+          "published": "2026-12-14T12:00:00.000Z"
+        },
+        {
           "title": "Xbox walks back profanity suspensions over GTA 6 achievement",
           "link": "https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban",
           "source": "The Verge",
           "published": "2026-12-14T10:36:50.000Z"
-        },
-        {
-          "title": "Justice made more music for GTA VI than the rest of their albums combined",
-          "link": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
-          "source": "The Verge",
-          "published": "2026-12-13T19:43:13.000Z"
-        },
-        {
-          "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
-          "link": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
-          "source": "Ars Technica",
-          "published": "2026-12-13T12:05:14.000Z"
         }
       ]
     }
