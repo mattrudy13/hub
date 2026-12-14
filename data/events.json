@@ -1,23 +1,9 @@
 {
-  "updated": "2026-12-14T04:20:47.878Z",
-  "from": "2026-12-14T04:20:47Z",
-  "to": "2026-12-28T04:20:47Z",
+  "updated": "2026-12-14T05:20:51.866Z",
+  "from": "2026-12-14T05:20:51Z",
+  "to": "2026-12-28T05:20:51Z",
   "radiusMiles": 25,
   "events": [
-    {
-      "id": "vv16vZkfUPZZA55C1u",
-      "name": "BayPort Credit Union Holiday Trail of Lights",
-      "date": "2026-12-13",
-      "time": null,
-      "status": "offsale",
-      "kind": "Other",
-      "genre": "Holiday",
-      "venue": "Virginia Aquarium",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/bayport-credit-union-holiday-trail-of-virginia-beach-virginia-12-13-2026/event/01006536940AAD9C",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/a/cfd/a9f98386-edad-4051-94f7-f1d811ea1cfd_RETINA_PORTRAIT_16_9.jpg"
-    },
     {
       "id": "vv1AvZkffGkeEHXlm",
       "name": "Tidewater Winds: Holiday Classics",
@@ -703,6 +689,20 @@
       "url": "https://www.ticketmaster.com/wwe-holiday-live-tour-hampton-virginia-12-27-2026/event/0100653AD3F72F0C",
       "priceMin": null,
       "image": "https://s1.ticketm.net/dam/a/e23/59bd4a1a-43bf-478c-96fb-3ac7d2841e23_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "vv168vPut84Z75CGa",
+      "name": "BayPort Credit Union Holiday Trail of Lights",
+      "date": "2026-12-27",
+      "time": null,
+      "status": "onsale",
+      "kind": "Other",
+      "genre": "Holiday",
+      "venue": "Virginia Aquarium",
+      "city": "Virginia Beach",
+      "url": "https://www.ticketmaster.com/bayport-credit-union-holiday-trail-of-virginia-beach-virginia-12-27-2026/event/010065369415ADB8",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/a/cfd/a9f98386-edad-4051-94f7-f1d811ea1cfd_RETINA_PORTRAIT_16_9.jpg"
     }
   ]
 }
