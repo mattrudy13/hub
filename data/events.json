@@ -1,23 +1,9 @@
 {
-  "updated": "2026-12-13T23:20:49.152Z",
-  "from": "2026-12-13T23:20:48Z",
-  "to": "2026-12-27T23:20:48Z",
+  "updated": "2026-12-14T00:20:50.158Z",
+  "from": "2026-12-14T00:20:49Z",
+  "to": "2026-12-28T00:20:49Z",
   "radiusMiles": 25,
   "events": [
-    {
-      "id": "vvG17Z_2Mh2w_7",
-      "name": "Bodysnatcher",
-      "date": "2026-12-13",
-      "time": "19:00",
-      "status": "onsale",
-      "kind": "Music",
-      "genre": "Metal",
-      "venue": "Elevation 27",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/bodysnatcher-virginia-beach-virginia-12-13-2026/event/010064FDDB3F2644",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/a/b97/3b0720c5-88ab-4d65-aaf9-e1ab39c68b97_RETINA_PORTRAIT_16_9.jpg"
-    },
     {
       "id": "vv177Z_8Gkna_UqY",
       "name": "Ballet Virginia : The Nutcracker",

@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-13T23:20:46.366Z",
+  "updated": "2026-12-14T00:20:46.315Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "Should India's bank customers be worried about their money?",
+          "link": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-13T23:34:11.000Z"
+        },
         {
           "title": "After 8 days on the lam in an Indian forest, an escaped tiger has been captured",
           "link": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
@@ -17,12 +23,6 @@
           "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-13T20:59:41.000Z"
-        },
-        {
-          "title": "Journey drummer Deen Castronovo dies aged 62",
-          "link": "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-13T20:10:42.000Z"
         }
       ]
     },
