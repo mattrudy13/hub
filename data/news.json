@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T18:20:56.971Z",
+  "updated": "2026-12-14T19:20:46.073Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
+          "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
+          "link": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
+          "source": "NPR",
+          "published": "2026-12-14T19:04:49.000Z"
+        },
+        {
+          "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+          "link": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-14T18:17:42.000Z"
+        },
+        {
           "title": "At least 13 killed in armed attack in Colombia, president says",
           "link": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-14T18:16:02.000Z"
-        },
-        {
-          "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
-          "link": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-14T18:06:30.000Z"
-        },
-        {
-          "title": "Cosmic ray neutron sensors sound like sci-fi. They're real and a boon to humans",
-          "link": "https://www.npr.org/2026/12/14/nx-s1-6019128/water-drought-climate-change-cosmic-ray-neutron-sensors",
-          "source": "NPR",
-          "published": "2026-12-14T14:33:06.000Z"
         }
       ]
     },
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
+          "title": "Boeing to cut more than 800 workers in Washington state",
+          "link": "https://www.cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html",
+          "source": "CNBC",
+          "published": "2026-12-14T18:56:51.000Z"
+        },
+        {
+          "title": "They landed jobs in one of the worst markets for new grads in years. Here’s how.",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f73c703a-ff37-4921-b292-a9327e151db0&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-14T18:33:10.000Z"
+        },
+        {
           "title": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
           "link": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
           "source": "CNBC",
           "published": "2026-12-14T17:51:44.000Z"
-        },
-        {
-          "title": "Why Gen Z is choosing screen-free gifts this holiday season",
-          "link": "https://www.cnbc.com/2026/12/10/gen-z-screen-free-gifts-holiday.html",
-          "source": "CNBC",
-          "published": "2026-12-14T17:20:01.000Z"
-        },
-        {
-          "title": "Inside Marc Benioff’s race to save Salesforce from software doom",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a37d908a-22a2-42be-abea-f27642c74b99&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-14T16:18:40.000Z"
         }
       ]
     },
@@ -55,16 +55,16 @@
       "name": "Tech",
       "items": [
         {
-          "title": "The sweat-resistant Beats 360 headphones are back to their best price",
-          "link": "https://www.theverge.com/gadgets/1055700/beats-360-apple-watch-se-amazon-deal-sale",
+          "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
           "source": "The Verge",
-          "published": "2026-12-14T18:17:55.000Z"
+          "published": "2026-12-14T19:00:00.000Z"
         },
         {
-          "title": "Apple is delaying Siri Recap and Live Rewind",
-          "link": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+          "title": "Apple’s iOS 27.3 update expands Siri AI",
+          "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
           "source": "The Verge",
-          "published": "2026-12-14T18:16:12.000Z"
+          "published": "2026-12-14T18:32:19.000Z"
         },
         {
           "title": "Trolls exploit Xbox moderation to get players suspended over GTA VI achievement",

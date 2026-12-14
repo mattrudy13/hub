@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-14T18:21:00.903Z",
-  "from": "2026-12-14T18:21:00Z",
-  "to": "2026-12-28T18:21:00Z",
+  "updated": "2026-12-14T19:20:50.660Z",
+  "from": "2026-12-14T19:20:50Z",
+  "to": "2026-12-28T19:20:50Z",
   "radiusMiles": 25,
   "events": [
     {
@@ -703,6 +703,20 @@
       "url": "https://www.ticketmaster.com/bayport-credit-union-holiday-trail-of-virginia-beach-virginia-12-27-2026/event/010065369415ADB8",
       "priceMin": null,
       "image": "https://s1.ticketm.net/dam/a/cfd/a9f98386-edad-4051-94f7-f1d811ea1cfd_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "Z7r9jZ1AA7-1o",
+      "name": "Old Dominion Monarchs Womens Basketball vs. Morgan State Golden Bears Womens Basketball",
+      "date": "2026-12-28",
+      "time": "14:00",
+      "status": "onsale",
+      "kind": "Sports",
+      "genre": "Miscellaneous",
+      "venue": "Chartway Arena at Ted Constant Convocation Center",
+      "city": "Norfolk",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7-1o",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/c/093/c74cfd95-af21-4e64-9f85-47677b951093_105651_RETINA_PORTRAIT_16_9.jpg"
     }
   ]
 }
