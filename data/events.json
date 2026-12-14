@@ -1,23 +1,9 @@
 {
-  "updated": "2026-12-14T00:20:50.158Z",
-  "from": "2026-12-14T00:20:49Z",
-  "to": "2026-12-28T00:20:49Z",
+  "updated": "2026-12-14T01:20:49.860Z",
+  "from": "2026-12-14T01:20:49Z",
+  "to": "2026-12-28T01:20:49Z",
   "radiusMiles": 25,
   "events": [
-    {
-      "id": "vv177Z_8Gkna_UqY",
-      "name": "Ballet Virginia : The Nutcracker",
-      "date": "2026-12-13",
-      "time": "19:30",
-      "status": "onsale",
-      "kind": "Arts",
-      "genre": "Dance",
-      "venue": "Sandler Center For The Performing Arts",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/ballet-virginia-the-nutcracker-virginia-beach-virginia-12-13-2026/event/0100650A89676770",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/e/575/c7150cb7-a9ae-4772-b0d3-951d956d1575_RETINA_PORTRAIT_16_9.jpg"
-    },
     {
       "id": "vv16vZkfUPZZA55C1u",
       "name": "BayPort Credit Union Holiday Trail of Lights",
@@ -703,6 +689,20 @@
       "url": "https://www.ticketmaster.com/bayport-credit-union-holiday-trail-of-virginia-beach-virginia-12-26-2026/event/010065350CEF67BB",
       "priceMin": null,
       "image": "https://s1.ticketm.net/dam/a/cfd/a9f98386-edad-4051-94f7-f1d811ea1cfd_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "vv177Z_KGklKWwHG",
+      "name": "WWE Holiday LIVE Tour",
+      "date": "2026-12-27",
+      "time": "19:30",
+      "status": "onsale",
+      "kind": "Sports",
+      "genre": "Wrestling",
+      "venue": "Hampton Coliseum",
+      "city": "Hampton",
+      "url": "https://www.ticketmaster.com/wwe-holiday-live-tour-hampton-virginia-12-27-2026/event/0100653AD3F72F0C",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/a/e23/59bd4a1a-43bf-478c-96fb-3ac7d2841e23_RETINA_PORTRAIT_16_9.jpg"
     }
   ]
 }
