@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T21:20:47.621Z",
+  "updated": "2026-12-14T22:20:45.466Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Some UK defence capabilities will soon be at lowest point, military chief warns",
-          "link": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
+          "title": "Morocco appoints first ambassador to Israel after Eisenkot becomes PM",
+          "link": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-14T19:37:42.000Z"
+          "published": "2026-12-14T22:17:46.000Z"
         },
         {
-          "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
-          "link": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+          "title": "Teenager pleads not guilty to murder of chef in New York subway attack",
+          "link": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-14T19:35:45.000Z"
+          "published": "2026-12-14T22:03:12.000Z"
         },
         {
-          "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
-          "link": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
+          "title": "Supreme Court leaves in place laws requiring Ten Commandments in public schools",
+          "link": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments",
           "source": "NPR",
-          "published": "2026-12-14T19:04:49.000Z"
+          "published": "2026-12-14T22:01:23.000Z"
         }
       ]
     },
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
+          "title": "Why the stock-market selloff is nearing a critical breaking point",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=1b904f52-0b38-4275-ba32-2da79949c2f6&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-14T22:15:11.000Z"
+        },
+        {
+          "title": "Oracle’s stock jumps after earnings beat and new cloud deals",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=8346461a-2fa7-4cb6-b313-96a0e31e2de7&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-14T21:31:57.000Z"
+        },
+        {
           "title": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
           "link": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
           "source": "CNBC",
           "published": "2026-12-14T21:18:33.000Z"
-        },
-        {
-          "title": "Dow, S&P 500 and Nasdaq close sharply lower as Oracle set to release earnings",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=90211e8a-a064-42d4-946a-bb0f6859e420&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-14T21:02:45.000Z"
-        },
-        {
-          "title": "Here’s how we will know if know U.S. inflation is actually starting to slow",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=cba9fa06-cc4a-459b-a427-85ee08eb223f&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-14T20:39:38.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Apple’s messy compliance with Russia sanctions hits developers who left country",
-          "link": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/",
-          "source": "Ars Technica",
-          "published": "2026-12-14T21:18:21.000Z"
-        },
-        {
-          "title": "R.I.P. Lee Majors: Remembering our Six Million Dollar Man",
-          "link": "https://arstechnica.com/culture/2026/12/r-i-p-lee-majors-remembering-our-six-million-dollar-man/",
-          "source": "Ars Technica",
-          "published": "2026-12-14T21:00:25.000Z"
-        },
-        {
-          "title": "The EPA is about to pull the plug on 30 years of environmental records",
-          "link": "https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters",
+          "title": "Kodiak launches daily driverless freight runs in Texas",
+          "link": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
           "source": "The Verge",
-          "published": "2026-12-14T20:48:44.000Z"
+          "published": "2026-12-14T22:00:00.000Z"
+        },
+        {
+          "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+          "link": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+          "source": "Ars Technica",
+          "published": "2026-12-14T21:38:06.000Z"
+        },
+        {
+          "title": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
+          "link": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
+          "source": "Ars Technica",
+          "published": "2026-12-14T21:28:02.000Z"
         }
       ]
     }

@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-14T21:20:52.296Z",
-  "from": "2026-12-14T21:20:51Z",
-  "to": "2026-12-28T21:20:51Z",
+  "updated": "2026-12-14T22:20:47.989Z",
+  "from": "2026-12-14T22:20:47Z",
+  "to": "2026-12-28T22:20:47Z",
   "radiusMiles": 25,
   "events": [
     {
@@ -717,6 +717,20 @@
       "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7-1o",
       "priceMin": null,
       "image": "https://s1.ticketm.net/dam/c/093/c74cfd95-af21-4e64-9f85-47677b951093_105651_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "Z7r9jZ1AA7dov",
+      "name": "Old Dominion Monarchs Mens Basketball vs. Charleston Southern Buccaneers Mens Basketball",
+      "date": "2026-12-28",
+      "time": "17:00",
+      "status": "onsale",
+      "kind": "Sports",
+      "genre": "Basketball",
+      "venue": "Chartway Arena at Ted Constant Convocation Center",
+      "city": "Norfolk",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7dov",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/c/8d5/f95bdd17-1d94-4e98-9295-641e4db558d5_105621_RETINA_PORTRAIT_16_9.jpg"
     }
   ]
 }
