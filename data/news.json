@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T08:02:07.510Z",
+  "updated": "2026-12-14T11:20:46.888Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Earthquake in China kills at least 61 as rescuers search in freezing temperatures",
-          "link": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
+          "title": "In pictures: Lagos holds fancy pet carnival in bid for Guinness World Record",
+          "link": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-14T11:12:55.000Z"
+        },
+        {
+          "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+          "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-14T11:03:53.000Z"
+        },
+        {
+          "title": "Meat grown from animal cells is showing up on menus. What is it?",
+          "link": "https://www.npr.org/2026/12/14/nx-s1-6071930/chicken-lab-meat-cultivated-cells",
           "source": "NPR",
-          "published": "2026-12-14T06:46:24.000Z"
-        },
-        {
-          "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-          "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-14T05:33:36.000Z"
-        },
-        {
-          "title": "Trump to host new Israeli PM in Florida next week",
-          "link": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-14T05:17:58.000Z"
+          "published": "2026-12-14T10:00:00.000Z"
         }
       ]
     },
@@ -55,16 +55,16 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Xbox walks back profanity suspensions over GTA 6 achievement",
+          "link": "https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban",
+          "source": "The Verge",
+          "published": "2026-12-14T10:36:50.000Z"
+        },
+        {
           "title": "Justice made more music for GTA VI than the rest of their albums combined",
           "link": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
           "source": "The Verge",
           "published": "2026-12-13T19:43:13.000Z"
-        },
-        {
-          "title": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
-          "link": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
-          "source": "The Verge",
-          "published": "2026-12-13T15:34:23.000Z"
         },
         {
           "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
