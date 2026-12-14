@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T17:20:47.133Z",
+  "updated": "2026-12-14T18:20:56.971Z",
   "failed": [],
   "sections": [
     {
@@ -7,16 +7,16 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Japanese choose 'storm' as nation's word of the year",
-          "link": "https://www.bbc.co.uk/news/articles/cw7823kyn30xo?at_medium=RSS&at_campaign=rss",
+          "title": "At least 13 killed in armed attack in Colombia, president says",
+          "link": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-14T17:17:00.000Z"
+          "published": "2026-12-14T18:16:02.000Z"
         },
         {
-          "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
-          "link": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+          "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
+          "link": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-14T16:23:19.000Z"
+          "published": "2026-12-14T18:06:30.000Z"
         },
         {
           "title": "Cosmic ray neutron sensors sound like sci-fi. They're real and a boon to humans",
@@ -31,6 +31,12 @@
       "name": "Business",
       "items": [
         {
+          "title": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
+          "link": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
+          "source": "CNBC",
+          "published": "2026-12-14T17:51:44.000Z"
+        },
+        {
           "title": "Why Gen Z is choosing screen-free gifts this holiday season",
           "link": "https://www.cnbc.com/2026/12/10/gen-z-screen-free-gifts-holiday.html",
           "source": "CNBC",
@@ -41,12 +47,6 @@
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a37d908a-22a2-42be-abea-f27642c74b99&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-14T16:18:40.000Z"
-        },
-        {
-          "title": "Stellantis plans to idle nine North American plants to cut inventories, costs",
-          "link": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
-          "source": "CNBC",
-          "published": "2026-12-14T15:30:36.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Monkeys solve the \"knapsack problem\" using approaches like algorithms",
-          "link": "https://arstechnica.com/science/2026/12/monkeys-solve-the-knapsack-problem-using-approaches-like-algorithms/",
-          "source": "Ars Technica",
-          "published": "2026-12-14T17:10:12.000Z"
-        },
-        {
-          "title": "The free Gemini Agent begins rolling out in Gemini app today",
-          "link": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
-          "source": "Ars Technica",
-          "published": "2026-12-14T17:00:04.000Z"
-        },
-        {
-          "title": "Gemini AI is getting a Muse-like agentic makeover",
-          "link": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+          "title": "The sweat-resistant Beats 360 headphones are back to their best price",
+          "link": "https://www.theverge.com/gadgets/1055700/beats-360-apple-watch-se-amazon-deal-sale",
           "source": "The Verge",
-          "published": "2026-12-14T17:00:00.000Z"
+          "published": "2026-12-14T18:17:55.000Z"
+        },
+        {
+          "title": "Apple is delaying Siri Recap and Live Rewind",
+          "link": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+          "source": "The Verge",
+          "published": "2026-12-14T18:16:12.000Z"
+        },
+        {
+          "title": "Trolls exploit Xbox moderation to get players suspended over GTA VI achievement",
+          "link": "https://arstechnica.com/gaming/2026/12/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement/",
+          "source": "Ars Technica",
+          "published": "2026-12-14T17:55:56.000Z"
         }
       ]
     }
