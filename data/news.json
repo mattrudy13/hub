@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T19:20:46.073Z",
+  "updated": "2026-12-14T20:20:54.000Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
-          "link": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
-          "source": "NPR",
-          "published": "2026-12-14T19:04:49.000Z"
+          "title": "Some UK defence capabilities will soon be at lowest point, military chief warns",
+          "link": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-14T19:37:42.000Z"
         },
         {
           "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
           "link": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-14T18:17:42.000Z"
+          "published": "2026-12-14T19:35:45.000Z"
         },
         {
-          "title": "At least 13 killed in armed attack in Colombia, president says",
-          "link": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-14T18:16:02.000Z"
+          "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
+          "link": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
+          "source": "NPR",
+          "published": "2026-12-14T19:04:49.000Z"
         }
       ]
     },
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
+          "title": "U.S. stocks down in final hour as tech sector falls ahead of Oracle earnings",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=0b289674-3a05-4757-a91f-718c761df569&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-14T20:14:38.000Z"
+        },
+        {
+          "title": "Senators push for immediate halt of Nvidia chip sales to China, Southeast Asia",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d68be03e-f613-4538-b16a-cb281a50ae8e&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-14T19:44:17.000Z"
+        },
+        {
           "title": "Boeing to cut more than 800 workers in Washington state",
           "link": "https://www.cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html",
           "source": "CNBC",
-          "published": "2026-12-14T18:56:51.000Z"
-        },
-        {
-          "title": "They landed jobs in one of the worst markets for new grads in years. Here’s how.",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f73c703a-ff37-4921-b292-a9327e151db0&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-14T18:33:10.000Z"
-        },
-        {
-          "title": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
-          "link": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
-          "source": "CNBC",
-          "published": "2026-12-14T17:51:44.000Z"
+          "published": "2026-12-14T19:25:52.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-          "source": "The Verge",
-          "published": "2026-12-14T19:00:00.000Z"
-        },
-        {
-          "title": "Apple’s iOS 27.3 update expands Siri AI",
-          "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-          "source": "The Verge",
-          "published": "2026-12-14T18:32:19.000Z"
-        },
-        {
-          "title": "Trolls exploit Xbox moderation to get players suspended over GTA VI achievement",
-          "link": "https://arstechnica.com/gaming/2026/12/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement/",
+          "title": "Two of NASA’s next three private astronaut missions have no ride to space",
+          "link": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/",
           "source": "Ars Technica",
-          "published": "2026-12-14T17:55:56.000Z"
+          "published": "2026-12-14T20:12:41.000Z"
+        },
+        {
+          "title": "A month after declaring \"Code Red,\" Microsoft suffers another outage",
+          "link": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/",
+          "source": "Ars Technica",
+          "published": "2026-12-14T19:47:27.000Z"
+        },
+        {
+          "title": "One label is about to change how you shop online",
+          "link": "https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok",
+          "source": "The Verge",
+          "published": "2026-12-14T19:41:50.000Z"
         }
       ]
     }
