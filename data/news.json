@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T12:20:46.589Z",
+  "updated": "2026-12-14T13:20:48.340Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook",
-          "link": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing",
+          "title": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
+          "link": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry",
           "source": "NPR",
-          "published": "2026-12-14T12:02:02.000Z"
+          "published": "2026-12-14T12:42:40.000Z"
         },
         {
-          "title": "In pictures: Lagos holds fancy pet carnival in bid for Guinness World Record",
-          "link": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&at_campaign=rss",
+          "title": "Six soldiers killed and nine injured in drone attacks in Colombia, army says",
+          "link": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-14T11:12:55.000Z"
+          "published": "2026-12-14T12:38:03.000Z"
         },
         {
-          "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-          "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+          "title": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
+          "link": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-14T11:03:53.000Z"
+          "published": "2026-12-14T12:36:25.000Z"
         }
       ]
     },
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
+          "title": "Economic calendar: Manufacturing, retail-sales, housing data this week",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=027aa6f2-f3f8-405c-9c9a-c761d6fb670c&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-14T13:00:43.000Z"
+        },
+        {
           "title": "The Fed has suddenly started talking tough on inflation. And here’s why.",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a969390b-1844-4ac9-a703-3bd818cfcfde&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-13T15:58:38.000Z"
-        },
-        {
-          "title": "The Iran war has cost the typical American family $2,337, says top economist",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=9cc08a64-54de-4f22-8887-482c2f057515&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-13T15:35:35.000Z"
         },
         {
           "title": "AI is changing how shoppers find gifts this holiday season",
@@ -67,7 +67,7 @@
           "published": "2026-12-14T12:00:00.000Z"
         },
         {
-          "title": "Xbox walks back profanity suspensions over GTA 6 achievement",
+          "title": "Xbox lifts bans triggered by profane GTA VI achievement",
           "link": "https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban",
           "source": "The Verge",
           "published": "2026-12-14T10:36:50.000Z"
