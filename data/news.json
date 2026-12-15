@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T13:20:59.836Z",
+  "updated": "2026-12-15T14:20:50.343Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "G20 begins with notable absences. And, teen to be charged as adult in Liang killing",
-          "link": "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai",
+          "title": "Rescuers in India race to reach dozens trapped underground after mine blast",
+          "link": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
           "source": "NPR",
-          "published": "2026-12-15T12:31:01.000Z"
+          "published": "2026-12-15T13:58:16.000Z"
         },
         {
-          "title": "UK stance on Ukraine unchanged, Burnham says after Johnson criticism",
-          "link": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss",
+          "title": "Russia and Ukraine to swap 3,000 prisoners in largest exchange of war",
+          "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-15T12:17:43.000Z"
+          "published": "2026-12-15T13:18:32.000Z"
         },
         {
-          "title": "Billionaire Warren Buffett leaves millions for longtime employees",
-          "link": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
+          "title": "Three people injured after planes clip tails at JFK airport in New York",
+          "link": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-15T12:06:41.000Z"
+          "published": "2026-12-15T12:51:18.000Z"
         }
       ]
     },
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
-          "title": "Economic calendar: Empire State Manufacturing Survey, producer-price index",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=ce5057a9-f2a2-4448-8fef-dea6b1a8d1e0&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-15T12:50:14.000Z"
+          "title": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
+          "link": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
+          "source": "CNBC",
+          "published": "2026-12-15T13:46:00.000Z"
         },
         {
-          "title": "Pfizer unveils soft 2027 forecast, expecting $5 billion hit from patent expirations",
+          "title": "Wholesale prices fell in November, but inflation isn’t getting any better",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=1607abd5-1758-4099-b3ef-d8a0eff0a4c9&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-15T13:40:03.000Z"
+        },
+        {
+          "title": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
           "link": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
           "source": "CNBC",
-          "published": "2026-12-15T12:13:43.000Z"
-        },
-        {
-          "title": "Tesla stock rises as automaker says Europe okays assisted driving: markets live",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=41a7c149-e4c9-4fae-b551-0382a46d83db&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-15T10:45:00.000Z"
+          "published": "2026-12-15T13:33:05.000Z"
         }
       ]
     },
@@ -54,6 +54,12 @@
       "key": "tech",
       "name": "Tech",
       "items": [
+        {
+          "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
+          "link": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
+          "source": "Ars Technica",
+          "published": "2026-12-15T13:30:27.000Z"
+        },
         {
           "title": "Insta360’s Toast is a pocket-sized color E Ink photo frame",
           "link": "https://www.theverge.com/tech/1046993/insta360-toast-color-e-ink-spectra-6-digital-photo-frame",
@@ -65,12 +71,6 @@
           "link": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
           "source": "The Verge",
           "published": "2026-12-15T12:00:00.000Z"
-        },
-        {
-          "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
-          "link": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
-          "source": "Ars Technica",
-          "published": "2026-12-14T21:38:06.000Z"
         }
       ]
     }
