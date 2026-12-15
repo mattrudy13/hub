@@ -1,23 +1,9 @@
 {
-  "updated": "2026-12-15T04:20:49.537Z",
-  "from": "2026-12-15T04:20:49Z",
-  "to": "2026-12-29T04:20:49Z",
+  "updated": "2026-12-15T05:20:51.233Z",
+  "from": "2026-12-15T05:20:50Z",
+  "to": "2026-12-29T05:20:50Z",
   "radiusMiles": 25,
   "events": [
-    {
-      "id": "vv16vZkfUPZZA25C5v",
-      "name": "BayPort Credit Union Holiday Trail of Lights",
-      "date": "2026-12-14",
-      "time": null,
-      "status": "offsale",
-      "kind": "Other",
-      "genre": "Holiday",
-      "venue": "Virginia Aquarium",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/bayport-credit-union-holiday-trail-of-virginia-beach-virginia-12-14-2026/event/01006536940EADA0",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/a/cfd/a9f98386-edad-4051-94f7-f1d811ea1cfd_RETINA_PORTRAIT_16_9.jpg"
-    },
     {
       "id": "Z7r9jZ1AA7-1a",
       "name": "Old Dominion Monarchs Womens Basketball vs. Virginia Union Panthers Womens Basketball",
@@ -717,6 +703,20 @@
       "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7dov",
       "priceMin": null,
       "image": "https://s1.ticketm.net/dam/c/8d5/f95bdd17-1d94-4e98-9295-641e4db558d5_105621_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "vv1k7Z_KQKG7T1gP",
+      "name": "BayPort Credit Union Holiday Trail of Lights",
+      "date": "2026-12-28",
+      "time": null,
+      "status": "onsale",
+      "kind": "Other",
+      "genre": "Holiday",
+      "venue": "Virginia Aquarium",
+      "city": "Virginia Beach",
+      "url": "https://www.ticketmaster.com/bayport-credit-union-holiday-trail-of-virginia-beach-virginia-12-28-2026/event/0100653693FCAD65",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/a/cfd/a9f98386-edad-4051-94f7-f1d811ea1cfd_RETINA_PORTRAIT_16_9.jpg"
     }
   ]
 }
