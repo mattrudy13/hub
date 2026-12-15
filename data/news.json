@@ -1,8 +1,6 @@
 {
-  "updated": "2026-12-14T23:20:45.620Z",
-  "failed": [
-    "CNBC"
-  ],
+  "updated": "2026-12-15T00:20:46.202Z",
+  "failed": [],
   "sections": [
     {
       "key": "world",
@@ -33,16 +31,16 @@
       "name": "Business",
       "items": [
         {
-          "title": "Why the stock-market selloff is nearing a critical breaking point",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=1b904f52-0b38-4275-ba32-2da79949c2f6&mod=mw_rss_bulletins",
+          "title": "Why Oracle’s earnings beat could bring good news for the AI trade",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e1ce535a-b749-4c39-8673-bb1f96e3eb03&mod=mw_rss_bulletins",
           "source": "MarketWatch",
-          "published": "2026-12-14T22:15:11.000Z"
+          "published": "2026-12-15T00:13:18.000Z"
         },
         {
-          "title": "Oracle’s stock jumps after earnings beat and new cloud deals",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=8346461a-2fa7-4cb6-b313-96a0e31e2de7&mod=mw_rss_bulletins",
+          "title": "A new Social Security proposal would raise taxes — but also benefits, for some",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=abbfd16b-abe9-4b2d-92ae-aa338e34a742&mod=mw_rss_bulletins",
           "source": "MarketWatch",
-          "published": "2026-12-14T21:31:57.000Z"
+          "published": "2026-12-14T23:52:50.000Z"
         },
         {
           "title": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
@@ -57,6 +55,12 @@
       "name": "Tech",
       "items": [
         {
+          "title": "State AGs sue to block federal rule governing sports betting on prediction markets",
+          "link": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule",
+          "source": "The Verge",
+          "published": "2026-12-14T23:29:12.000Z"
+        },
+        {
           "title": "Kodiak launches daily driverless freight runs in Texas",
           "link": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
           "source": "The Verge",
@@ -67,12 +71,6 @@
           "link": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
           "source": "Ars Technica",
           "published": "2026-12-14T21:38:06.000Z"
-        },
-        {
-          "title": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
-          "link": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
-          "source": "Ars Technica",
-          "published": "2026-12-14T21:28:02.000Z"
         }
       ]
     }
