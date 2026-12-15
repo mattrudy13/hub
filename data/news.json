@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T18:20:45.606Z",
+  "updated": "2026-12-15T19:20:56.069Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
+          "title": "Saddam Hussein's interrogator reveals intimate details about the fallen dictator",
+          "link": "https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro",
+          "source": "NPR",
+          "published": "2026-12-15T19:10:20.000Z"
+        },
+        {
           "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
           "link": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-15T18:12:59.000Z"
+          "published": "2026-12-15T18:22:58.000Z"
         },
         {
-          "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-          "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+          "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
+          "link": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-15T17:38:11.000Z"
-        },
-        {
-          "title": "Trump puts himself at the center of G20 in Miami",
-          "link": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
-          "source": "NPR",
-          "published": "2026-12-15T17:01:00.000Z"
+          "published": "2026-12-15T17:42:03.000Z"
         }
       ]
     },
@@ -30,6 +30,12 @@
       "key": "business",
       "name": "Business",
       "items": [
+        {
+          "title": "Dow loses its grip on 2026 gains, with Nasdaq not far behind — live coverage",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=6945b821-d4c2-4a2f-8415-a805b2d3a487&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-15T18:32:40.000Z"
+        },
         {
           "title": "Trump talks up nuclear fusion a day after Trump Media merger vote",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=dbc61dc4-ef72-4be5-a559-405c3cda261f&mod=mw_rss_bulletins",
@@ -41,12 +47,6 @@
           "link": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
           "source": "CNBC",
           "published": "2026-12-15T16:54:45.000Z"
-        },
-        {
-          "title": "Here’s the net worth that puts you in the top 10% for your age group",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=4f0e3c3b-3e06-4272-84cd-95d0f1a31754&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-15T16:52:19.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+          "title": "Bluesky gets an edit button",
+          "link": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button",
           "source": "The Verge",
-          "published": "2026-12-15T18:12:17.000Z"
+          "published": "2026-12-15T19:15:36.000Z"
         },
         {
-          "title": "Google announces Lyria 4 music AI with more \"creative control\"",
-          "link": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
-          "source": "Ars Technica",
-          "published": "2026-12-15T18:00:31.000Z"
+          "title": "Soundcore’s excellent Liberty 5 Pro are matching their Black Friday low",
+          "link": "https://www.theverge.com/gadgets/1056533/anker-soundcore-liberty-5-pro-silent-hill-townfall-deal-sale",
+          "source": "The Verge",
+          "published": "2026-12-15T19:04:36.000Z"
         },
         {
-          "title": "24 states challenge Trump admin's \"unlawful power grab\" over sports gambling",
-          "link": "https://arstechnica.com/tech-policy/2026/12/24-states-sue-trump-admin-to-stop-sports-gambling-on-prediction-markets/",
+          "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+          "link": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
           "source": "Ars Technica",
-          "published": "2026-12-15T17:39:31.000Z"
+          "published": "2026-12-15T18:49:20.000Z"
         }
       ]
     }
