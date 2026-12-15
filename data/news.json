@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T16:20:45.855Z",
+  "updated": "2026-12-15T17:20:46.118Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-          "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+          "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+          "link": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-15T15:28:02.000Z"
+          "published": "2026-12-15T17:02:38.000Z"
         },
         {
-          "title": "Billionaire Warren Buffett leaves millions for longtime employees",
-          "link": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-15T15:06:25.000Z"
-        },
-        {
-          "title": "Rescuers in India race to reach dozens trapped underground after mine blast",
-          "link": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
+          "title": "Trump puts himself at the center of G20 in Miami",
+          "link": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
           "source": "NPR",
-          "published": "2026-12-15T13:58:16.000Z"
+          "published": "2026-12-15T17:01:00.000Z"
+        },
+        {
+          "title": "A politician said Jesus' family would be arrested by ICE. A fierce debate ensued",
+          "link": "https://www.npr.org/2026/12/15/nx-s1-6079848/a-politician-said-jesus-family-would-be-arrested-by-ice-a-fierce-debate-ensued",
+          "source": "NPR",
+          "published": "2026-12-15T16:53:24.000Z"
         }
       ]
     },
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
+          "title": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
+          "link": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
+          "source": "CNBC",
+          "published": "2026-12-15T16:54:45.000Z"
+        },
+        {
+          "title": "Here’s the net worth that puts you in the top 10% for your age group",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=4f0e3c3b-3e06-4272-84cd-95d0f1a31754&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-15T16:52:19.000Z"
+        },
+        {
           "title": "Airbus to increase fuselage production in the U.S. with big North Carolina expansion",
           "link": "https://www.cnbc.com/2026/12/15/airbus-a350-fuselage-expansion-kinston-north-carolina.html",
           "source": "CNBC",
           "published": "2026-12-15T16:13:49.000Z"
-        },
-        {
-          "title": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
-          "link": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
-          "source": "CNBC",
-          "published": "2026-12-15T15:45:20.000Z"
-        },
-        {
-          "title": "Dow, S&P 500 and Nasdaq open higher as wholesale inflation fell in November",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=24d4fd23-5f79-422b-b059-e8627315c506&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-15T14:31:08.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Public’s new trading platform is built around AI",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
-          "source": "The Verge",
-          "published": "2026-12-15T16:03:16.000Z"
-        },
-        {
-          "title": "Arctic saw record greening, worsening ocean acidification in 2026",
-          "link": "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/",
+          "title": "Neanderthals used ocher to work reindeer hides during the last Ice Age",
+          "link": "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/",
           "source": "Ars Technica",
-          "published": "2026-12-15T15:33:28.000Z"
+          "published": "2026-12-15T17:03:32.000Z"
         },
         {
-          "title": "The Dia browser is going all in on the split screen",
-          "link": "https://www.theverge.com/tech/1056331/dia-browser-splits-ai",
+          "title": "I tried Apple’s new indoor security camera",
+          "link": "https://www.theverge.com/tech/1056241/apple-home-collection-lg-indoor-camera-hands-on",
           "source": "The Verge",
-          "published": "2026-12-15T15:30:00.000Z"
+          "published": "2026-12-15T17:00:20.000Z"
+        },
+        {
+          "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+          "source": "The Verge",
+          "published": "2026-12-15T16:46:04.000Z"
         }
       ]
     }
