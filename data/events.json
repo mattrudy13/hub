@@ -1,23 +1,9 @@
 {
-  "updated": "2026-12-15T00:20:52.077Z",
-  "from": "2026-12-15T00:20:51Z",
-  "to": "2026-12-29T00:20:51Z",
+  "updated": "2026-12-15T01:20:47.925Z",
+  "from": "2026-12-15T01:20:47Z",
+  "to": "2026-12-29T01:20:47Z",
   "radiusMiles": 25,
   "events": [
-    {
-      "id": "vv1AvZkffGkeEHXlm",
-      "name": "Tidewater Winds: Holiday Classics",
-      "date": "2026-12-14",
-      "time": "19:30",
-      "status": "onsale",
-      "kind": "Music",
-      "genre": null,
-      "venue": "Sandler Center For The Performing Arts",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/tidewater-winds-holiday-classics-virginia-beach-virginia-12-14-2026/event/01006514A7F3EAEE",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/e/1cd/52271408-b625-479d-b5bf-87aab6cfa1cd_RETINA_PORTRAIT_16_9.jpg"
-    },
     {
       "id": "vv16vZkfUPZZA25C5v",
       "name": "BayPort Credit Union Holiday Trail of Lights",
