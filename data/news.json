@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T14:20:50.343Z",
+  "updated": "2026-12-15T15:20:46.467Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
+          "title": "Billionaire Warren Buffett leaves millions for longtime employees",
+          "link": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-15T15:06:25.000Z"
+        },
+        {
+          "title": "Tesla's self-driving system approved for whole of EU",
+          "link": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-15T14:06:38.000Z"
+        },
+        {
           "title": "Rescuers in India race to reach dozens trapped underground after mine blast",
           "link": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
           "source": "NPR",
           "published": "2026-12-15T13:58:16.000Z"
-        },
-        {
-          "title": "Russia and Ukraine to swap 3,000 prisoners in largest exchange of war",
-          "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-15T13:18:32.000Z"
-        },
-        {
-          "title": "Three people injured after planes clip tails at JFK airport in New York",
-          "link": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-15T12:51:18.000Z"
         }
       ]
     },
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
+          "title": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
+          "link": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
+          "source": "CNBC",
+          "published": "2026-12-15T15:07:29.000Z"
+        },
+        {
+          "title": "Dow, S&P 500 and Nasdaq open higher as wholesale inflation fell in November",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=24d4fd23-5f79-422b-b059-e8627315c506&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-15T14:31:08.000Z"
+        },
+        {
           "title": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
           "link": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
           "source": "CNBC",
           "published": "2026-12-15T13:46:00.000Z"
-        },
-        {
-          "title": "Wholesale prices fell in November, but inflation isn’t getting any better",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=1607abd5-1758-4099-b3ef-d8a0eff0a4c9&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-15T13:40:03.000Z"
-        },
-        {
-          "title": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
-          "link": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
-          "source": "CNBC",
-          "published": "2026-12-15T13:33:05.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
-          "link": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
+          "title": "Tesla gets the green light for FSD rollout in Europe",
+          "link": "https://www.theverge.com/transportation/1056326/tesla-assisted-driving-fsd-eu-approval-rollout",
+          "source": "The Verge",
+          "published": "2026-12-15T14:57:35.000Z"
+        },
+        {
+          "title": "The satellite launch market is broken—how might we fix it?",
+          "link": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/",
           "source": "Ars Technica",
-          "published": "2026-12-15T13:30:27.000Z"
+          "published": "2026-12-15T14:55:42.000Z"
         },
         {
-          "title": "Insta360’s Toast is a pocket-sized color E Ink photo frame",
-          "link": "https://www.theverge.com/tech/1046993/insta360-toast-color-e-ink-spectra-6-digital-photo-frame",
-          "source": "The Verge",
-          "published": "2026-12-15T12:00:00.000Z"
-        },
-        {
-          "title": "In 2026, AI entertainment was still too sloppy for its own good",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
-          "source": "The Verge",
-          "published": "2026-12-15T12:00:00.000Z"
+          "title": "A majestic Aslan is front and center in new Magician's Nephew trailer",
+          "link": "https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer/",
+          "source": "Ars Technica",
+          "published": "2026-12-15T14:32:10.000Z"
         }
       ]
     }
