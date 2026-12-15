@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T07:46:08.370Z",
+  "updated": "2026-12-15T11:20:46.536Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
-          "link": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss",
+          "title": "South Africa's poet laureate Wally Serote dies aged 82",
+          "link": "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-15T07:34:59.000Z"
+          "published": "2026-12-15T11:19:06.000Z"
         },
         {
-          "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-          "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-15T04:15:13.000Z"
-        },
-        {
-          "title": "Supreme Court leaves in place laws requiring Ten Commandments in public schools",
-          "link": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments",
+          "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
+          "link": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
           "source": "NPR",
-          "published": "2026-12-14T22:01:23.000Z"
+          "published": "2026-12-15T11:11:00.000Z"
+        },
+        {
+          "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
+          "link": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-15T11:10:17.000Z"
         }
       ]
     },
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
+          "title": "Tesla stock rises as automaker says Europe okays assisted driving: markets live",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=41a7c149-e4c9-4fae-b551-0382a46d83db&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-15T10:45:00.000Z"
+        },
+        {
           "title": "How Warren Buffett was as thoughtful in death as he was in life",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=4c031dac-3172-4642-8a51-ac8f57d73d7f&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-15T00:37:59.000Z"
-        },
-        {
-          "title": "Why Oracle’s earnings beat could bring good news for the AI trade",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e1ce535a-b749-4c39-8673-bb1f96e3eb03&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-15T00:13:18.000Z"
         },
         {
           "title": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
