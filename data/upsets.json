@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T01:20:46.284Z",
+  "updated": "2026-12-15T02:20:47.277Z",
   "minLine": 7,
   "days": [
     "2026-12-13",
@@ -26,6 +26,28 @@
         "abbr": "HOU",
         "rank": 1,
         "score": 63
+      }
+    },
+    {
+      "league": "cbb",
+      "date": "2026-12-14",
+      "id": "401926737",
+      "line": 9.5,
+      "details": "UTM -9.5",
+      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401926737/nwestern-st-ut-martin",
+      "winner": {
+        "id": "2466",
+        "name": "N'Western St",
+        "abbr": "NWST",
+        "rank": null,
+        "score": 72
+      },
+      "loser": {
+        "id": "2630",
+        "name": "UT Martin",
+        "abbr": "UTM",
+        "rank": null,
+        "score": 65
       }
     }
   ],
@@ -550,6 +572,11 @@
       "line": null
     },
     "cbb:401919833": {
+      "date": "2026-12-14",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401919036": {
       "date": "2026-12-14",
       "fav": null,
       "line": null
