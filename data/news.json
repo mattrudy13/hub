@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T11:20:46.536Z",
+  "updated": "2026-12-15T12:20:46.448Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "South Africa's poet laureate Wally Serote dies aged 82",
-          "link": "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo?at_medium=RSS&at_campaign=rss",
+          "title": "UK stance on Ukraine unchanged, Burnham says after Johnson criticism",
+          "link": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-15T11:19:06.000Z"
+          "published": "2026-12-15T12:17:43.000Z"
         },
         {
-          "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
-          "link": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
+          "title": "Billionaire Warren Buffett leaves millions for longtime employees",
+          "link": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-15T12:06:41.000Z"
+        },
+        {
+          "title": "What creates a successful entrepreneur? Early work experience may matter more than startup money",
+          "link": "https://www.npr.org/sections/planet-money/2026/12/15/g-s1-158956/what-creates-a-successful-entrepreneur-early-work-experience-may-matter-more-than-startup-money",
           "source": "NPR",
-          "published": "2026-12-15T11:11:00.000Z"
-        },
-        {
-          "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
-          "link": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-15T11:10:17.000Z"
+          "published": "2026-12-15T11:30:00.000Z"
         }
       ]
     },
@@ -30,6 +30,12 @@
       "key": "business",
       "name": "Business",
       "items": [
+        {
+          "title": "Pfizer unveils soft 2027 forecast, expecting $5 billion hit from patent expirations",
+          "link": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
+          "source": "CNBC",
+          "published": "2026-12-15T12:13:43.000Z"
+        },
         {
           "title": "Tesla stock rises as automaker says Europe okays assisted driving: markets live",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=41a7c149-e4c9-4fae-b551-0382a46d83db&mod=mw_rss_bulletins",
@@ -41,12 +47,6 @@
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=4c031dac-3172-4642-8a51-ac8f57d73d7f&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-15T00:37:59.000Z"
-        },
-        {
-          "title": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
-          "link": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
-          "source": "CNBC",
-          "published": "2026-12-14T21:18:33.000Z"
         }
       ]
     },
@@ -55,16 +55,16 @@
       "name": "Tech",
       "items": [
         {
-          "title": "State AGs sue to block federal rule governing sports betting on prediction markets",
-          "link": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule",
+          "title": "Insta360’s Toast is a pocket-sized color E Ink photo frame",
+          "link": "https://www.theverge.com/tech/1046993/insta360-toast-color-e-ink-spectra-6-digital-photo-frame",
           "source": "The Verge",
-          "published": "2026-12-14T23:29:12.000Z"
+          "published": "2026-12-15T12:00:00.000Z"
         },
         {
-          "title": "Kodiak launches daily driverless freight runs in Texas",
-          "link": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+          "title": "In 2026, AI entertainment was still too sloppy for its own good",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
           "source": "The Verge",
-          "published": "2026-12-14T22:00:00.000Z"
+          "published": "2026-12-15T12:00:00.000Z"
         },
         {
           "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
