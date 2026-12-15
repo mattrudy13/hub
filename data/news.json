@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T20:20:45.781Z",
+  "updated": "2026-12-15T21:20:45.354Z",
   "failed": [],
   "sections": [
     {
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
+          "title": "Dow ends nearly 800 points down, erases 2026 gains as U.S. stocks keep sliding",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=0b96a2c1-ce6b-491d-83df-c031be9262f3&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-15T21:02:56.000Z"
+        },
+        {
           "title": "Dow down sharply in final hour, gives up 2026 gains as stocks keep losing steam",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e6984aeb-f4bc-4bfa-a73b-ea672831e901&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-15T20:11:43.000Z"
-        },
-        {
-          "title": "How ‘Magic: The Gathering’ went from niche card game to $600 million franchise",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b282df88-d5de-4023-8421-ade5d3d023cd&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-15T19:48:18.000Z"
         },
         {
           "title": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
+          "title": "The New York Times reaches AI licensing deal with Google",
+          "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+          "source": "The Verge",
+          "published": "2026-12-15T21:09:49.000Z"
+        },
+        {
+          "title": "Skylight’s latest smart calendars have returned to their best price of the year",
+          "link": "https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal",
+          "source": "The Verge",
+          "published": "2026-12-15T20:30:00.000Z"
+        },
+        {
           "title": "Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge",
           "link": "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/",
           "source": "Ars Technica",
           "published": "2026-12-15T19:44:38.000Z"
-        },
-        {
-          "title": "Grand Theft Auto VI on PS5 is discounted for the first time",
-          "link": "https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale",
-          "source": "The Verge",
-          "published": "2026-12-15T19:33:05.000Z"
-        },
-        {
-          "title": "Bluesky gets an edit button",
-          "link": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button",
-          "source": "The Verge",
-          "published": "2026-12-15T19:15:36.000Z"
         }
       ]
     }
