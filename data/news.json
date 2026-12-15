@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T15:20:46.467Z",
+  "updated": "2026-12-15T16:20:45.855Z",
   "failed": [],
   "sections": [
     {
@@ -7,16 +7,16 @@
       "name": "US & World",
       "items": [
         {
+          "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+          "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-15T15:28:02.000Z"
+        },
+        {
           "title": "Billionaire Warren Buffett leaves millions for longtime employees",
           "link": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-15T15:06:25.000Z"
-        },
-        {
-          "title": "Tesla's self-driving system approved for whole of EU",
-          "link": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-15T14:06:38.000Z"
         },
         {
           "title": "Rescuers in India race to reach dozens trapped underground after mine blast",
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
+          "title": "Airbus to increase fuselage production in the U.S. with big North Carolina expansion",
+          "link": "https://www.cnbc.com/2026/12/15/airbus-a350-fuselage-expansion-kinston-north-carolina.html",
+          "source": "CNBC",
+          "published": "2026-12-15T16:13:49.000Z"
+        },
+        {
           "title": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
           "link": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
           "source": "CNBC",
-          "published": "2026-12-15T15:07:29.000Z"
+          "published": "2026-12-15T15:45:20.000Z"
         },
         {
           "title": "Dow, S&P 500 and Nasdaq open higher as wholesale inflation fell in November",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=24d4fd23-5f79-422b-b059-e8627315c506&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-15T14:31:08.000Z"
-        },
-        {
-          "title": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
-          "link": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
-          "source": "CNBC",
-          "published": "2026-12-15T13:46:00.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Tesla gets the green light for FSD rollout in Europe",
-          "link": "https://www.theverge.com/transportation/1056326/tesla-assisted-driving-fsd-eu-approval-rollout",
+          "title": "Public’s new trading platform is built around AI",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
           "source": "The Verge",
-          "published": "2026-12-15T14:57:35.000Z"
+          "published": "2026-12-15T16:03:16.000Z"
         },
         {
-          "title": "The satellite launch market is broken—how might we fix it?",
-          "link": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/",
+          "title": "Arctic saw record greening, worsening ocean acidification in 2026",
+          "link": "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/",
           "source": "Ars Technica",
-          "published": "2026-12-15T14:55:42.000Z"
+          "published": "2026-12-15T15:33:28.000Z"
         },
         {
-          "title": "A majestic Aslan is front and center in new Magician's Nephew trailer",
-          "link": "https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer/",
-          "source": "Ars Technica",
-          "published": "2026-12-15T14:32:10.000Z"
+          "title": "The Dia browser is going all in on the split screen",
+          "link": "https://www.theverge.com/tech/1056331/dia-browser-splits-ai",
+          "source": "The Verge",
+          "published": "2026-12-15T15:30:00.000Z"
         }
       ]
     }
