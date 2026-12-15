@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-15T12:20:46.448Z",
+  "updated": "2026-12-15T13:20:59.836Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "G20 begins with notable absences. And, teen to be charged as adult in Liang killing",
+          "link": "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai",
+          "source": "NPR",
+          "published": "2026-12-15T12:31:01.000Z"
+        },
         {
           "title": "UK stance on Ukraine unchanged, Burnham says after Johnson criticism",
           "link": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss",
@@ -17,12 +23,6 @@
           "link": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-15T12:06:41.000Z"
-        },
-        {
-          "title": "What creates a successful entrepreneur? Early work experience may matter more than startup money",
-          "link": "https://www.npr.org/sections/planet-money/2026/12/15/g-s1-158956/what-creates-a-successful-entrepreneur-early-work-experience-may-matter-more-than-startup-money",
-          "source": "NPR",
-          "published": "2026-12-15T11:30:00.000Z"
         }
       ]
     },
@@ -30,6 +30,12 @@
       "key": "business",
       "name": "Business",
       "items": [
+        {
+          "title": "Economic calendar: Empire State Manufacturing Survey, producer-price index",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=ce5057a9-f2a2-4448-8fef-dea6b1a8d1e0&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-15T12:50:14.000Z"
+        },
         {
           "title": "Pfizer unveils soft 2027 forecast, expecting $5 billion hit from patent expirations",
           "link": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
@@ -41,12 +47,6 @@
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=41a7c149-e4c9-4fae-b551-0382a46d83db&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-15T10:45:00.000Z"
-        },
-        {
-          "title": "How Warren Buffett was as thoughtful in death as he was in life",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=4c031dac-3172-4642-8a51-ac8f57d73d7f&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-15T00:37:59.000Z"
         }
       ]
     },
