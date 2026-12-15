@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T22:20:46.087Z",
+  "updated": "2026-12-15T23:20:48.158Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
+          "title": "BBC lawyers to question Trump under oath next month in defamation case",
+          "link": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
+          "source": "NPR",
+          "published": "2026-12-15T22:37:17.000Z"
+        },
+        {
+          "title": "Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stability",
+          "link": "https://www.npr.org/2026/12/15/nx-s1-6068123/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-that-delivers-long-term-stability",
+          "source": "NPR",
+          "published": "2026-12-15T22:06:56.000Z"
+        },
+        {
           "title": "Russia and Ukraine begin largest prisoner exchange of the war",
           "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-15T21:32:38.000Z"
-        },
-        {
-          "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
-          "link": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-15T19:32:53.000Z"
-        },
-        {
-          "title": "Saddam Hussein's interrogator reveals intimate details about the fallen dictator",
-          "link": "https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro",
-          "source": "NPR",
-          "published": "2026-12-15T19:10:20.000Z"
         }
       ]
     },
@@ -34,19 +34,19 @@
           "title": "UnitedHealth issues mixed 2027 outlook as it works on turnaround",
           "link": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
           "source": "CNBC",
-          "published": "2026-12-15T22:17:06.000Z"
+          "published": "2026-12-15T23:16:17.000Z"
+        },
+        {
+          "title": "Nvidia’s stock has officially shed half its value in less than 50 trading days",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a0e246ec-78dc-4455-a0a6-3f9a6c829848&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-15T22:22:09.000Z"
         },
         {
           "title": "Dow, Nasdaq turn negative for 2026 as sellers seize control of the stock market",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=63d7f6ca-b8f3-4958-9ef9-6a11b12d9618&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-15T21:28:38.000Z"
-        },
-        {
-          "title": "Dow ends nearly 800 points down, erases 2026 gains as U.S. stocks keep sliding",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=0b96a2c1-ce6b-491d-83df-c031be9262f3&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-15T21:02:56.000Z"
         }
       ]
     },
