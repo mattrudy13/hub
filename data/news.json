@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-15T19:20:56.069Z",
+  "updated": "2026-12-15T20:20:45.781Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
+          "link": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-15T19:32:53.000Z"
+        },
         {
           "title": "Saddam Hussein's interrogator reveals intimate details about the fallen dictator",
           "link": "https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro",
@@ -17,12 +23,6 @@
           "link": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-15T18:22:58.000Z"
-        },
-        {
-          "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
-          "link": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-15T17:42:03.000Z"
         }
       ]
     },
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
-          "title": "Dow loses its grip on 2026 gains, with Nasdaq not far behind — live coverage",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=6945b821-d4c2-4a2f-8415-a805b2d3a487&mod=mw_rss_bulletins",
+          "title": "Dow down sharply in final hour, gives up 2026 gains as stocks keep losing steam",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e6984aeb-f4bc-4bfa-a73b-ea672831e901&mod=mw_rss_bulletins",
           "source": "MarketWatch",
-          "published": "2026-12-15T18:32:40.000Z"
+          "published": "2026-12-15T20:11:43.000Z"
         },
         {
-          "title": "Trump talks up nuclear fusion a day after Trump Media merger vote",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=dbc61dc4-ef72-4be5-a559-405c3cda261f&mod=mw_rss_bulletins",
+          "title": "How ‘Magic: The Gathering’ went from niche card game to $600 million franchise",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b282df88-d5de-4023-8421-ade5d3d023cd&mod=mw_rss_bulletins",
           "source": "MarketWatch",
-          "published": "2026-12-15T17:57:40.000Z"
+          "published": "2026-12-15T19:48:18.000Z"
         },
         {
           "title": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge",
+          "link": "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/",
+          "source": "Ars Technica",
+          "published": "2026-12-15T19:44:38.000Z"
+        },
+        {
+          "title": "Grand Theft Auto VI on PS5 is discounted for the first time",
+          "link": "https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale",
+          "source": "The Verge",
+          "published": "2026-12-15T19:33:05.000Z"
+        },
+        {
           "title": "Bluesky gets an edit button",
           "link": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button",
           "source": "The Verge",
           "published": "2026-12-15T19:15:36.000Z"
-        },
-        {
-          "title": "Soundcore’s excellent Liberty 5 Pro are matching their Black Friday low",
-          "link": "https://www.theverge.com/gadgets/1056533/anker-soundcore-liberty-5-pro-silent-hill-townfall-deal-sale",
-          "source": "The Verge",
-          "published": "2026-12-15T19:04:36.000Z"
-        },
-        {
-          "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
-          "link": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
-          "source": "Ars Technica",
-          "published": "2026-12-15T18:49:20.000Z"
         }
       ]
     }
