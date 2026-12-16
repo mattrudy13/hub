@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T16:20:47.636Z",
+  "updated": "2026-12-16T17:21:10.337Z",
   "failed": [],
   "sections": [
     {
@@ -10,19 +10,19 @@
           "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
           "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-16T16:13:29.000Z"
+          "published": "2026-12-16T16:54:50.000Z"
         },
         {
-          "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
-          "link": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
+          "title": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
+          "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-16T16:02:12.000Z"
+          "published": "2026-12-16T16:46:13.000Z"
         },
         {
-          "title": "Greetings from India's Himalayan village dotted with 'ghost houses'",
-          "link": "https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses",
+          "title": "What can a Democrat-controlled Congress do with Trump in the White House?",
+          "link": "https://www.npr.org/2026/12/16/nx-s1-6080365/what-can-a-democrat-controlled-congress-do-with-trump-in-the-white-house",
           "source": "NPR",
-          "published": "2026-12-16T13:58:16.000Z"
+          "published": "2026-12-16T16:45:02.000Z"
         }
       ]
     },
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
-          "title": "Can the government, and billions of dollars, make flying safer and more efficient?",
-          "link": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
+          "title": "United Airlines taps former American exec Raja to run lucrative loyalty program",
+          "link": "https://www.cnbc.com/2026/12/16/united-airlines-vasu-raja-mileageplus.html",
           "source": "CNBC",
-          "published": "2026-12-16T16:20:01.000Z"
+          "published": "2026-12-16T17:00:01.000Z"
+        },
+        {
+          "title": "No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027",
+          "link": "https://www.cnbc.com/2026/12/16/gm-ford-lose-us-share-as-cox-forecasts-slow-sales-growth-in-2027.html",
+          "source": "CNBC",
+          "published": "2026-12-16T16:59:29.000Z"
         },
         {
           "title": "Google built a powerful new AI — and you’re not allowed to use it",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5850f721-5d3d-4447-8bc1-194554229268&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-16T16:09:34.000Z"
-        },
-        {
-          "title": "No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027",
-          "link": "https://www.cnbc.com/2026/12/16/gm-ford-lose-us-share-as-cox-forecasts-slow-sales-growth-in-2027.html",
-          "source": "CNBC",
-          "published": "2026-12-16T16:05:33.000Z"
         }
       ]
     },
@@ -55,16 +55,16 @@
       "name": "Tech",
       "items": [
         {
+          "title": "OpenAI thinks AI agents need to get simpler",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+          "source": "The Verge",
+          "published": "2026-12-16T16:33:19.000Z"
+        },
+        {
           "title": "8BitDo’s new aluminum keyboard is a shiny tribute to the Nintendo GameCube",
           "link": "https://www.theverge.com/tech/1056978/8bitdo-retro-68he-gaming-keyboard-magnetic-switch-machined-aluminum",
           "source": "The Verge",
           "published": "2026-12-16T16:00:00.000Z"
-        },
-        {
-          "title": "Photoshop and Lightroom will let you disable generative AI",
-          "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-          "source": "The Verge",
-          "published": "2026-12-16T15:45:27.000Z"
         },
         {
           "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
