@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T17:21:10.337Z",
+  "updated": "2026-12-16T18:20:48.479Z",
   "failed": [],
   "sections": [
     {
@@ -7,16 +7,16 @@
       "name": "US & World",
       "items": [
         {
-          "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-          "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-16T16:54:50.000Z"
-        },
-        {
-          "title": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
+          "title": "Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says",
           "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-16T16:46:13.000Z"
+          "published": "2026-12-16T18:08:21.000Z"
+        },
+        {
+          "title": "Florida couple charged after pet raccoon kills baby at nursery",
+          "link": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-16T17:46:06.000Z"
         },
         {
           "title": "What can a Democrat-controlled Congress do with Trump in the White House?",
@@ -34,7 +34,7 @@
           "title": "United Airlines taps former American exec Raja to run lucrative loyalty program",
           "link": "https://www.cnbc.com/2026/12/16/united-airlines-vasu-raja-mileageplus.html",
           "source": "CNBC",
-          "published": "2026-12-16T17:00:01.000Z"
+          "published": "2026-12-16T17:57:28.000Z"
         },
         {
           "title": "No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027",
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "OpenAI thinks AI agents need to get simpler",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+          "title": "Even Apple can’t make ‘health age’ a good idea",
+          "link": "https://www.theverge.com/column/1057587/optimizer-meta-apple-health-app",
           "source": "The Verge",
-          "published": "2026-12-16T16:33:19.000Z"
+          "published": "2026-12-16T18:00:00.000Z"
         },
         {
-          "title": "8BitDo’s new aluminum keyboard is a shiny tribute to the Nintendo GameCube",
-          "link": "https://www.theverge.com/tech/1056978/8bitdo-retro-68he-gaming-keyboard-magnetic-switch-machined-aluminum",
-          "source": "The Verge",
-          "published": "2026-12-16T16:00:00.000Z"
-        },
-        {
-          "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
-          "link": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+          "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+          "link": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
           "source": "Ars Technica",
-          "published": "2026-12-16T15:14:56.000Z"
+          "published": "2026-12-16T17:49:10.000Z"
+        },
+        {
+          "title": "Here are our favorite on-sale gifts that will arrive in time for Christmas",
+          "link": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+          "source": "The Verge",
+          "published": "2026-12-16T17:26:06.000Z"
         }
       ]
     }
