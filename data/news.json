@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T21:20:45.812Z",
+  "updated": "2026-12-16T22:20:46.273Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "'Morning Edition' hosts revisit their favorite interviews of 2026",
-          "link": "https://www.npr.org/2026/12/16/g-s1-159699/morning-edition-favorite-interviews-2026",
+          "title": "Latvian security guard jailed for spying for Russia",
+          "link": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-16T22:15:30.000Z"
+        },
+        {
+          "title": "Google says it will let schools turn off its AI features following a $1B settlement",
+          "link": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement",
           "source": "NPR",
-          "published": "2026-12-16T20:51:51.000Z"
+          "published": "2026-12-16T22:01:42.000Z"
         },
         {
-          "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-          "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+          "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
+          "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-16T20:46:34.000Z"
-        },
-        {
-          "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
-          "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-16T19:26:16.000Z"
+          "published": "2026-12-16T21:50:42.000Z"
         }
       ]
     },
@@ -30,6 +30,12 @@
       "key": "business",
       "name": "Business",
       "items": [
+        {
+          "title": "Micron’s earnings are expected to show major growth — but Wall Street is jittery",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=33741def-e023-4d84-8d4e-4ff2d82ab646&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-16T22:11:22.000Z"
+        },
         {
           "title": "S&P 500, Nasdaq close sharply higher as tech stocks bounce; Dow rises 200 points",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2e7a0087-2243-469b-9ae0-8808638a08a2&mod=mw_rss_bulletins",
@@ -41,12 +47,6 @@
           "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
           "source": "CNBC",
           "published": "2026-12-16T20:13:36.000Z"
-        },
-        {
-          "title": "Dow up, S&P 500 and Nasdaq rising sharply in final hour as tech stocks bounce",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c532ffdb-d747-4977-90c1-9de29c497a05&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-16T20:02:39.000Z"
         }
       ]
     },
