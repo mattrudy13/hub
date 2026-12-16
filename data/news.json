@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T11:20:55.603Z",
+  "updated": "2026-12-16T12:20:46.610Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-          "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+          "title": "'Agonising wait' for families of miners trapped in India's West Bengal",
+          "link": "https://www.bbc.co.uk/news/videos/ck7v2pg5jyq3o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-16T10:02:36.000Z"
+          "published": "2026-12-16T11:44:47.000Z"
+        },
+        {
+          "title": "US envoys Kushner and Witkoff attend Russia-Ukraine prisoner swap",
+          "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-16T11:36:02.000Z"
         },
         {
           "title": "'Screwed-up situation': Firm tied to Lutnick has secretive, Pentagon-funded customer",
           "link": "https://www.npr.org/2026/12/16/nx-s1-6050906/rare-earth-lutnick-commerce-mine",
           "source": "NPR",
           "published": "2026-12-16T10:00:00.000Z"
-        },
-        {
-          "title": "Morning news brief",
-          "link": "https://www.npr.org/2026/12/16/nx-s1-6075970/morning-news-brief",
-          "source": "NPR",
-          "published": "2026-12-16T09:03:06.000Z"
         }
       ]
     },
@@ -30,6 +30,12 @@
       "key": "business",
       "name": "Business",
       "items": [
+        {
+          "title": "Economic calendar: retail sales, manufacturing and housing data",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=03deb5f9-2da5-46ce-a039-dcbf73e05c07&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-16T12:08:47.000Z"
+        },
         {
           "title": "Nasdaq-100 forms a ‘death cross’ — the latest worrying sign for tech stocks",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=fba14b4c-66db-4a08-bc94-cecdfb4b1e2c&mod=mw_rss_bulletins",
@@ -41,12 +47,6 @@
           "link": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
           "source": "CNBC",
           "published": "2026-12-15T23:16:17.000Z"
-        },
-        {
-          "title": "Nvidia’s stock has officially shed half its value in less than 50 trading days",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a0e246ec-78dc-4455-a0a6-3f9a6c829848&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-15T22:22:09.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Sky blue is the future of LG’s RGB LED TVs",
-          "link": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
+          "title": "AI shopping is glitchy, messy, and maybe great for business",
+          "link": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
           "source": "The Verge",
-          "published": "2026-12-16T01:00:00.000Z"
+          "published": "2026-12-16T12:00:00.000Z"
+        },
+        {
+          "title": "Detroit can’t hide from Chinese cars forever",
+          "link": "https://www.theverge.com/transportation/1057014/congress-ban-chinese-cars-ev-protectionism-privacy",
+          "source": "The Verge",
+          "published": "2026-12-16T12:00:00.000Z"
         },
         {
           "title": "FDA approves unproven blood test for multiple cancers; experts wary",
           "link": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
           "source": "Ars Technica",
           "published": "2026-12-15T23:33:33.000Z"
-        },
-        {
-          "title": "Gemini’s computer use is now free on Mac",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-          "source": "The Verge",
-          "published": "2026-12-15T21:45:14.000Z"
         }
       ]
     }
