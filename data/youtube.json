@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T02:20:54.045Z",
+  "updated": "2026-12-16T03:20:58.127Z",
   "failed": [],
   "channels": [
     {
@@ -8,6 +8,20 @@
       "name": "Squeex VODs",
       "thumb": "https://yt3.ggpht.com/wKlKj0Xf1dGiQX6cdNQ4GYlTi_Mkkq-fT3s3Pqd2Qy_PKAKB2V6hROocAQHfLtXsI8puC_Aorg=s88-c-k-c0x00ffffff-no-rj",
       "videos": [
+        {
+          "id": "Q-8i0sdH5z0",
+          "title": "Driving truck to make a buck (this is gonna $uck)",
+          "published": "2026-12-16T02:59:28Z",
+          "thumb": "https://i.ytimg.com/vi/Q-8i0sdH5z0/mqdefault.jpg",
+          "seen": "2026-12-16T03:20:56.603Z"
+        },
+        {
+          "id": "cUkfLJ2gBR0",
+          "title": "Streaming in 2026 is insane (NymN's New Years Show Voting)",
+          "published": "2026-12-16T02:26:52Z",
+          "thumb": "https://i.ytimg.com/vi/cUkfLJ2gBR0/mqdefault.jpg",
+          "seen": "2026-12-16T03:20:56.603Z"
+        },
         {
           "id": "QP-yM280d60",
           "title": "We thought we were the best gamers of all time... we are cooked",
@@ -28,20 +42,6 @@
           "published": "2026-12-11T18:25:15Z",
           "thumb": "https://i.ytimg.com/vi/dNzF3A9dkdI/mqdefault.jpg",
           "seen": "2026-12-11T19:20:45.880Z"
-        },
-        {
-          "id": "6Fmfodg_U8s",
-          "title": "I took my Friends on a Big Walk! 😊",
-          "published": "2026-12-10T22:00:55Z",
-          "thumb": "https://i.ytimg.com/vi/6Fmfodg_U8s/mqdefault.jpg",
-          "seen": "2026-12-10T22:20:50.768Z"
-        },
-        {
-          "id": "sRh8A3G3RmQ",
-          "title": "My chat is obnoxiously good at Switch Sports",
-          "published": "2026-12-04T12:53:10Z",
-          "thumb": "https://i.ytimg.com/vi/sRh8A3G3RmQ/mqdefault.jpg",
-          "seen": "2026-12-04T13:20:47.105Z"
         }
       ]
     },

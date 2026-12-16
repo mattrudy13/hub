@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-16T02:20:50.754Z",
+  "updated": "2026-12-16T03:20:55.748Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "Trump closes G20 summit by defending relationship with Putin",
+          "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-16T02:34:59.000Z"
+        },
         {
           "title": "Supreme Court denies Washington teen's request to ban trans athletes in school sports",
           "link": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state",
@@ -17,12 +23,6 @@
           "link": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-16T01:44:27.000Z"
-        },
-        {
-          "title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
-          "link": "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-16T00:25:42.000Z"
         }
       ]
     },
