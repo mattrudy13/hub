@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T01:20:50.140Z",
+  "updated": "2026-12-16T21:20:51.148Z",
   "failed": [],
   "anchors": {
     "groceries": {
@@ -53,41 +53,41 @@
       "payThrough": "2021-Q1",
       "pay": 4458,
       "bills": {
-        "rent": 1410,
+        "rent": 1408,
         "groceries": 345,
         "electricity": 117,
         "insurance": 82,
         "gas": 99
       },
-      "total": 2054,
-      "share": 46.1
+      "total": 2052,
+      "share": 46
     },
     {
       "month": "2021-02",
       "payThrough": "2021-Q1",
       "pay": 4458,
       "bills": {
-        "rent": 1417,
+        "rent": 1416,
         "groceries": 347,
         "electricity": 117,
         "insurance": 84,
         "gas": 107
       },
-      "total": 2072,
-      "share": 46.5
+      "total": 2070,
+      "share": 46.4
     },
     {
       "month": "2021-03",
       "payThrough": "2021-Q1",
       "pay": 4458,
       "bills": {
-        "rent": 1429,
+        "rent": 1428,
         "groceries": 348,
         "electricity": 118,
         "insurance": 84,
         "gas": 120
       },
-      "total": 2100,
+      "total": 2098,
       "share": 47.1
     },
     {
@@ -95,13 +95,13 @@
       "payThrough": "2021-Q2",
       "pay": 4496,
       "bills": {
-        "rent": 1443,
+        "rent": 1441,
         "groceries": 349,
         "electricity": 118,
         "insurance": 85,
         "gas": 121
       },
-      "total": 2115,
+      "total": 2114,
       "share": 47
     },
     {
@@ -109,27 +109,27 @@
       "payThrough": "2021-Q2",
       "pay": 4496,
       "bills": {
-        "rent": 1473,
+        "rent": 1472,
         "groceries": 350,
         "electricity": 119,
         "insurance": 85,
         "gas": 127
       },
-      "total": 2153,
-      "share": 47.9
+      "total": 2151,
+      "share": 47.8
     },
     {
       "month": "2021-06",
       "payThrough": "2021-Q2",
       "pay": 4496,
       "bills": {
-        "rent": 1512,
+        "rent": 1510,
         "groceries": 353,
         "electricity": 121,
         "insurance": 85,
         "gas": 129
       },
-      "total": 2201,
+      "total": 2199,
       "share": 48.9
     },
     {
@@ -137,55 +137,55 @@
       "payThrough": "2021-Q3",
       "pay": 4549,
       "bills": {
-        "rent": 1547,
+        "rent": 1545,
         "groceries": 355,
         "electricity": 123,
         "insurance": 85,
         "gas": 131
       },
-      "total": 2241,
-      "share": 49.3
+      "total": 2239,
+      "share": 49.2
     },
     {
       "month": "2021-08",
       "payThrough": "2021-Q3",
       "pay": 4549,
       "bills": {
-        "rent": 1582,
+        "rent": 1580,
         "groceries": 355,
         "electricity": 124,
         "insurance": 84,
         "gas": 132
       },
-      "total": 2278,
-      "share": 50.1
+      "total": 2275,
+      "share": 50
     },
     {
       "month": "2021-09",
       "payThrough": "2021-Q3",
       "pay": 4549,
       "bills": {
-        "rent": 1598,
+        "rent": 1595,
         "groceries": 359,
         "electricity": 125,
         "insurance": 84,
         "gas": 134
       },
-      "total": 2301,
-      "share": 50.6
+      "total": 2298,
+      "share": 50.5
     },
     {
       "month": "2021-10",
       "payThrough": "2021-Q4",
       "pay": 4600,
       "bills": {
-        "rent": 1620,
+        "rent": 1618,
         "groceries": 364,
         "electricity": 125,
         "insurance": 84,
         "gas": 140
       },
-      "total": 2333,
+      "total": 2331,
       "share": 50.7
     },
     {
@@ -193,13 +193,13 @@
       "payThrough": "2021-Q4",
       "pay": 4600,
       "bills": {
-        "rent": 1624,
+        "rent": 1622,
         "groceries": 364,
         "electricity": 124,
         "insurance": 85,
         "gas": 145
       },
-      "total": 2342,
+      "total": 2340,
       "share": 50.9
     },
     {
@@ -207,13 +207,13 @@
       "payThrough": "2021-Q4",
       "pay": 4600,
       "bills": {
-        "rent": 1626,
+        "rent": 1624,
         "groceries": 365,
         "electricity": 124,
         "insurance": 85,
         "gas": 141
       },
-      "total": 2341,
+      "total": 2339,
       "share": 50.9
     },
     {
@@ -221,69 +221,69 @@
       "payThrough": "2022-Q1",
       "pay": 4674,
       "bills": {
-        "rent": 1616,
+        "rent": 1615,
         "groceries": 370,
         "electricity": 127,
         "insurance": 86,
         "gas": 141
       },
-      "total": 2339,
-      "share": 50.1
+      "total": 2338,
+      "share": 50
     },
     {
       "month": "2022-02",
       "payThrough": "2022-Q1",
       "pay": 4674,
       "bills": {
-        "rent": 1618,
+        "rent": 1615,
         "groceries": 375,
         "electricity": 128,
         "insurance": 87,
         "gas": 152
       },
-      "total": 2359,
-      "share": 50.5
+      "total": 2357,
+      "share": 50.4
     },
     {
       "month": "2022-03",
       "payThrough": "2022-Q1",
       "pay": 4674,
       "bills": {
-        "rent": 1621,
+        "rent": 1619,
         "groceries": 381,
         "electricity": 128,
         "insurance": 88,
         "gas": 183
       },
-      "total": 2400,
-      "share": 51.4
+      "total": 2398,
+      "share": 51.3
     },
     {
       "month": "2022-04",
       "payThrough": "2022-Q2",
       "pay": 4715,
       "bills": {
-        "rent": 1644,
+        "rent": 1642,
         "groceries": 386,
         "electricity": 130,
         "insurance": 88,
         "gas": 175
       },
-      "total": 2423,
-      "share": 51.4
+      "total": 2421,
+      "share": 51.3
     },
     {
       "month": "2022-05",
       "payThrough": "2022-Q2",
       "pay": 4715,
       "bills": {
-        "rent": 1670,
+        "rent": 1668,
         "groceries": 390,
         "electricity": 133,
         "insurance": 89,
         "gas": 189
       },
-      "total": 2471,
+      "total": 2469,
       "share": 52.4
     },
     {
@@ -291,41 +291,41 @@
       "payThrough": "2022-Q2",
       "pay": 4715,
       "bills": {
-        "rent": 1698,
+        "rent": 1697,
         "groceries": 395,
         "electricity": 139,
         "insurance": 90,
         "gas": 207
       },
-      "total": 2530,
-      "share": 53.7
+      "total": 2528,
+      "share": 53.6
     },
     {
       "month": "2022-07",
       "payThrough": "2022-Q3",
       "pay": 4827,
       "bills": {
-        "rent": 1711,
+        "rent": 1710,
         "groceries": 401,
         "electricity": 145,
         "insurance": 91,
         "gas": 189
       },
-      "total": 2538,
-      "share": 52.6
+      "total": 2536,
+      "share": 52.5
     },
     {
       "month": "2022-08",
       "payThrough": "2022-Q3",
       "pay": 4827,
       "bills": {
-        "rent": 1718,
+        "rent": 1716,
         "groceries": 403,
         "electricity": 146,
         "insurance": 92,
         "gas": 163
       },
-      "total": 2521,
+      "total": 2520,
       "share": 52.2
     },
     {
@@ -333,13 +333,13 @@
       "payThrough": "2022-Q3",
       "pay": 4827,
       "bills": {
-        "rent": 1725,
+        "rent": 1723,
         "groceries": 407,
         "electricity": 146,
         "insurance": 93,
         "gas": 150
       },
-      "total": 2521,
+      "total": 2519,
       "share": 52.2
     },
     {
@@ -347,13 +347,13 @@
       "payThrough": "2022-Q4",
       "pay": 4820,
       "bills": {
-        "rent": 1732,
+        "rent": 1730,
         "groceries": 410,
         "electricity": 145,
         "insurance": 95,
         "gas": 148
       },
-      "total": 2530,
+      "total": 2528,
       "share": 52.5
     },
     {
@@ -361,27 +361,27 @@
       "payThrough": "2022-Q4",
       "pay": 4820,
       "bills": {
-        "rent": 1722,
+        "rent": 1720,
         "groceries": 410,
         "electricity": 143,
         "insurance": 96,
         "gas": 149
       },
-      "total": 2519,
-      "share": 52.3
+      "total": 2517,
+      "share": 52.2
     },
     {
       "month": "2022-12",
       "payThrough": "2022-Q4",
       "pay": 4820,
       "bills": {
-        "rent": 1714,
+        "rent": 1712,
         "groceries": 411,
         "electricity": 144,
         "insurance": 97,
         "gas": 133
       },
-      "total": 2499,
+      "total": 2497,
       "share": 51.8
     },
     {
@@ -389,13 +389,13 @@
       "payThrough": "2023-Q1",
       "pay": 4931,
       "bills": {
-        "rent": 1707,
+        "rent": 1705,
         "groceries": 414,
         "electricity": 144,
         "insurance": 98,
         "gas": 144
       },
-      "total": 2507,
+      "total": 2505,
       "share": 50.8
     },
     {
@@ -403,41 +403,41 @@
       "payThrough": "2023-Q1",
       "pay": 4931,
       "bills": {
-        "rent": 1718,
+        "rent": 1716,
         "groceries": 415,
         "electricity": 145,
         "insurance": 100,
         "gas": 145
       },
-      "total": 2523,
-      "share": 51.2
+      "total": 2521,
+      "share": 51.1
     },
     {
       "month": "2023-03",
       "payThrough": "2023-Q1",
       "pay": 4931,
       "bills": {
-        "rent": 1726,
+        "rent": 1724,
         "groceries": 414,
         "electricity": 142,
         "insurance": 101,
         "gas": 145
       },
-      "total": 2528,
-      "share": 51.3
+      "total": 2525,
+      "share": 51.2
     },
     {
       "month": "2023-04",
       "payThrough": "2023-Q2",
       "pay": 4951,
       "bills": {
-        "rent": 1743,
+        "rent": 1741,
         "groceries": 416,
         "electricity": 141,
         "insurance": 102,
         "gas": 155
       },
-      "total": 2557,
+      "total": 2554,
       "share": 51.6
     },
     {
@@ -445,41 +445,41 @@
       "payThrough": "2023-Q2",
       "pay": 4951,
       "bills": {
-        "rent": 1753,
+        "rent": 1751,
         "groceries": 416,
         "electricity": 140,
         "insurance": 104,
         "gas": 149
       },
-      "total": 2562,
-      "share": 51.8
+      "total": 2560,
+      "share": 51.7
     },
     {
       "month": "2023-06",
       "payThrough": "2023-Q2",
       "pay": 4951,
       "bills": {
-        "rent": 1764,
+        "rent": 1762,
         "groceries": 414,
         "electricity": 146,
         "insurance": 105,
         "gas": 148
       },
-      "total": 2578,
-      "share": 52.1
+      "total": 2576,
+      "share": 52
     },
     {
       "month": "2023-07",
       "payThrough": "2023-Q3",
       "pay": 4971,
       "bills": {
-        "rent": 1767,
+        "rent": 1765,
         "groceries": 416,
         "electricity": 145,
         "insurance": 107,
         "gas": 151
       },
-      "total": 2586,
+      "total": 2584,
       "share": 52
     },
     {
@@ -487,27 +487,27 @@
       "payThrough": "2023-Q3",
       "pay": 4971,
       "bills": {
-        "rent": 1783,
+        "rent": 1781,
         "groceries": 417,
         "electricity": 146,
         "insurance": 109,
         "gas": 163
       },
-      "total": 2618,
-      "share": 52.7
+      "total": 2616,
+      "share": 52.6
     },
     {
       "month": "2023-09",
       "payThrough": "2023-Q3",
       "pay": 4971,
       "bills": {
-        "rent": 1789,
+        "rent": 1786,
         "groceries": 417,
         "electricity": 148,
         "insurance": 111,
         "gas": 158
       },
-      "total": 2622,
+      "total": 2619,
       "share": 52.7
     },
     {
@@ -515,55 +515,55 @@
       "payThrough": "2023-Q4",
       "pay": 5043,
       "bills": {
-        "rent": 1798,
+        "rent": 1794,
         "groceries": 419,
         "electricity": 146,
         "insurance": 113,
         "gas": 145
       },
-      "total": 2621,
-      "share": 52
+      "total": 2617,
+      "share": 51.9
     },
     {
       "month": "2023-11",
       "payThrough": "2023-Q4",
       "pay": 5043,
       "bills": {
-        "rent": 1786,
+        "rent": 1783,
         "groceries": 417,
         "electricity": 144,
         "insurance": 115,
-        "gas": 134
-      },
-      "total": 2597,
-      "share": 51.5
-    },
-    {
-      "month": "2023-12",
-      "payThrough": "2023-Q4",
-      "pay": 5043,
-      "bills": {
-        "rent": 1779,
-        "groceries": 417,
-        "electricity": 147,
-        "insurance": 116,
         "gas": 134
       },
       "total": 2593,
       "share": 51.4
     },
     {
+      "month": "2023-12",
+      "payThrough": "2023-Q4",
+      "pay": 5043,
+      "bills": {
+        "rent": 1776,
+        "groceries": 417,
+        "electricity": 147,
+        "insurance": 116,
+        "gas": 134
+      },
+      "total": 2590,
+      "share": 51.3
+    },
+    {
       "month": "2024-01",
       "payThrough": "2024-Q1",
       "pay": 5098,
       "bills": {
-        "rent": 1763,
+        "rent": 1761,
         "groceries": 417,
         "electricity": 148,
         "insurance": 118,
         "gas": 133
       },
-      "total": 2580,
+      "total": 2578,
       "share": 50.6
     },
     {
@@ -571,27 +571,27 @@
       "payThrough": "2024-Q1",
       "pay": 5098,
       "bills": {
-        "rent": 1765,
+        "rent": 1762,
         "groceries": 420,
         "electricity": 148,
         "insurance": 120,
         "gas": 140
       },
-      "total": 2593,
-      "share": 50.9
+      "total": 2590,
+      "share": 50.8
     },
     {
       "month": "2024-03",
       "payThrough": "2024-Q1",
       "pay": 5098,
       "bills": {
-        "rent": 1773,
+        "rent": 1771,
         "groceries": 420,
         "electricity": 148,
         "insurance": 123,
         "gas": 148
       },
-      "total": 2612,
+      "total": 2610,
       "share": 51.2
     },
     {
@@ -599,13 +599,13 @@
       "payThrough": "2024-Q2",
       "pay": 5153,
       "bills": {
-        "rent": 1794,
+        "rent": 1792,
         "groceries": 420,
         "electricity": 147,
         "insurance": 125,
         "gas": 153
       },
-      "total": 2639,
+      "total": 2636,
       "share": 51.2
     },
     {
@@ -613,13 +613,13 @@
       "payThrough": "2024-Q2",
       "pay": 5153,
       "bills": {
-        "rent": 1812,
+        "rent": 1810,
         "groceries": 420,
         "electricity": 146,
         "insurance": 125,
         "gas": 153
       },
-      "total": 2656,
+      "total": 2653,
       "share": 51.5
     },
     {
@@ -627,13 +627,13 @@
       "payThrough": "2024-Q2",
       "pay": 5153,
       "bills": {
-        "rent": 1833,
+        "rent": 1830,
         "groceries": 420,
         "electricity": 151,
         "insurance": 126,
         "gas": 147
       },
-      "total": 2677,
+      "total": 2674,
       "share": 51.9
     },
     {
@@ -641,27 +641,27 @@
       "payThrough": "2024-Q3",
       "pay": 5203,
       "bills": {
-        "rent": 1854,
+        "rent": 1851,
         "groceries": 422,
         "electricity": 151,
         "insurance": 127,
         "gas": 150
       },
-      "total": 2703,
-      "share": 52
+      "total": 2701,
+      "share": 51.9
     },
     {
       "month": "2024-08",
       "payThrough": "2024-Q3",
       "pay": 5203,
       "bills": {
-        "rent": 1870,
+        "rent": 1867,
         "groceries": 421,
         "electricity": 149,
         "insurance": 127,
         "gas": 145
       },
-      "total": 2713,
+      "total": 2709,
       "share": 52.1
     },
     {
@@ -669,27 +669,27 @@
       "payThrough": "2024-Q3",
       "pay": 5203,
       "bills": {
-        "rent": 1878,
+        "rent": 1875,
         "groceries": 423,
         "electricity": 151,
         "insurance": 129,
         "gas": 136
       },
-      "total": 2716,
-      "share": 52.2
+      "total": 2713,
+      "share": 52.1
     },
     {
       "month": "2024-10",
       "payThrough": "2024-Q4",
       "pay": 5228,
       "bills": {
-        "rent": 1873,
+        "rent": 1870,
         "groceries": 424,
         "electricity": 150,
         "insurance": 129,
         "gas": 132
       },
-      "total": 2709,
+      "total": 2706,
       "share": 51.8
     },
     {
@@ -697,13 +697,13 @@
       "payThrough": "2024-Q4",
       "pay": 5228,
       "bills": {
-        "rent": 1858,
+        "rent": 1856,
         "groceries": 423,
         "electricity": 148,
         "insurance": 129,
         "gas": 132
       },
-      "total": 2690,
+      "total": 2687,
       "share": 51.4
     },
     {
@@ -711,27 +711,27 @@
       "payThrough": "2024-Q4",
       "pay": 5228,
       "bills": {
-        "rent": 1853,
+        "rent": 1850,
         "groceries": 424,
         "electricity": 148,
         "insurance": 129,
         "gas": 131
       },
-      "total": 2685,
-      "share": 51.4
+      "total": 2682,
+      "share": 51.3
     },
     {
       "month": "2025-01",
       "payThrough": "2025-Q1",
       "pay": 5260,
       "bills": {
-        "rent": 1842,
+        "rent": 1838,
         "groceries": 426,
         "electricity": 150,
         "insurance": 132,
         "gas": 133
       },
-      "total": 2684,
+      "total": 2680,
       "share": 51
     },
     {
@@ -739,13 +739,13 @@
       "payThrough": "2025-Q1",
       "pay": 5260,
       "bills": {
-        "rent": 1857,
+        "rent": 1853,
         "groceries": 427,
         "electricity": 150,
         "insurance": 134,
         "gas": 132
       },
-      "total": 2700,
+      "total": 2697,
       "share": 51.3
     },
     {
@@ -753,27 +753,27 @@
       "payThrough": "2025-Q1",
       "pay": 5260,
       "bills": {
-        "rent": 1864,
+        "rent": 1861,
         "groceries": 428,
         "electricity": 153,
         "insurance": 133,
         "gas": 130
       },
-      "total": 2708,
-      "share": 51.5
+      "total": 2705,
+      "share": 51.4
     },
     {
       "month": "2025-04",
       "payThrough": "2025-Q2",
       "pay": 5300,
       "bills": {
-        "rent": 1882,
+        "rent": 1880,
         "groceries": 428,
         "electricity": 154,
         "insurance": 133,
         "gas": 133
       },
-      "total": 2731,
+      "total": 2728,
       "share": 51.5
     },
     {
@@ -781,13 +781,13 @@
       "payThrough": "2025-Q2",
       "pay": 5300,
       "bills": {
-        "rent": 1893,
+        "rent": 1890,
         "groceries": 429,
         "electricity": 155,
         "insurance": 133,
         "gas": 131
       },
-      "total": 2741,
+      "total": 2738,
       "share": 51.7
     },
     {
@@ -795,50 +795,36 @@
       "payThrough": "2025-Q2",
       "pay": 5300,
       "bills": {
-        "rent": 1914,
+        "rent": 1911,
         "groceries": 429,
         "electricity": 159,
         "insurance": 133,
         "gas": 131
       },
-      "total": 2767,
-      "share": 52.2
+      "total": 2764,
+      "share": 52.1
     },
     {
       "month": "2025-07",
       "payThrough": "2025-Q3",
       "pay": 5348,
       "bills": {
-        "rent": 1938,
+        "rent": 1934,
         "groceries": 430,
         "electricity": 159,
         "insurance": 134,
         "gas": 131
       },
-      "total": 2792,
-      "share": 52.2
+      "total": 2788,
+      "share": 52.1
     },
     {
       "month": "2025-08",
       "payThrough": "2025-Q3",
       "pay": 5348,
       "bills": {
-        "rent": 1942,
+        "rent": 1939,
         "groceries": 431,
-        "electricity": 159,
-        "insurance": 133,
-        "gas": 131
-      },
-      "total": 2796,
-      "share": 52.3
-    },
-    {
-      "month": "2025-09",
-      "payThrough": "2025-Q3",
-      "pay": 5348,
-      "bills": {
-        "rent": 1937,
-        "groceries": 434,
         "electricity": 159,
         "insurance": 133,
         "gas": 131
@@ -847,17 +833,31 @@
       "share": 52.2
     },
     {
+      "month": "2025-09",
+      "payThrough": "2025-Q3",
+      "pay": 5348,
+      "bills": {
+        "rent": 1934,
+        "groceries": 434,
+        "electricity": 159,
+        "insurance": 133,
+        "gas": 131
+      },
+      "total": 2790,
+      "share": 52.2
+    },
+    {
       "month": "2025-10",
       "payThrough": "2025-Q4",
       "pay": 5393,
       "bills": {
-        "rent": 1927,
+        "rent": 1924,
         "groceries": 434,
         "electricity": 159,
         "insurance": 133,
         "gas": 128
       },
-      "total": 2779,
+      "total": 2776,
       "share": 51.5
     },
     {
@@ -865,83 +865,83 @@
       "payThrough": "2025-Q4",
       "pay": 5393,
       "bills": {
-        "rent": 1928,
+        "rent": 1924,
         "groceries": 432,
         "electricity": 156,
         "insurance": 133,
         "gas": 128
       },
-      "total": 2775,
-      "share": 51.5
+      "total": 2772,
+      "share": 51.4
     },
     {
       "month": "2025-12",
       "payThrough": "2025-Q4",
       "pay": 5393,
       "bills": {
-        "rent": 1936,
+        "rent": 1930,
         "groceries": 435,
         "electricity": 156,
         "insurance": 133,
         "gas": 123
       },
-      "total": 2784,
-      "share": 51.6
+      "total": 2777,
+      "share": 51.5
     },
     {
       "month": "2026-01",
       "payThrough": "2026-Q1",
       "pay": 5463,
       "bills": {
-        "rent": 1941,
+        "rent": 1934,
         "groceries": 435,
         "electricity": 159,
         "insurance": 133,
         "gas": 121
       },
-      "total": 2789,
-      "share": 51.1
+      "total": 2782,
+      "share": 50.9
     },
     {
       "month": "2026-02",
       "payThrough": "2026-Q1",
       "pay": 5463,
       "bills": {
-        "rent": 1957,
+        "rent": 1949,
         "groceries": 436,
         "electricity": 156,
         "insurance": 134,
         "gas": 124
       },
-      "total": 2806,
-      "share": 51.4
+      "total": 2798,
+      "share": 51.2
     },
     {
       "month": "2026-03",
       "payThrough": "2026-Q1",
       "pay": 5463,
       "bills": {
-        "rent": 1967,
+        "rent": 1961,
         "groceries": 436,
         "electricity": 159,
         "insurance": 134,
         "gas": 155
       },
-      "total": 2851,
-      "share": 52.2
+      "total": 2845,
+      "share": 52.1
     },
     {
       "month": "2026-04",
       "payThrough": "2026-Q2",
       "pay": 5523,
       "bills": {
-        "rent": 1992,
+        "rent": 1987,
         "groceries": 438,
         "electricity": 159,
         "insurance": 133,
         "gas": 174
       },
-      "total": 2896,
+      "total": 2891,
       "share": 52.4
     },
     {
@@ -949,13 +949,13 @@
       "payThrough": "2026-Q2",
       "pay": 5523,
       "bills": {
-        "rent": 2003,
+        "rent": 1999,
         "groceries": 438,
         "electricity": 160,
         "insurance": 131,
         "gas": 186
       },
-      "total": 2918,
+      "total": 2914,
       "share": 52.8
     },
     {
@@ -963,27 +963,27 @@
       "payThrough": "2026-Q2",
       "pay": 5523,
       "bills": {
-        "rent": 2018,
+        "rent": 2014,
         "groceries": 441,
         "electricity": 163,
         "insurance": 128,
         "gas": 167
       },
-      "total": 2917,
-      "share": 52.8
+      "total": 2913,
+      "share": 52.7
     },
     {
       "month": "2026-07",
       "payThrough": "2026-Q2",
       "pay": 5523,
       "bills": {
-        "rent": 2027,
+        "rent": 2023,
         "groceries": 440,
         "electricity": 162,
         "insurance": 128,
         "gas": 167
       },
-      "total": 2924,
+      "total": 2920,
       "share": 52.9
     },
     {
@@ -991,13 +991,13 @@
       "payThrough": "2026-Q2",
       "pay": 5523,
       "bills": {
-        "rent": 2042,
+        "rent": 2039,
         "groceries": 439,
         "electricity": 163,
         "insurance": 126,
         "gas": 170
       },
-      "total": 2940,
+      "total": 2937,
       "share": 53.2
     },
     {
@@ -1005,13 +1005,13 @@
       "payThrough": "2026-Q2",
       "pay": 5523,
       "bills": {
-        "rent": 2067,
+        "rent": 2063,
         "groceries": 441,
         "electricity": 162,
         "insurance": 126,
         "gas": 183
       },
-      "total": 2978,
+      "total": 2974,
       "share": 53.9
     },
     {
@@ -1019,14 +1019,28 @@
       "payThrough": "2026-Q2",
       "pay": 5523,
       "bills": {
-        "rent": 2078,
+        "rent": 2074,
         "groceries": 441,
         "electricity": 161,
         "insurance": 127,
         "gas": 175
       },
-      "total": 2982,
-      "share": 54
+      "total": 2978,
+      "share": 53.9
+    },
+    {
+      "month": "2026-11",
+      "payThrough": "2026-Q2",
+      "pay": 5523,
+      "bills": {
+        "rent": 2077,
+        "groceries": 442,
+        "electricity": 160,
+        "insurance": 128,
+        "gas": 155
+      },
+      "total": 2962,
+      "share": 53.6
     }
   ]
 }

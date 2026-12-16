@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T20:20:45.811Z",
+  "updated": "2026-12-16T21:20:45.812Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
+          "title": "'Morning Edition' hosts revisit their favorite interviews of 2026",
+          "link": "https://www.npr.org/2026/12/16/g-s1-159699/morning-edition-favorite-interviews-2026",
+          "source": "NPR",
+          "published": "2026-12-16T20:51:51.000Z"
+        },
+        {
+          "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+          "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-16T20:46:34.000Z"
+        },
+        {
           "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
           "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-16T19:26:16.000Z"
-        },
-        {
-          "title": "Three UN peacekeepers killed by Israeli artillery in southern Syria, Nepal says",
-          "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-16T19:24:43.000Z"
-        },
-        {
-          "title": "A blue 5-gallon bucket went viral over the weekend. Yep, a bucket",
-          "link": "https://www.npr.org/2026/12/16/nx-s1-6079958/bucket-viral-bluesky-multipail",
-          "source": "NPR",
-          "published": "2026-12-16T18:37:36.000Z"
         }
       ]
     },
@@ -30,6 +30,12 @@
       "key": "business",
       "name": "Business",
       "items": [
+        {
+          "title": "S&P 500, Nasdaq close sharply higher as tech stocks bounce; Dow rises 200 points",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2e7a0087-2243-469b-9ae0-8808638a08a2&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-16T21:02:38.000Z"
+        },
         {
           "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
           "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
@@ -41,12 +47,6 @@
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c532ffdb-d747-4977-90c1-9de29c497a05&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-16T20:02:39.000Z"
-        },
-        {
-          "title": "Universal is bringing a Sphere venue to its Orlando Epic Universe park",
-          "link": "https://www.cnbc.com/2026/12/16/universal-sphere-orlando-epic.html",
-          "source": "CNBC",
-          "published": "2026-12-16T19:02:28.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Alexa is coming to the Amazon Photos app",
-          "link": "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search",
+          "title": "This compact 45W power bank with two built-in cables is down to $30",
+          "link": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
           "source": "The Verge",
-          "published": "2026-12-16T20:06:29.000Z"
+          "published": "2026-12-16T20:30:00.000Z"
+        },
+        {
+          "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
+          "link": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
+          "source": "The Verge",
+          "published": "2026-12-16T20:21:56.000Z"
         },
         {
           "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
           "link": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
           "source": "Ars Technica",
           "published": "2026-12-16T19:46:55.000Z"
-        },
-        {
-          "title": "Avengers: Doomsday is the quintessential Marvel disappointment",
-          "link": "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review",
-          "source": "The Verge",
-          "published": "2026-12-16T19:45:40.000Z"
         }
       ]
     }
