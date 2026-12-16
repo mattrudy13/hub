@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T15:20:45.525Z",
+  "updated": "2026-12-16T16:20:47.636Z",
   "failed": [],
   "sections": [
     {
@@ -7,16 +7,16 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+          "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
           "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-16T15:06:04.000Z"
+          "published": "2026-12-16T16:13:29.000Z"
         },
         {
-          "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-          "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+          "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
+          "link": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-16T14:22:58.000Z"
+          "published": "2026-12-16T16:02:12.000Z"
         },
         {
           "title": "Greetings from India's Himalayan village dotted with 'ghost houses'",
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
-          "title": "Micron's stock jumps after Apple announces $8.5B U.S. memory-chip deal",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=82b5f123-4c30-4801-89d8-448fdba75221&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-16T14:52:40.000Z"
-        },
-        {
-          "title": "Dow opens lower; S&P 500 and Nasdaq rise on gains in tech, AI stocks",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=22911b51-9d26-4d86-b70e-e68fbf6eef85&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-16T14:31:01.000Z"
-        },
-        {
-          "title": "American Airlines hikes frequent flyer status requirements for the first time in years. Here's what's changing",
-          "link": "https://www.cnbc.com/2026/12/16/american-airlines-aadvantage-status-requirements.html",
+          "title": "Can the government, and billions of dollars, make flying safer and more efficient?",
+          "link": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
           "source": "CNBC",
-          "published": "2026-12-16T14:00:01.000Z"
+          "published": "2026-12-16T16:20:01.000Z"
+        },
+        {
+          "title": "Google built a powerful new AI — and you’re not allowed to use it",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5850f721-5d3d-4447-8bc1-194554229268&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-16T16:09:34.000Z"
+        },
+        {
+          "title": "No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027",
+          "link": "https://www.cnbc.com/2026/12/16/gm-ford-lose-us-share-as-cox-forecasts-slow-sales-growth-in-2027.html",
+          "source": "CNBC",
+          "published": "2026-12-16T16:05:33.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
+          "title": "8BitDo’s new aluminum keyboard is a shiny tribute to the Nintendo GameCube",
+          "link": "https://www.theverge.com/tech/1056978/8bitdo-retro-68he-gaming-keyboard-magnetic-switch-machined-aluminum",
+          "source": "The Verge",
+          "published": "2026-12-16T16:00:00.000Z"
+        },
+        {
+          "title": "Photoshop and Lightroom will let you disable generative AI",
+          "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+          "source": "The Verge",
+          "published": "2026-12-16T15:45:27.000Z"
+        },
+        {
           "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
           "link": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
           "source": "Ars Technica",
           "published": "2026-12-16T15:14:56.000Z"
-        },
-        {
-          "title": "The Legend of Zelda: Ocarina of Time remake is 10 percent off",
-          "link": "https://www.theverge.com/gadgets/1057419/ocarina-of-time-switch-2-marathon-gift-ideas-deal-sale",
-          "source": "The Verge",
-          "published": "2026-12-16T15:09:30.000Z"
-        },
-        {
-          "title": "Over $200 million of stolen Nvidia chips recovered from cargo heist",
-          "link": "https://www.theverge.com/tech/1057430/nvidia-chip-theft-california",
-          "source": "The Verge",
-          "published": "2026-12-16T14:59:53.000Z"
         }
       ]
     }
