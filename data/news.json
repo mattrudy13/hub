@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T13:20:56.899Z",
+  "updated": "2026-12-16T14:20:56.005Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-          "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+          "title": "Florida couple charged after pet raccoon kills baby at nursery",
+          "link": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-16T13:16:43.000Z"
+          "published": "2026-12-16T14:08:06.000Z"
         },
         {
-          "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
-          "link": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic",
+          "title": "Greetings from India's Himalayan village dotted with 'ghost houses'",
+          "link": "https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses",
           "source": "NPR",
-          "published": "2026-12-16T13:00:03.000Z"
+          "published": "2026-12-16T13:58:16.000Z"
         },
         {
-          "title": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
-          "link": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
-          "source": "NPR",
-          "published": "2026-12-16T12:21:39.000Z"
+          "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
+          "link": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-16T13:27:46.000Z"
         }
       ]
     },
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
+          "title": "American Airlines hikes frequent flyer status requirements for the first time in years. Here's what's changing",
+          "link": "https://www.cnbc.com/2026/12/16/american-airlines-aadvantage-status-requirements.html",
+          "source": "CNBC",
+          "published": "2026-12-16T14:00:01.000Z"
+        },
+        {
+          "title": "UnitedHealth restructures PBM as standalone unit, issues mixed 2027 outlook",
+          "link": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
+          "source": "CNBC",
+          "published": "2026-12-16T13:52:39.000Z"
+        },
+        {
           "title": "Economic calendar: retail sales, manufacturing and housing data",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=03deb5f9-2da5-46ce-a039-dcbf73e05c07&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-16T12:08:47.000Z"
-        },
-        {
-          "title": "Nasdaq-100 forms a ‘death cross’ — the latest worrying sign for tech stocks",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=fba14b4c-66db-4a08-bc94-cecdfb4b1e2c&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-15T23:54:13.000Z"
-        },
-        {
-          "title": "UnitedHealth issues mixed 2027 outlook as it works on turnaround",
-          "link": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
-          "source": "CNBC",
-          "published": "2026-12-15T23:16:17.000Z"
         }
       ]
     },
@@ -55,16 +55,16 @@
       "name": "Tech",
       "items": [
         {
-          "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+          "title": "Avride’s delivery robots are taking over Jersey City — your town could be next",
+          "link": "https://www.theverge.com/transportation/1056424/avride-jersey-city-delivery-robots-citywide-expansion",
           "source": "The Verge",
-          "published": "2026-12-16T13:13:06.000Z"
+          "published": "2026-12-16T14:00:00.000Z"
         },
         {
-          "title": "Siri AI makes the HomePod Mini 2 smarter but slower",
-          "link": "https://www.theverge.com/tech/1055833/homepod-mini-2-siri-ai-hands-on",
+          "title": "Playdate is getting a $30 price cut",
+          "link": "https://www.theverge.com/games/1057147/panic-playdate-price-cut",
           "source": "The Verge",
-          "published": "2026-12-16T13:00:00.000Z"
+          "published": "2026-12-16T14:00:00.000Z"
         },
         {
           "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
