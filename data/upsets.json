@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T01:20:46.501Z",
+  "updated": "2026-12-16T02:20:51.549Z",
   "minLine": 7,
   "days": [
     "2026-12-14",
@@ -26,6 +26,28 @@
         "abbr": "UTM",
         "rank": null,
         "score": 65
+      }
+    },
+    {
+      "league": "cbb",
+      "date": "2026-12-15",
+      "id": "401920909",
+      "line": 8.5,
+      "details": "DUQ -8.5",
+      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920909/delaware-duquesne",
+      "winner": {
+        "id": "48",
+        "name": "Delaware",
+        "abbr": "DEL",
+        "rank": null,
+        "score": 71
+      },
+      "loser": {
+        "id": "2184",
+        "name": "Duquesne",
+        "abbr": "DUQ",
+        "rank": null,
+        "score": 68
       }
     }
   ],
@@ -592,6 +614,26 @@
       "line": null
     },
     "cbb:401926121": {
+      "date": "2026-12-15",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401929622": {
+      "date": "2026-12-15",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401929043": {
+      "date": "2026-12-15",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401922057": {
+      "date": "2026-12-15",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401921290": {
       "date": "2026-12-15",
       "fav": null,
       "line": null

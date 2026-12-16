@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T01:20:46.060Z",
+  "updated": "2026-12-16T02:20:50.754Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
+          "title": "Supreme Court denies Washington teen's request to ban trans athletes in school sports",
+          "link": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state",
+          "source": "NPR",
+          "published": "2026-12-16T02:03:40.000Z"
+        },
+        {
+          "title": "G20 exposes rifts between Trump and allies on Russia",
+          "link": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-16T01:44:27.000Z"
+        },
+        {
           "title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
           "link": "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-16T00:25:42.000Z"
-        },
-        {
-          "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
-          "link": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-16T00:23:55.000Z"
-        },
-        {
-          "title": "BBC lawyers to question Trump under oath next month in defamation case",
-          "link": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
-          "source": "NPR",
-          "published": "2026-12-15T22:37:17.000Z"
         }
       ]
     },
