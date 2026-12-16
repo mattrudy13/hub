@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T14:20:56.005Z",
+  "updated": "2026-12-16T15:20:45.525Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Florida couple charged after pet raccoon kills baby at nursery",
-          "link": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
+          "title": "Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+          "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-16T14:08:06.000Z"
+          "published": "2026-12-16T15:06:04.000Z"
+        },
+        {
+          "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+          "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-16T14:22:58.000Z"
         },
         {
           "title": "Greetings from India's Himalayan village dotted with 'ghost houses'",
           "link": "https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses",
           "source": "NPR",
           "published": "2026-12-16T13:58:16.000Z"
-        },
-        {
-          "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
-          "link": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-16T13:27:46.000Z"
         }
       ]
     },
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
+          "title": "Micron's stock jumps after Apple announces $8.5B U.S. memory-chip deal",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=82b5f123-4c30-4801-89d8-448fdba75221&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-16T14:52:40.000Z"
+        },
+        {
+          "title": "Dow opens lower; S&P 500 and Nasdaq rise on gains in tech, AI stocks",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=22911b51-9d26-4d86-b70e-e68fbf6eef85&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-16T14:31:01.000Z"
+        },
+        {
           "title": "American Airlines hikes frequent flyer status requirements for the first time in years. Here's what's changing",
           "link": "https://www.cnbc.com/2026/12/16/american-airlines-aadvantage-status-requirements.html",
           "source": "CNBC",
           "published": "2026-12-16T14:00:01.000Z"
-        },
-        {
-          "title": "UnitedHealth restructures PBM as standalone unit, issues mixed 2027 outlook",
-          "link": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
-          "source": "CNBC",
-          "published": "2026-12-16T13:52:39.000Z"
-        },
-        {
-          "title": "Economic calendar: retail sales, manufacturing and housing data",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=03deb5f9-2da5-46ce-a039-dcbf73e05c07&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-16T12:08:47.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Avride’s delivery robots are taking over Jersey City — your town could be next",
-          "link": "https://www.theverge.com/transportation/1056424/avride-jersey-city-delivery-robots-citywide-expansion",
-          "source": "The Verge",
-          "published": "2026-12-16T14:00:00.000Z"
-        },
-        {
-          "title": "Playdate is getting a $30 price cut",
-          "link": "https://www.theverge.com/games/1057147/panic-playdate-price-cut",
-          "source": "The Verge",
-          "published": "2026-12-16T14:00:00.000Z"
-        },
-        {
-          "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
-          "link": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+          "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+          "link": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
           "source": "Ars Technica",
-          "published": "2026-12-16T12:15:53.000Z"
+          "published": "2026-12-16T15:14:56.000Z"
+        },
+        {
+          "title": "The Legend of Zelda: Ocarina of Time remake is 10 percent off",
+          "link": "https://www.theverge.com/gadgets/1057419/ocarina-of-time-switch-2-marathon-gift-ideas-deal-sale",
+          "source": "The Verge",
+          "published": "2026-12-16T15:09:30.000Z"
+        },
+        {
+          "title": "Over $200 million of stolen Nvidia chips recovered from cargo heist",
+          "link": "https://www.theverge.com/tech/1057430/nvidia-chip-theft-california",
+          "source": "The Verge",
+          "published": "2026-12-16T14:59:53.000Z"
         }
       ]
     }
