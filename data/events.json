@@ -1,37 +1,9 @@
 {
-  "updated": "2026-12-15T23:20:56.158Z",
-  "from": "2026-12-15T23:20:55Z",
-  "to": "2026-12-29T23:20:55Z",
+  "updated": "2026-12-16T00:20:49.494Z",
+  "from": "2026-12-16T00:20:48Z",
+  "to": "2026-12-30T00:20:48Z",
   "radiusMiles": 25,
   "events": [
-    {
-      "id": "Z7r9jZ1AA7-1a",
-      "name": "Old Dominion Monarchs Womens Basketball vs. Virginia Union Panthers Womens Basketball",
-      "date": "2026-12-15",
-      "time": "18:30",
-      "status": "onsale",
-      "kind": "Sports",
-      "genre": "Miscellaneous",
-      "venue": "Chartway Arena at Ted Constant Convocation Center",
-      "city": "Norfolk",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7-1a",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/c/093/c74cfd95-af21-4e64-9f85-47677b951093_105651_RETINA_PORTRAIT_16_9.jpg"
-    },
-    {
-      "id": "vvG17Z_2wtjPCb",
-      "name": "The Nutcracker: Symphony Of Lights",
-      "date": "2026-12-15",
-      "time": "19:00",
-      "status": "onsale",
-      "kind": "Arts",
-      "genre": "Dance",
-      "venue": "Attucks Theatre",
-      "city": "Norfolk",
-      "url": "https://www.ticketmaster.com/the-nutcracker-symphony-of-lights-norfolk-virginia-12-15-2026/event/010064FCA9725398",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/a/d68/5db5128e-deed-4f6e-83af-999673807d68_RETINA_PORTRAIT_16_9.jpg"
-    },
     {
       "id": "vv177Z_oGkTdGxtx",
       "name": "Vienna Boys' Choir",
