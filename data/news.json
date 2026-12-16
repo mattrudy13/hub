@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T05:20:47.190Z",
+  "updated": "2026-12-16T11:20:55.603Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Doomsday for Doomsday: Critics pan Marvel's Avengers reunion",
-          "link": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-16T04:54:22.000Z"
-        },
-        {
           "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
           "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-16T04:49:00.000Z"
+          "published": "2026-12-16T10:02:36.000Z"
         },
         {
-          "title": "Supreme Court denies Washington teen's request to ban trans athletes in school sports",
-          "link": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state",
+          "title": "'Screwed-up situation': Firm tied to Lutnick has secretive, Pentagon-funded customer",
+          "link": "https://www.npr.org/2026/12/16/nx-s1-6050906/rare-earth-lutnick-commerce-mine",
           "source": "NPR",
-          "published": "2026-12-16T02:03:40.000Z"
+          "published": "2026-12-16T10:00:00.000Z"
+        },
+        {
+          "title": "Morning news brief",
+          "link": "https://www.npr.org/2026/12/16/nx-s1-6075970/morning-news-brief",
+          "source": "NPR",
+          "published": "2026-12-16T09:03:06.000Z"
         }
       ]
     },
