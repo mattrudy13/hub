@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T12:20:46.610Z",
+  "updated": "2026-12-16T13:20:56.899Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "'Agonising wait' for families of miners trapped in India's West Bengal",
-          "link": "https://www.bbc.co.uk/news/videos/ck7v2pg5jyq3o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-16T11:44:47.000Z"
-        },
-        {
-          "title": "US envoys Kushner and Witkoff attend Russia-Ukraine prisoner swap",
+          "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
           "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-16T11:36:02.000Z"
+          "published": "2026-12-16T13:16:43.000Z"
         },
         {
-          "title": "'Screwed-up situation': Firm tied to Lutnick has secretive, Pentagon-funded customer",
-          "link": "https://www.npr.org/2026/12/16/nx-s1-6050906/rare-earth-lutnick-commerce-mine",
+          "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
+          "link": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic",
           "source": "NPR",
-          "published": "2026-12-16T10:00:00.000Z"
+          "published": "2026-12-16T13:00:03.000Z"
+        },
+        {
+          "title": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
+          "link": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
+          "source": "NPR",
+          "published": "2026-12-16T12:21:39.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "AI shopping is glitchy, messy, and maybe great for business",
-          "link": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+          "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
           "source": "The Verge",
-          "published": "2026-12-16T12:00:00.000Z"
+          "published": "2026-12-16T13:13:06.000Z"
         },
         {
-          "title": "Detroit can’t hide from Chinese cars forever",
-          "link": "https://www.theverge.com/transportation/1057014/congress-ban-chinese-cars-ev-protectionism-privacy",
+          "title": "Siri AI makes the HomePod Mini 2 smarter but slower",
+          "link": "https://www.theverge.com/tech/1055833/homepod-mini-2-siri-ai-hands-on",
           "source": "The Verge",
-          "published": "2026-12-16T12:00:00.000Z"
+          "published": "2026-12-16T13:00:00.000Z"
         },
         {
-          "title": "FDA approves unproven blood test for multiple cancers; experts wary",
-          "link": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
+          "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+          "link": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
           "source": "Ars Technica",
-          "published": "2026-12-15T23:33:33.000Z"
+          "published": "2026-12-16T12:15:53.000Z"
         }
       ]
     }
