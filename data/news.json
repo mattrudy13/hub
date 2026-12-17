@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T20:20:45.937Z",
+  "updated": "2026-12-17T21:20:45.986Z",
   "failed": [],
   "sections": [
     {
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
-          "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
-          "link": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
+          "title": "Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise",
+          "link": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html",
           "source": "CNBC",
-          "published": "2026-12-17T19:58:18.000Z"
+          "published": "2026-12-17T21:13:23.000Z"
         },
         {
-          "title": "Cybersecurity stocks could see a huge year in 2027. These 3 are favored picks.",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=fd69980e-4584-48f7-9e8c-179d8fef2d56&mod=mw_rss_bulletins",
+          "title": "Micron earnings are out. Here’s what investors need to know.",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=690f2f16-7222-49c0-bf50-3f7e169d058c&mod=mw_rss_bulletins",
           "source": "MarketWatch",
-          "published": "2026-12-17T19:50:14.000Z"
+          "published": "2026-12-17T21:04:24.000Z"
         },
         {
-          "title": "'Dunesday' pits Disney against Warner Bros. on Hollywood's highly anticipated opening weekend",
-          "link": "https://www.cnbc.com/2026/12/17/dunesday-disney-vs-warner-bros-opening-weekend.html",
-          "source": "CNBC",
-          "published": "2026-12-17T19:03:51.000Z"
+          "title": "Dow closes 1,000 points up, Nasdaq surges 4% as stocks soar in tech-led rally",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=87384aa8-7802-466d-9c13-878bb952573f&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-17T21:01:59.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
+          "title": "I’ve tested many Switch 2 controllers, and these are the best",
+          "link": "https://www.theverge.com/tech/791574/best-switch-2-controllers",
+          "source": "The Verge",
+          "published": "2026-12-17T21:00:00.000Z"
+        },
+        {
+          "title": "Celebrate the holidays with this nanoscale Christmas tree",
+          "link": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
+          "source": "Ars Technica",
+          "published": "2026-12-17T20:51:14.000Z"
+        },
+        {
           "title": "Hoto’s electric PixelDrive screwdriver is matching its lowest price to date",
           "link": "https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale",
           "source": "The Verge",
           "published": "2026-12-17T20:15:00.000Z"
-        },
-        {
-          "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
-          "link": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
-          "source": "Ars Technica",
-          "published": "2026-12-17T19:51:27.000Z"
-        },
-        {
-          "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
-          "link": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
-          "source": "Ars Technica",
-          "published": "2026-12-17T19:18:22.000Z"
         }
       ]
     }
