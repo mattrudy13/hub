@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T00:20:56.174Z",
+  "updated": "2026-12-17T01:20:48.386Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
+          "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+          "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-17T01:00:52.000Z"
+        },
+        {
+          "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+          "link": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-17T00:30:57.000Z"
+        },
+        {
           "title": "A Trump order led to an English-only federal voter registration form and a lawsuit",
           "link": "https://www.npr.org/2026/12/16/nx-s1-6080202/federal-voter-registration-form-multilingual-support",
           "source": "NPR",
           "published": "2026-12-16T22:57:06.000Z"
-        },
-        {
-          "title": "Rep. Henry Cuellar, who Trump pardoned, may now be facing a censure in the House",
-          "link": "https://www.npr.org/2026/12/16/nx-s1-6081614/henry-cuellar-house-ethics-committee",
-          "source": "NPR",
-          "published": "2026-12-16T22:52:15.000Z"
-        },
-        {
-          "title": "Latvian security guard jailed for spying for Russia",
-          "link": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-16T22:15:30.000Z"
         }
       ]
     },
@@ -34,7 +34,7 @@
           "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
           "link": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
           "source": "CNBC",
-          "published": "2026-12-17T00:16:38.000Z"
+          "published": "2026-12-17T00:52:38.000Z"
         },
         {
           "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
