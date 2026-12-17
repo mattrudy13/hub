@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T19:20:46.512Z",
+  "updated": "2026-12-17T20:20:45.937Z",
   "failed": [],
   "sections": [
     {
@@ -7,16 +7,16 @@
       "name": "US & World",
       "items": [
         {
+          "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+          "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-17T19:29:17.000Z"
+        },
+        {
           "title": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law",
           "link": "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency",
           "source": "NPR",
           "published": "2026-12-17T19:04:18.000Z"
-        },
-        {
-          "title": "Key moments: Lutnick grilled in Senate over Nvidia chips",
-          "link": "https://www.bbc.co.uk/news/videos/c5dj118z222eo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-17T18:36:14.000Z"
         },
         {
           "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
+          "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+          "link": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
+          "source": "CNBC",
+          "published": "2026-12-17T19:58:18.000Z"
+        },
+        {
+          "title": "Cybersecurity stocks could see a huge year in 2027. These 3 are favored picks.",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=fd69980e-4584-48f7-9e8c-179d8fef2d56&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-17T19:50:14.000Z"
+        },
+        {
           "title": "'Dunesday' pits Disney against Warner Bros. on Hollywood's highly anticipated opening weekend",
           "link": "https://www.cnbc.com/2026/12/17/dunesday-disney-vs-warner-bros-opening-weekend.html",
           "source": "CNBC",
           "published": "2026-12-17T19:03:51.000Z"
-        },
-        {
-          "title": "No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027",
-          "link": "https://www.cnbc.com/2026/12/16/gm-ford-lose-us-share-as-cox-forecasts-slow-sales-growth-in-2027.html",
-          "source": "CNBC",
-          "published": "2026-12-17T18:51:58.000Z"
-        },
-        {
-          "title": "Dow up 1,000 points, Nasdaq soaring 4% as stocks skyrocket in tech-led rally",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b3c80d46-9958-4487-9ae9-2cf31426f272&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-17T18:34:39.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Hoto’s electric PixelDrive screwdriver is matching its lowest price to date",
+          "link": "https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale",
+          "source": "The Verge",
+          "published": "2026-12-17T20:15:00.000Z"
+        },
+        {
+          "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
+          "link": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
+          "source": "Ars Technica",
+          "published": "2026-12-17T19:51:27.000Z"
+        },
+        {
           "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
           "link": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
           "source": "Ars Technica",
           "published": "2026-12-17T19:18:22.000Z"
-        },
-        {
-          "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-          "source": "The Verge",
-          "published": "2026-12-17T18:53:08.000Z"
-        },
-        {
-          "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
-          "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
-          "source": "Ars Technica",
-          "published": "2026-12-17T18:46:25.000Z"
         }
       ]
     }
