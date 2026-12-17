@@ -1,11 +1,33 @@
 {
-  "updated": "2026-12-17T01:27:49.297Z",
+  "updated": "2026-12-17T02:20:46.798Z",
   "minLine": 7,
   "days": [
     "2026-12-15",
     "2026-12-16"
   ],
   "upsets": [
+    {
+      "league": "cbb",
+      "date": "2026-12-16",
+      "id": "401921758",
+      "line": 16.5,
+      "details": "UCF -16.5",
+      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921758/fiu-ucf",
+      "winner": {
+        "id": "2229",
+        "name": "FIU",
+        "abbr": "FIU",
+        "rank": null,
+        "score": 85
+      },
+      "loser": {
+        "id": "2116",
+        "name": "UCF",
+        "abbr": "UCF",
+        "rank": null,
+        "score": 76
+      }
+    },
     {
       "league": "cbb",
       "date": "2026-12-15",
@@ -593,6 +615,16 @@
       "line": null
     },
     "cbb:401926115": {
+      "date": "2026-12-16",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401926828": {
+      "date": "2026-12-16",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401926163": {
       "date": "2026-12-16",
       "fav": null,
       "line": null
