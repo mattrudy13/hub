@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T11:20:47.087Z",
+  "updated": "2026-12-17T12:20:47.001Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
-          "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-17T10:58:14.000Z"
-        },
-        {
-          "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
-          "link": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-17T10:55:00.000Z"
-        },
-        {
-          "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
-          "link": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
+          "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
+          "link": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
           "source": "NPR",
-          "published": "2026-12-17T10:22:33.000Z"
+          "published": "2026-12-17T12:13:24.000Z"
+        },
+        {
+          "title": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
+          "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-17T12:13:04.000Z"
+        },
+        {
+          "title": "How to stop trying to fix yourself and unlock contentment",
+          "link": "https://www.npr.org/2026/12/17/nx-s1-5996691/2027-resolutions-happiness-mindset-robert-waldinger",
+          "source": "NPR",
+          "published": "2026-12-17T12:00:00.000Z"
         }
       ]
     },
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
+          "title": "Moderna's stock jumps over 30% as cancer vaccine shows 'encouraging' results",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=74ba0b74-9f25-43f0-acc5-1dcab1877e8e&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-17T12:16:12.000Z"
+        },
+        {
+          "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
+          "link": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
+          "source": "CNBC",
+          "published": "2026-12-17T12:00:01.000Z"
+        },
+        {
           "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
           "link": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
           "source": "CNBC",
           "published": "2026-12-17T00:52:38.000Z"
-        },
-        {
-          "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
-          "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
-          "source": "CNBC",
-          "published": "2026-12-16T23:48:39.000Z"
-        },
-        {
-          "title": "Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=3ba0be7e-1bf4-4e27-a709-b71de3b9e5d6&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-16T23:29:04.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "This compact 45W power bank with two built-in cables is down to $30",
-          "link": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
-          "source": "The Verge",
-          "published": "2026-12-16T20:30:00.000Z"
-        },
-        {
-          "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
-          "link": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
-          "source": "The Verge",
-          "published": "2026-12-16T20:21:56.000Z"
-        },
-        {
-          "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
-          "link": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
+          "title": "Open models had a moment this year: Here's what you need to know about them.",
+          "link": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
           "source": "Ars Technica",
-          "published": "2026-12-16T19:46:55.000Z"
+          "published": "2026-12-17T12:00:05.000Z"
+        },
+        {
+          "title": "Tesla spent 2026 quietly quitting the car business",
+          "link": "https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab",
+          "source": "The Verge",
+          "published": "2026-12-17T12:00:00.000Z"
+        },
+        {
+          "title": "Google is limiting Search results for users who aren’t signed in",
+          "link": "https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in",
+          "source": "The Verge",
+          "published": "2026-12-17T11:26:21.000Z"
         }
       ]
     }
