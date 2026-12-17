@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T15:20:45.969Z",
+  "updated": "2026-12-17T16:20:50.025Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-          "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-17T14:55:05.000Z"
-        },
-        {
-          "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
-          "link": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-17T14:42:20.000Z"
-        },
-        {
-          "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
-          "link": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
+          "title": "After taking abortion pills, most who go to the doctor want to be sure it worked",
+          "link": "https://www.npr.org/2026/12/17/nx-s1-6070804/abortion-mifepristone-misoprostol-guttmacher",
           "source": "NPR",
-          "published": "2026-12-17T12:13:24.000Z"
+          "published": "2026-12-17T16:00:00.000Z"
+        },
+        {
+          "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+          "link": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-17T15:55:52.000Z"
+        },
+        {
+          "title": "Sicily to offer €500 a month to stop young people leaving",
+          "link": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-17T15:54:00.000Z"
         }
       ]
     },
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
-          "title": "Chipotle’s removal of nonstick grill liners may be a tougher sell for other chains",
-          "link": "https://www.cnbc.com/2026/12/17/chipotle-nonstick-grill-liners.html",
+          "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+          "link": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
           "source": "CNBC",
-          "published": "2026-12-17T14:46:22.000Z"
+          "published": "2026-12-17T16:18:27.000Z"
         },
         {
-          "title": "U.S. stocks trade higher as tech-led rebound continues — follow for live updates",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=3c387027-3d8b-4bb9-a0aa-9c636927611a&mod=mw_rss_bulletins",
+          "title": "Lutnick incurs bipartisan backlash over Commerce Department export controls",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b23a5d46-c50d-41c6-9fb5-5083227320de&mod=mw_rss_bulletins",
           "source": "MarketWatch",
-          "published": "2026-12-17T14:42:17.000Z"
+          "published": "2026-12-17T16:03:41.000Z"
         },
         {
-          "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
-          "link": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
-          "source": "CNBC",
-          "published": "2026-12-17T14:30:01.000Z"
+          "title": "Nvidia’s stock is having its best day since Jensen Huang’s reinstatement as CEO",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=830ab5be-f345-46d8-b3ef-f4349ef78bf3&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-17T15:34:50.000Z"
         }
       ]
     },
@@ -55,16 +55,16 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-          "link": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+          "title": "The Halide camera app is now faster at capturing photos",
+          "link": "https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora",
           "source": "The Verge",
-          "published": "2026-12-17T15:00:00.000Z"
+          "published": "2026-12-17T15:50:56.000Z"
         },
         {
-          "title": "GTA VI had the biggest game launch in US history",
-          "link": "https://www.theverge.com/entertainment/1058062/gta-6-launch-sales-numbers-us",
+          "title": "Spotify will let you stream your own uploaded music and podcast files anywhere",
+          "link": "https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing",
           "source": "The Verge",
-          "published": "2026-12-17T14:54:28.000Z"
+          "published": "2026-12-17T15:41:55.000Z"
         },
         {
           "title": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
