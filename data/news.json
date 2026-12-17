@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-17T22:20:46.789Z",
+  "updated": "2026-12-17T23:20:45.455Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+          "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-17T22:21:37.000Z"
+        },
         {
           "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
           "link": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
@@ -17,12 +23,6 @@
           "link": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
           "source": "NPR",
           "published": "2026-12-17T22:09:22.000Z"
-        },
-        {
-          "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-          "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-17T21:51:52.000Z"
         }
       ]
     },
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
+          "title": "Nike’s earnings and slow turnaround plans test Wall Street’s patience",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b71e670e-b324-4517-9ca0-959966b5b716&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-17T22:42:46.000Z"
+        },
+        {
           "title": "Friday's $9 trillion ‘triple witching’ may clear path for monster year-end rally",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=72259ecc-a786-4068-a961-bb1624d00592&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-17T21:54:54.000Z"
-        },
-        {
-          "title": "Micron's stock falls despite earnings, outlook coming in above estimates — live",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=7db0ef4c-9ff5-4809-84ba-8e045748b3b1&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-17T21:23:22.000Z"
         },
         {
           "title": "Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise",
@@ -55,16 +55,16 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
-          "link": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
+          "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
+          "link": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
           "source": "The Verge",
-          "published": "2026-12-17T22:00:03.000Z"
+          "published": "2026-12-17T23:05:35.000Z"
         },
         {
-          "title": "Congress found a guy they’re madder at than Jensen Huang",
-          "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+          "title": "Netflix will stream the World Cup in 2030 and 2034",
+          "link": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
           "source": "The Verge",
-          "published": "2026-12-17T21:56:23.000Z"
+          "published": "2026-12-17T23:04:20.000Z"
         },
         {
           "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
