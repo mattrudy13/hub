@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T02:20:46.798Z",
+  "updated": "2026-12-17T03:20:47.632Z",
   "minLine": 7,
   "days": [
     "2026-12-15",
@@ -26,6 +26,28 @@
         "abbr": "UCF",
         "rank": null,
         "score": 76
+      }
+    },
+    {
+      "league": "cbb",
+      "date": "2026-12-16",
+      "id": "401911949",
+      "line": 10.5,
+      "details": "UL -10.5",
+      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911949/ul-monroe-louisiana",
+      "winner": {
+        "id": "2433",
+        "name": "UL Monroe",
+        "abbr": "ULM",
+        "rank": null,
+        "score": 58
+      },
+      "loser": {
+        "id": "309",
+        "name": "Louisiana",
+        "abbr": "UL",
+        "rank": null,
+        "score": 56
       }
     },
     {
@@ -591,8 +613,8 @@
     "cbb:401926075": {
       "date": "2026-12-16",
       "fav": "2483",
-      "line": 26.5,
-      "details": "ORE -26.5"
+      "line": 27.5,
+      "details": "ORE -27.5"
     },
     "cbb:401921101": {
       "date": "2026-12-16",
