@@ -1,23 +1,9 @@
 {
-  "updated": "2026-12-17T04:20:48.258Z",
-  "from": "2026-12-17T04:20:47Z",
-  "to": "2026-12-31T04:20:47Z",
+  "updated": "2026-12-17T05:20:54.506Z",
+  "from": "2026-12-17T05:20:54Z",
+  "to": "2026-12-31T05:20:54Z",
   "radiusMiles": 25,
   "events": [
-    {
-      "id": "vv1AvZkfgGkdbBzgj",
-      "name": "BayPort Credit Union Holiday Trail of Lights",
-      "date": "2026-12-16",
-      "time": null,
-      "status": "offsale",
-      "kind": "Other",
-      "genre": "Holiday",
-      "venue": "Virginia Aquarium",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/bayport-credit-union-holiday-trail-of-virginia-beach-virginia-12-16-2026/event/01006535D8EB8D5C",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/a/cfd/a9f98386-edad-4051-94f7-f1d811ea1cfd_RETINA_PORTRAIT_16_9.jpg"
-    },
     {
       "id": "Z7r9jZ1AAZf0w",
       "name": "Nate Jackson",
@@ -675,6 +661,20 @@
       "url": "https://www.ticketmaster.com/dave-matthews-tribute-band-virginia-beach-virginia-12-30-2026/event/01006532AEFB36E2",
       "priceMin": null,
       "image": "https://s1.ticketm.net/dam/e/d04/9c3a569c-12bf-4186-aa60-479eaaab9d04_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "vv1k7Z_KQKG7W1ga",
+      "name": "BayPort Credit Union Holiday Trail of Lights",
+      "date": "2026-12-30",
+      "time": null,
+      "status": "onsale",
+      "kind": "Other",
+      "genre": "Holiday",
+      "venue": "Virginia Aquarium",
+      "city": "Virginia Beach",
+      "url": "https://www.ticketmaster.com/bayport-credit-union-holiday-trail-of-virginia-beach-virginia-12-30-2026/event/0100653693F4AD49",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/a/cfd/a9f98386-edad-4051-94f7-f1d811ea1cfd_RETINA_PORTRAIT_16_9.jpg"
     }
   ]
 }
