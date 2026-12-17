@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T03:20:47.632Z",
+  "updated": "2026-12-17T04:20:46.056Z",
   "minLine": 7,
   "days": [
     "2026-12-15",
@@ -48,6 +48,28 @@
         "abbr": "UL",
         "rank": null,
         "score": 56
+      }
+    },
+    {
+      "league": "cbb",
+      "date": "2026-12-16",
+      "id": "401921069",
+      "line": 8.5,
+      "details": "TXST -8.5",
+      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921069/san-francisco-texas-st",
+      "winner": {
+        "id": "2539",
+        "name": "San Francisco",
+        "abbr": "SF",
+        "rank": null,
+        "score": 64
+      },
+      "loser": {
+        "id": "326",
+        "name": "Texas St",
+        "abbr": "TXST",
+        "rank": null,
+        "score": 52
       }
     },
     {
@@ -647,6 +669,16 @@
       "line": null
     },
     "cbb:401926163": {
+      "date": "2026-12-16",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401930159": {
+      "date": "2026-12-16",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401926232": {
       "date": "2026-12-16",
       "fav": null,
       "line": null
