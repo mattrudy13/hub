@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T13:25:46.073Z",
+  "updated": "2026-12-17T14:20:52.852Z",
   "failed": [],
   "sections": [
     {
@@ -7,16 +7,16 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Teacher fined for taping children's mouths in Swedish preschool class",
-          "link": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss",
+          "title": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
+          "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-17T12:55:51.000Z"
+          "published": "2026-12-17T14:05:07.000Z"
         },
         {
           "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
           "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-17T12:29:05.000Z"
+          "published": "2026-12-17T14:03:48.000Z"
         },
         {
           "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
+          "title": "Lutnick defends handling of Nvidia chip exports to China at Senate hearing",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=1382ba3e-f34a-4ce3-a02b-cf2336a0a857&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-17T14:06:55.000Z"
+        },
+        {
+          "title": "Need to Know: What the Nvidia board knew and when it knew it",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=7f855902-bce3-4148-98c1-25ab78d62ff2&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-17T13:52:19.000Z"
+        },
+        {
           "title": "Senate passes bill banning Chinese automakers in U.S. until at least 2042",
           "link": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
           "source": "CNBC",
           "published": "2026-12-17T13:22:18.000Z"
-        },
-        {
-          "title": "'Dunesday' pits Disney against Warner Bros. on Hollywood's highly anticipated opening weekend",
-          "link": "https://www.cnbc.com/2026/12/17/dunesday-disney-vs-warner-bros-opening-weekend.html",
-          "source": "CNBC",
-          "published": "2026-12-17T12:55:01.000Z"
-        },
-        {
-          "title": "Oil prices rise after reported drone strikes on Gulf tankers — live updates",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=fed0b2d9-854b-4f0a-9e82-2f649f7cbe9f&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-17T12:54:00.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "TikTok hit with record $1.6 billion EU fine over ‘addictive’ design",
-          "link": "https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features",
-          "source": "The Verge",
-          "published": "2026-12-17T13:07:21.000Z"
-        },
-        {
-          "title": "Science Corp. is making a \"living\" brain implant",
-          "link": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
+          "title": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
+          "link": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
           "source": "Ars Technica",
-          "published": "2026-12-17T13:00:01.000Z"
+          "published": "2026-12-17T14:10:45.000Z"
         },
         {
-          "title": "Your Govee smart Christmas lights could have given a hacker your home address",
-          "link": "https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks",
+          "title": "GTA VI has made me obsessed with virtual photography",
+          "link": "https://www.theverge.com/entertainment/1056276/gta-6-photography-photo-mode",
           "source": "The Verge",
-          "published": "2026-12-17T13:00:00.000Z"
+          "published": "2026-12-17T14:00:00.000Z"
+        },
+        {
+          "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+          "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+          "source": "The Verge",
+          "published": "2026-12-17T13:30:00.000Z"
         }
       ]
     }
