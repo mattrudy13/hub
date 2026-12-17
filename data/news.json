@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T18:20:51.306Z",
+  "updated": "2026-12-17T19:20:46.512Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Nigeria hit by nationwide blackouts after power grid collapse",
-          "link": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-17T17:46:04.000Z"
-        },
-        {
-          "title": "Five countries first to receive cash from UN loss and damage climate fund",
-          "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-17T16:38:34.000Z"
-        },
-        {
-          "title": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
-          "link": "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows",
+          "title": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law",
+          "link": "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency",
           "source": "NPR",
-          "published": "2026-12-17T16:34:58.000Z"
+          "published": "2026-12-17T19:04:18.000Z"
+        },
+        {
+          "title": "Key moments: Lutnick grilled in Senate over Nvidia chips",
+          "link": "https://www.bbc.co.uk/news/videos/c5dj118z222eo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-17T18:36:14.000Z"
+        },
+        {
+          "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
+          "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-17T18:26:09.000Z"
         }
       ]
     },
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
-          "title": "Volkswagen to build new Audi vehicle at EV startup Scout Motors' U.S. plant",
-          "link": "https://www.cnbc.com/2026/12/17/scout-motors-audi-suv-south-carolina.html",
+          "title": "'Dunesday' pits Disney against Warner Bros. on Hollywood's highly anticipated opening weekend",
+          "link": "https://www.cnbc.com/2026/12/17/dunesday-disney-vs-warner-bros-opening-weekend.html",
           "source": "CNBC",
-          "published": "2026-12-17T18:10:00.000Z"
+          "published": "2026-12-17T19:03:51.000Z"
         },
         {
-          "title": "Lutnick grilled at Senate hearing, defends his handling of Nvidia AI chips",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=253a522c-e31c-44f5-88de-24bc242d878a&mod=mw_rss_bulletins",
+          "title": "No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027",
+          "link": "https://www.cnbc.com/2026/12/16/gm-ford-lose-us-share-as-cox-forecasts-slow-sales-growth-in-2027.html",
+          "source": "CNBC",
+          "published": "2026-12-17T18:51:58.000Z"
+        },
+        {
+          "title": "Dow up 1,000 points, Nasdaq soaring 4% as stocks skyrocket in tech-led rally",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b3c80d46-9958-4487-9ae9-2cf31426f272&mod=mw_rss_bulletins",
           "source": "MarketWatch",
-          "published": "2026-12-17T18:03:37.000Z"
-        },
-        {
-          "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
-          "link": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
-          "source": "CNBC",
-          "published": "2026-12-17T18:03:06.000Z"
+          "published": "2026-12-17T18:34:39.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "You can use Claude to dictate text in other apps and websites now",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-          "source": "The Verge",
-          "published": "2026-12-17T18:12:25.000Z"
-        },
-        {
-          "title": "Nintendo’s Switch 2 Sports Resort bundle is $50 off for the holidays",
-          "link": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
-          "source": "The Verge",
-          "published": "2026-12-17T18:12:00.000Z"
-        },
-        {
-          "title": "Gazelle's Ultimate C380+: A eurobike meets Class 3",
-          "link": "https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3/",
+          "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+          "link": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
           "source": "Ars Technica",
-          "published": "2026-12-17T17:57:09.000Z"
+          "published": "2026-12-17T19:18:22.000Z"
+        },
+        {
+          "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+          "source": "The Verge",
+          "published": "2026-12-17T18:53:08.000Z"
+        },
+        {
+          "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
+          "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
+          "source": "Ars Technica",
+          "published": "2026-12-17T18:46:25.000Z"
         }
       ]
     }
