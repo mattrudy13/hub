@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T14:20:52.852Z",
+  "updated": "2026-12-17T15:20:45.969Z",
   "failed": [],
   "sections": [
     {
@@ -7,16 +7,16 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
-          "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+          "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+          "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-17T14:05:07.000Z"
+          "published": "2026-12-17T14:55:05.000Z"
         },
         {
-          "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-          "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+          "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
+          "link": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-17T14:03:48.000Z"
+          "published": "2026-12-17T14:42:20.000Z"
         },
         {
           "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
-          "title": "Lutnick defends handling of Nvidia chip exports to China at Senate hearing",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=1382ba3e-f34a-4ce3-a02b-cf2336a0a857&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-17T14:06:55.000Z"
-        },
-        {
-          "title": "Need to Know: What the Nvidia board knew and when it knew it",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=7f855902-bce3-4148-98c1-25ab78d62ff2&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-17T13:52:19.000Z"
-        },
-        {
-          "title": "Senate passes bill banning Chinese automakers in U.S. until at least 2042",
-          "link": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+          "title": "Chipotle’s removal of nonstick grill liners may be a tougher sell for other chains",
+          "link": "https://www.cnbc.com/2026/12/17/chipotle-nonstick-grill-liners.html",
           "source": "CNBC",
-          "published": "2026-12-17T13:22:18.000Z"
+          "published": "2026-12-17T14:46:22.000Z"
+        },
+        {
+          "title": "U.S. stocks trade higher as tech-led rebound continues — follow for live updates",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=3c387027-3d8b-4bb9-a0aa-9c636927611a&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-17T14:42:17.000Z"
+        },
+        {
+          "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
+          "link": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+          "source": "CNBC",
+          "published": "2026-12-17T14:30:01.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+          "link": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+          "source": "The Verge",
+          "published": "2026-12-17T15:00:00.000Z"
+        },
+        {
+          "title": "GTA VI had the biggest game launch in US history",
+          "link": "https://www.theverge.com/entertainment/1058062/gta-6-launch-sales-numbers-us",
+          "source": "The Verge",
+          "published": "2026-12-17T14:54:28.000Z"
+        },
+        {
           "title": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
           "link": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
           "source": "Ars Technica",
           "published": "2026-12-17T14:10:45.000Z"
-        },
-        {
-          "title": "GTA VI has made me obsessed with virtual photography",
-          "link": "https://www.theverge.com/entertainment/1056276/gta-6-photography-photo-mode",
-          "source": "The Verge",
-          "published": "2026-12-17T14:00:00.000Z"
-        },
-        {
-          "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-          "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-          "source": "The Verge",
-          "published": "2026-12-17T13:30:00.000Z"
         }
       ]
     }
