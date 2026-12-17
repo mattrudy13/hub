@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-17T16:20:50.025Z",
+  "updated": "2026-12-17T16:42:31.591Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
+          "link": "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows",
+          "source": "NPR",
+          "published": "2026-12-17T16:34:58.000Z"
+        },
         {
           "title": "After taking abortion pills, most who go to the doctor want to be sure it worked",
           "link": "https://www.npr.org/2026/12/17/nx-s1-6070804/abortion-mifepristone-misoprostol-guttmacher",
@@ -17,12 +23,6 @@
           "link": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-17T15:55:52.000Z"
-        },
-        {
-          "title": "Sicily to offer €500 a month to stop young people leaving",
-          "link": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-17T15:54:00.000Z"
         }
       ]
     },
@@ -30,6 +30,12 @@
       "key": "business",
       "name": "Business",
       "items": [
+        {
+          "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
+          "link": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
+          "source": "CNBC",
+          "published": "2026-12-17T16:26:01.000Z"
+        },
         {
           "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
           "link": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
@@ -41,12 +47,6 @@
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b23a5d46-c50d-41c6-9fb5-5083227320de&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-17T16:03:41.000Z"
-        },
-        {
-          "title": "Nvidia’s stock is having its best day since Jensen Huang’s reinstatement as CEO",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=830ab5be-f345-46d8-b3ef-f4349ef78bf3&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-17T15:34:50.000Z"
         }
       ]
     },
@@ -55,16 +55,16 @@
       "name": "Tech",
       "items": [
         {
+          "title": "The Fitbit Air and Fitbit Edge are both on sale for the first time",
+          "link": "https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals",
+          "source": "The Verge",
+          "published": "2026-12-17T16:32:31.000Z"
+        },
+        {
           "title": "The Halide camera app is now faster at capturing photos",
           "link": "https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora",
           "source": "The Verge",
           "published": "2026-12-17T15:50:56.000Z"
-        },
-        {
-          "title": "Spotify will let you stream your own uploaded music and podcast files anywhere",
-          "link": "https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing",
-          "source": "The Verge",
-          "published": "2026-12-17T15:41:55.000Z"
         },
         {
           "title": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
