@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T17:20:46.216Z",
+  "updated": "2026-12-17T18:20:51.306Z",
   "failed": [],
   "sections": [
     {
@@ -7,13 +7,13 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Nigeria hit by nationwide blackout after power grid collapse",
+          "title": "Nigeria hit by nationwide blackouts after power grid collapse",
           "link": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-17T16:49:08.000Z"
+          "published": "2026-12-17T17:46:04.000Z"
         },
         {
-          "title": "Five countries to receive first ever payouts from UN climate fund",
+          "title": "Five countries first to receive cash from UN loss and damage climate fund",
           "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-17T16:38:34.000Z"
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
-          "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
-          "link": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
+          "title": "Volkswagen to build new Audi vehicle at EV startup Scout Motors' U.S. plant",
+          "link": "https://www.cnbc.com/2026/12/17/scout-motors-audi-suv-south-carolina.html",
           "source": "CNBC",
-          "published": "2026-12-17T17:13:25.000Z"
+          "published": "2026-12-17T18:10:00.000Z"
+        },
+        {
+          "title": "Lutnick grilled at Senate hearing, defends his handling of Nvidia AI chips",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=253a522c-e31c-44f5-88de-24bc242d878a&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-17T18:03:37.000Z"
         },
         {
           "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
           "link": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
           "source": "CNBC",
-          "published": "2026-12-17T16:18:27.000Z"
-        },
-        {
-          "title": "Lutnick incurs bipartisan backlash over Commerce Department export controls",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b23a5d46-c50d-41c6-9fb5-5083227320de&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-17T16:03:41.000Z"
+          "published": "2026-12-17T18:03:06.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Caution: That typeface could be hazardous to your driving",
-          "link": "https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/",
-          "source": "Ars Technica",
-          "published": "2026-12-17T17:03:13.000Z"
-        },
-        {
-          "title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
-          "link": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
-          "source": "Ars Technica",
-          "published": "2026-12-17T16:51:38.000Z"
-        },
-        {
-          "title": "The Fitbit Air and Fitbit Edge are both on sale for the first time",
-          "link": "https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals",
+          "title": "You can use Claude to dictate text in other apps and websites now",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
           "source": "The Verge",
-          "published": "2026-12-17T16:32:31.000Z"
+          "published": "2026-12-17T18:12:25.000Z"
+        },
+        {
+          "title": "Nintendo’s Switch 2 Sports Resort bundle is $50 off for the holidays",
+          "link": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
+          "source": "The Verge",
+          "published": "2026-12-17T18:12:00.000Z"
+        },
+        {
+          "title": "Gazelle's Ultimate C380+: A eurobike meets Class 3",
+          "link": "https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3/",
+          "source": "Ars Technica",
+          "published": "2026-12-17T17:57:09.000Z"
         }
       ]
     }
