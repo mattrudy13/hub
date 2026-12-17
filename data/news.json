@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T21:21:28.442Z",
+  "updated": "2026-12-17T22:20:46.789Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-          "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+          "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+          "link": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-17T21:20:29.000Z"
+          "published": "2026-12-17T22:13:02.000Z"
         },
         {
-          "title": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law",
-          "link": "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency",
+          "title": "The EU fines TikTok $2 billion over its 'addictive' design",
+          "link": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
           "source": "NPR",
-          "published": "2026-12-17T19:04:18.000Z"
+          "published": "2026-12-17T22:09:22.000Z"
         },
         {
-          "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
-          "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+          "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+          "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-17T18:26:09.000Z"
+          "published": "2026-12-17T21:51:52.000Z"
         }
       ]
     },
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
+          "title": "Friday's $9 trillion ‘triple witching’ may clear path for monster year-end rally",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=72259ecc-a786-4068-a961-bb1624d00592&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-17T21:54:54.000Z"
+        },
+        {
+          "title": "Micron's stock falls despite earnings, outlook coming in above estimates — live",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=7db0ef4c-9ff5-4809-84ba-8e045748b3b1&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-17T21:23:22.000Z"
+        },
+        {
           "title": "Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise",
           "link": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html",
           "source": "CNBC",
           "published": "2026-12-17T21:13:23.000Z"
-        },
-        {
-          "title": "Micron earnings are out. Here’s what investors need to know.",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=690f2f16-7222-49c0-bf50-3f7e169d058c&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-17T21:04:24.000Z"
-        },
-        {
-          "title": "Dow closes 1,000 points up, Nasdaq surges 4% as stocks soar in tech-led rally",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=87384aa8-7802-466d-9c13-878bb952573f&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-17T21:01:59.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "I’ve tested many Switch 2 controllers, and these are the best",
-          "link": "https://www.theverge.com/tech/791574/best-switch-2-controllers",
+          "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
+          "link": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
           "source": "The Verge",
-          "published": "2026-12-17T21:00:00.000Z"
+          "published": "2026-12-17T22:00:03.000Z"
         },
         {
-          "title": "Celebrate the holidays with this nanoscale Christmas tree",
-          "link": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
+          "title": "Congress found a guy they’re madder at than Jensen Huang",
+          "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+          "source": "The Verge",
+          "published": "2026-12-17T21:56:23.000Z"
+        },
+        {
+          "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+          "link": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
           "source": "Ars Technica",
-          "published": "2026-12-17T20:51:14.000Z"
-        },
-        {
-          "title": "Hoto’s electric PixelDrive screwdriver is matching its lowest price to date",
-          "link": "https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale",
-          "source": "The Verge",
-          "published": "2026-12-17T20:15:00.000Z"
+          "published": "2026-12-17T21:45:45.000Z"
         }
       ]
     }
