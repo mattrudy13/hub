@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T18:20:51.987Z",
+  "updated": "2026-12-18T19:20:57.013Z",
   "failed": [],
   "channels": [
     {
@@ -8,6 +8,13 @@
       "name": "Squeex VODs",
       "thumb": "https://yt3.ggpht.com/wKlKj0Xf1dGiQX6cdNQ4GYlTi_Mkkq-fT3s3Pqd2Qy_PKAKB2V6hROocAQHfLtXsI8puC_Aorg=s88-c-k-c0x00ffffff-no-rj",
       "videos": [
+        {
+          "id": "v_dPsYsPFzM",
+          "title": "Euro Truck Simulator but everytime I crash, I drink.",
+          "published": "2026-12-18T18:57:27Z",
+          "thumb": "https://i.ytimg.com/vi/v_dPsYsPFzM/mqdefault.jpg",
+          "seen": "2026-12-18T19:20:55.537Z"
+        },
         {
           "id": "B2cmtOxDqTI",
           "title": "I'm driving this bus into bankruptcy (Squeex plays Euro Truck Simulator)",
@@ -35,13 +42,6 @@
           "published": "2026-12-12T16:13:07Z",
           "thumb": "https://i.ytimg.com/vi/QP-yM280d60/mqdefault.jpg",
           "seen": "2026-12-12T16:20:46.278Z"
-        },
-        {
-          "id": "IYQzobRQPF0",
-          "title": "GTA6 Bingo was a big mistake",
-          "published": "2026-12-11T18:59:43Z",
-          "thumb": "https://i.ytimg.com/vi/IYQzobRQPF0/mqdefault.jpg",
-          "seen": "2026-12-11T19:20:45.880Z"
         }
       ]
     },
