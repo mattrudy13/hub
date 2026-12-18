@@ -1,37 +1,9 @@
 {
-  "updated": "2026-12-18T00:20:50.019Z",
-  "from": "2026-12-18T00:20:49Z",
-  "to": "2027-01-01T00:20:49Z",
+  "updated": "2026-12-18T01:21:16.534Z",
+  "from": "2026-12-18T01:21:15Z",
+  "to": "2027-01-01T01:21:15Z",
   "radiusMiles": 25,
   "events": [
-    {
-      "id": "Z7r9jZ1AAZd_N",
-      "name": "Daily Bread",
-      "date": "2026-12-17",
-      "time": "19:30",
-      "status": "onsale",
-      "kind": "Music",
-      "genre": null,
-      "venue": "The Norva",
-      "city": "Norfolk",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZd_N",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/a/a05/864074ba-2f52-49e8-94cb-3aef94581a05_RETINA_PORTRAIT_16_9.jpg"
-    },
-    {
-      "id": "vv1AvZk4vGkdG8Bm0",
-      "name": "A Charlie Brown Christmas",
-      "date": "2026-12-17",
-      "time": "20:00",
-      "status": "onsale",
-      "kind": "Music",
-      "genre": "Children's Music",
-      "venue": "Attucks Theatre",
-      "city": "Norfolk",
-      "url": "https://www.ticketmaster.com/a-charlie-brown-christmas-norfolk-virginia-12-17-2026/event/01006541CC43ABA4",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/a/2e6/8ed1a668-f5b4-4732-9b4f-1f20944a82e6_42301_RETINA_PORTRAIT_16_9.jpg"
-    },
     {
       "id": "vv1AvZkfgGkdbDzgx",
       "name": "BayPort Credit Union Holiday Trail of Lights",
@@ -647,6 +619,48 @@
       "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAefFI",
       "priceMin": null,
       "image": "https://s1.ticketm.net/dam/c/8d5/f95bdd17-1d94-4e98-9295-641e4db558d5_105621_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "vv177Z_KGkSCddri",
+      "name": "Deon Cole Live",
+      "date": "2026-12-31",
+      "time": "19:30",
+      "status": "onsale",
+      "kind": "Comedy",
+      "genre": "Comedy",
+      "venue": "The Dome by Rutter Mills",
+      "city": "Virginia Beach",
+      "url": "https://www.ticketmaster.com/deon-cole-live-virginia-beach-virginia-12-31-2026/event/0100653CCE0C37AC",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/a/253/da895717-c4cd-40dd-9dd4-7130e750f253_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "vv1AvZk4zGkeJo9HV",
+      "name": "RnB Block Party",
+      "date": "2026-12-31",
+      "time": "20:00",
+      "status": "onsale",
+      "kind": "Music",
+      "genre": "R&B",
+      "venue": "Scope Arena",
+      "city": "Norfolk",
+      "url": "https://www.ticketmaster.com/rnb-block-party-norfolk-virginia-12-31-2026/event/01006578A6457F34",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/a/bd0/0f44b94b-f60b-4973-bb14-61cbaf06cbd0_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "Z7r9jZ1AAAPGo",
+      "name": "New Year's Eve 2027: The Black & Gold Affair (21+ Event)",
+      "date": "2026-12-31",
+      "time": "20:00",
+      "status": "onsale",
+      "kind": "Other",
+      "genre": null,
+      "venue": "Renaissance Portsmouth-Norfolk Waterfront Hotel",
+      "city": "Portsmouth",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAPGo",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/c/8cf/a6653880-7899-4f67-8067-1f95f4d158cf_124761_RETINA_PORTRAIT_16_9.jpg"
     }
   ]
 }
