@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T20:20:50.788Z",
+  "updated": "2026-12-18T21:14:25.941Z",
   "failed": [],
   "sections": [
     {
@@ -7,16 +7,16 @@
       "name": "US & World",
       "items": [
         {
+          "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
+          "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-18T20:23:54.000Z"
+        },
+        {
           "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
           "link": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-18T19:57:35.000Z"
-        },
-        {
-          "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
-          "link": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-18T19:09:26.000Z"
         },
         {
           "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
+          "title": "Nasdaq exits correction as U.S. stocks stage best 3-day rally since April 2025",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=16be3c76-7a1a-4b1d-997f-2e63f5f8ad18&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-18T21:01:59.000Z"
+        },
+        {
           "title": "Stocks off highs in final hour, but still up sharply as market rebounds — live",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d9487dbf-c8f1-4caa-bae4-3cb34d082fa2&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-18T20:10:50.000Z"
-        },
-        {
-          "title": "A Chinese app lets strangers veto your impulse buys. It has a million users.",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=46911f28-fab8-4c2e-a893-19c2073e4254&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-18T18:26:28.000Z"
         },
         {
           "title": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Foxfire is the key to this wooden necklace's green glow",
-          "link": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
+          "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+          "link": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
           "source": "Ars Technica",
-          "published": "2026-12-18T19:40:03.000Z"
+          "published": "2026-12-18T21:06:44.000Z"
+        },
+        {
+          "title": "State Department takes systems offline amid cybersecurity investigation",
+          "link": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
+          "source": "Ars Technica",
+          "published": "2026-12-18T20:48:59.000Z"
         },
         {
           "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
           "link": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
           "source": "The Verge",
           "published": "2026-12-18T19:01:12.000Z"
-        },
-        {
-          "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
-          "link": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
-          "source": "Ars Technica",
-          "published": "2026-12-18T18:41:54.000Z"
         }
       ]
     }
