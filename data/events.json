@@ -1,23 +1,9 @@
 {
-  "updated": "2026-12-18T15:20:54.847Z",
-  "from": "2026-12-18T15:20:54Z",
-  "to": "2027-01-01T15:20:54Z",
+  "updated": "2026-12-18T16:21:19.285Z",
+  "from": "2026-12-18T16:21:18Z",
+  "to": "2027-01-01T16:21:18Z",
   "radiusMiles": 25,
   "events": [
-    {
-      "id": "vvG17Z_2Q8_uVR",
-      "name": "Virginia Symphony: Holiday Pops (Coffee Concert)",
-      "date": "2026-12-18",
-      "time": "11:00",
-      "status": "onsale",
-      "kind": "Arts",
-      "genre": "Classical",
-      "venue": "Harrison Opera House",
-      "city": "Norfolk",
-      "url": "https://www.ticketmaster.com/virginia-symphony-holiday-pops-coffee-concert-norfolk-virginia-12-18-2026/event/010064F69064DD2F",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/a/322/8a677df3-208a-4b11-8fbd-ac4965a62322_844551_RETINA_PORTRAIT_16_9.jpg"
-    },
     {
       "id": "Z7r9jZ1AAZf0S",
       "name": "Nate Jackson",
