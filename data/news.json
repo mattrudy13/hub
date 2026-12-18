@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T22:20:50.880Z",
+  "updated": "2026-12-18T23:20:53.750Z",
   "failed": [],
   "sections": [
     {
@@ -7,16 +7,16 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-          "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+          "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
+          "link": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-18T21:45:15.000Z"
+          "published": "2026-12-18T23:01:59.000Z"
         },
         {
-          "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-          "link": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+          "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+          "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-18T21:18:24.000Z"
+          "published": "2026-12-18T22:41:40.000Z"
         },
         {
           "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
-          "title": "Perella Weinberg’s stock plunge exposes Wall Street’s run-on-the-rainmaker risk",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5a1201b1-90b6-4d55-8c3c-ef52bf4523f1&mod=mw_rss_bulletins",
+          "title": "Anthropic is in rarefied air as stock surge pushes valuation above $2 trillion",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a8e6b6ad-ca70-439d-87c1-e837aa998afe&mod=mw_rss_bulletins",
           "source": "MarketWatch",
-          "published": "2026-12-18T21:42:26.000Z"
+          "published": "2026-12-18T23:19:18.000Z"
         },
         {
-          "title": "Nasdaq exits correction as U.S. stocks stage best 3-day rally since April 2025",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=16be3c76-7a1a-4b1d-997f-2e63f5f8ad18&mod=mw_rss_bulletins",
+          "title": "Could rogue AI agents empty my bank account and life savings?",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a21e03f0-73c9-492e-a182-9098383d9f9d&mod=mw_rss_bulletins",
           "source": "MarketWatch",
-          "published": "2026-12-18T21:01:59.000Z"
+          "published": "2026-12-18T22:38:19.000Z"
         },
         {
           "title": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Mom sues Google, says Gemini urged teen daughter to run away",
-          "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
-          "source": "Ars Technica",
-          "published": "2026-12-18T21:59:31.000Z"
-        },
-        {
-          "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
-          "link": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
-          "source": "Ars Technica",
-          "published": "2026-12-18T21:06:44.000Z"
-        },
-        {
-          "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
-          "link": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
+          "title": "ChatGPT’s Skydive voice control is now on Windows",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
           "source": "The Verge",
-          "published": "2026-12-18T19:01:12.000Z"
+          "published": "2026-12-18T23:04:08.000Z"
+        },
+        {
+          "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+          "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+          "source": "Ars Technica",
+          "published": "2026-12-18T22:55:08.000Z"
+        },
+        {
+          "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+          "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+          "source": "The Verge",
+          "published": "2026-12-18T22:37:33.000Z"
         }
       ]
     }
