@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T17:21:12.860Z",
+  "updated": "2026-12-18T18:20:50.046Z",
   "failed": [],
   "sections": [
     {
@@ -7,16 +7,16 @@
       "name": "US & World",
       "items": [
         {
+          "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
+          "link": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-18T18:08:12.000Z"
+        },
+        {
           "title": "We have never seen this many cyber-attacks. This is why they're happening",
           "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-18T16:25:48.000Z"
-        },
-        {
-          "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
-          "link": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-18T16:24:32.000Z"
         },
         {
           "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
+          "title": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
+          "link": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
+          "source": "CNBC",
+          "published": "2026-12-18T17:50:23.000Z"
+        },
+        {
+          "title": "Why Micron’s stock is sliding after earnings — and weighing down the AI trade",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=39e8d35c-3515-45a9-add9-2c017c4fc714&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-18T17:32:43.000Z"
+        },
+        {
           "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
           "link": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
           "source": "CNBC",
           "published": "2026-12-18T15:57:44.000Z"
-        },
-        {
-          "title": "Airlines bet on the rich like never before to fuel profits for years to come",
-          "link": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
-          "source": "CNBC",
-          "published": "2026-12-18T15:21:21.000Z"
-        },
-        {
-          "title": "Dow opens higher; Micron slumps; ‘triple witching’ looms",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2e202e2e-a4dd-4109-86b2-dc150bddfe9d&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-18T14:32:44.000Z"
         }
       ]
     },
@@ -55,16 +55,16 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Anthropic wants to solve biology. It needs scientists’ help.",
-          "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+          "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+          "link": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
           "source": "Ars Technica",
-          "published": "2026-12-18T17:00:22.000Z"
+          "published": "2026-12-18T17:59:32.000Z"
         },
         {
-          "title": "Edible \"battery noodles\" used to power implants",
-          "link": "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/",
+          "title": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
+          "link": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/",
           "source": "Ars Technica",
-          "published": "2026-12-18T17:00:17.000Z"
+          "published": "2026-12-18T17:45:32.000Z"
         },
         {
           "title": "Amazon’s latest streaming sticks are over 50 percent off right now",
