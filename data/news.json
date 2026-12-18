@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T12:20:50.410Z",
+  "updated": "2026-12-18T13:20:52.393Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "How does parental leave affect consumption habits?",
-          "link": "https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits",
+          "title": "Remembering artist, writer and filmmaker Frank Miller",
+          "link": "https://www.npr.org/2026/12/18/nx-s1-6083906/remembering-artist-writer-and-filmmaker-frank-miller",
           "source": "NPR",
-          "published": "2026-12-18T12:00:00.000Z"
+          "published": "2026-12-18T13:12:39.000Z"
         },
         {
-          "title": "At least 14 migrants dead as dinghy hits rocks off Italian island",
-          "link": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
+          "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+          "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-18T11:57:00.000Z"
+          "published": "2026-12-18T13:12:29.000Z"
         },
         {
-          "title": "We have never seen this many cyber-attacks. This is why they're happening",
-          "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+          "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
+          "link": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-18T11:56:13.000Z"
+          "published": "2026-12-18T13:07:59.000Z"
         }
       ]
     },
@@ -30,6 +30,12 @@
       "key": "business",
       "name": "Business",
       "items": [
+        {
+          "title": "Economic calendar: Focus on consumer mood and leading indicators",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=cd9bcd7d-74cb-4b9a-adf6-117e6c263797&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-18T12:31:19.000Z"
+        },
         {
           "title": "Airlines bet on the rich like never before to fuel profits for years to come",
           "link": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
@@ -41,12 +47,6 @@
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d19a91bc-665c-4a5b-84d7-aa1849e38212&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-18T01:00:30.000Z"
-        },
-        {
-          "title": "Micron’s days of blowout earnings forecasts may be in the past, and stock slips",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=7995d28c-94d0-4af9-94bd-2e313309c349&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-18T00:36:06.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+          "source": "The Verge",
+          "published": "2026-12-18T13:00:03.000Z"
+        },
+        {
           "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
           "link": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
           "source": "Ars Technica",
           "published": "2026-12-18T12:00:01.000Z"
         },
         {
-          "title": "TP-Link changed its name to Arqorem in the US",
-          "link": "https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban",
+          "title": "In 2026, we asked what TVs were really doing with our data",
+          "link": "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying",
           "source": "The Verge",
-          "published": "2026-12-18T11:55:56.000Z"
-        },
-        {
-          "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-          "source": "The Verge",
-          "published": "2026-12-18T02:01:55.000Z"
+          "published": "2026-12-18T12:00:00.000Z"
         }
       ]
     }
