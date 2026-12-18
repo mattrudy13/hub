@@ -1,23 +1,9 @@
 {
-  "updated": "2026-12-18T04:20:54.974Z",
-  "from": "2026-12-18T04:20:54Z",
-  "to": "2027-01-01T04:20:54Z",
+  "updated": "2026-12-18T05:20:53.831Z",
+  "from": "2026-12-18T05:20:53Z",
+  "to": "2027-01-01T05:20:53Z",
   "radiusMiles": 25,
   "events": [
-    {
-      "id": "vv1AvZkfgGkdbDzgx",
-      "name": "BayPort Credit Union Holiday Trail of Lights",
-      "date": "2026-12-17",
-      "time": null,
-      "status": "offsale",
-      "kind": "Other",
-      "genre": "Holiday",
-      "venue": "Virginia Aquarium",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/bayport-credit-union-holiday-trail-of-virginia-beach-virginia-12-17-2026/event/01006535D8EF8D62",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/a/cfd/a9f98386-edad-4051-94f7-f1d811ea1cfd_RETINA_PORTRAIT_16_9.jpg"
-    },
     {
       "id": "vvG17Z_2Q8_uVR",
       "name": "Virginia Symphony: Holiday Pops (Coffee Concert)",
@@ -689,6 +675,20 @@
       "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAPFZ",
       "priceMin": null,
       "image": "https://s1.ticketm.net/dam/c/8cf/a6653880-7899-4f67-8067-1f95f4d158cf_124761_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "vv1k7Z_KQKG7HQVB",
+      "name": "BayPort Credit Union Holiday Trail of Lights",
+      "date": "2026-12-31",
+      "time": null,
+      "status": "onsale",
+      "kind": "Other",
+      "genre": "Holiday",
+      "venue": "Virginia Aquarium",
+      "city": "Virginia Beach",
+      "url": "https://www.ticketmaster.com/bayport-credit-union-holiday-trail-of-virginia-beach-virginia-12-31-2026/event/0100653693F1AD3A",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/a/cfd/a9f98386-edad-4051-94f7-f1d811ea1cfd_RETINA_PORTRAIT_16_9.jpg"
     }
   ]
 }
