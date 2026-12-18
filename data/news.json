@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T13:20:52.393Z",
+  "updated": "2026-12-18T14:20:51.542Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Remembering artist, writer and filmmaker Frank Miller",
-          "link": "https://www.npr.org/2026/12/18/nx-s1-6083906/remembering-artist-writer-and-filmmaker-frank-miller",
+          "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
+          "link": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
           "source": "NPR",
-          "published": "2026-12-18T13:12:39.000Z"
+          "published": "2026-12-18T14:15:36.000Z"
         },
         {
           "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
           "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-18T13:12:29.000Z"
+          "published": "2026-12-18T14:08:20.000Z"
         },
         {
-          "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
-          "link": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-18T13:07:59.000Z"
+          "title": "'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy",
+          "link": "https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt",
+          "source": "NPR",
+          "published": "2026-12-18T14:01:47.000Z"
         }
       ]
     },
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
+          "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
+          "link": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
+          "source": "CNBC",
+          "published": "2026-12-18T13:41:33.000Z"
+        },
+        {
+          "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
+          "link": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
+          "source": "CNBC",
+          "published": "2026-12-18T13:22:57.000Z"
+        },
+        {
           "title": "Economic calendar: Focus on consumer mood and leading indicators",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=cd9bcd7d-74cb-4b9a-adf6-117e6c263797&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-18T12:31:19.000Z"
-        },
-        {
-          "title": "Airlines bet on the rich like never before to fuel profits for years to come",
-          "link": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
-          "source": "CNBC",
-          "published": "2026-12-18T12:00:01.000Z"
-        },
-        {
-          "title": "Chip stocks just entered a new bull market. What history says could happen next.",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d19a91bc-665c-4a5b-84d7-aa1849e38212&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-18T01:00:30.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+          "title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
+          "link": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
           "source": "The Verge",
-          "published": "2026-12-18T13:00:03.000Z"
+          "published": "2026-12-18T14:18:28.000Z"
+        },
+        {
+          "title": "Silksong’s first expansion feels like a grand pirate adventure",
+          "link": "https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review",
+          "source": "The Verge",
+          "published": "2026-12-18T14:00:00.000Z"
         },
         {
           "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
           "link": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
           "source": "Ars Technica",
           "published": "2026-12-18T12:00:01.000Z"
-        },
-        {
-          "title": "In 2026, we asked what TVs were really doing with our data",
-          "link": "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying",
-          "source": "The Verge",
-          "published": "2026-12-18T12:00:00.000Z"
         }
       ]
     }
