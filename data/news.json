@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T16:22:17.614Z",
+  "updated": "2026-12-18T17:21:12.860Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
+          "title": "We have never seen this many cyber-attacks. This is why they're happening",
+          "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-18T16:25:48.000Z"
+        },
+        {
+          "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
+          "link": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-18T16:24:32.000Z"
+        },
+        {
           "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
           "link": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
           "source": "NPR",
           "published": "2026-12-18T15:53:15.000Z"
-        },
-        {
-          "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
-          "link": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
-          "source": "NPR",
-          "published": "2026-12-18T15:52:14.000Z"
-        },
-        {
-          "title": "German states back commission to assess possible ban on far-right AfD",
-          "link": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-18T15:51:58.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Smartphones have been two-handed devices for years—wide foldables make it official",
-          "link": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/",
+          "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+          "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
           "source": "Ars Technica",
-          "published": "2026-12-18T15:47:52.000Z"
+          "published": "2026-12-18T17:00:22.000Z"
+        },
+        {
+          "title": "Edible \"battery noodles\" used to power implants",
+          "link": "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/",
+          "source": "Ars Technica",
+          "published": "2026-12-18T17:00:17.000Z"
         },
         {
           "title": "Amazon’s latest streaming sticks are over 50 percent off right now",
           "link": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
           "source": "The Verge",
           "published": "2026-12-18T15:21:38.000Z"
-        },
-        {
-          "title": "007 First Light is getting a sequel",
-          "link": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
-          "source": "The Verge",
-          "published": "2026-12-18T15:18:04.000Z"
         }
       ]
     }
