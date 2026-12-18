@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T01:33:09.990Z",
+  "updated": "2026-12-18T02:20:46.362Z",
   "failed": [],
   "sections": [
     {
@@ -7,16 +7,16 @@
       "name": "US & World",
       "items": [
         {
+          "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+          "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-18T02:02:10.000Z"
+        },
+        {
           "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
           "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-18T00:42:48.000Z"
-        },
-        {
-          "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
-          "link": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-18T00:34:48.000Z"
         },
         {
           "title": "The EU fines TikTok $2 billion over its 'addictive' design",
@@ -55,16 +55,16 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+          "source": "The Verge",
+          "published": "2026-12-18T02:01:55.000Z"
+        },
+        {
           "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
           "link": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
           "source": "The Verge",
           "published": "2026-12-17T23:52:44.000Z"
-        },
-        {
-          "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
-          "link": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
-          "source": "The Verge",
-          "published": "2026-12-17T23:05:35.000Z"
         },
         {
           "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
