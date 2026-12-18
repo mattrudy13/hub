@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T19:20:54.722Z",
+  "updated": "2026-12-18T20:20:50.788Z",
   "failed": [],
   "sections": [
     {
@@ -7,16 +7,16 @@
       "name": "US & World",
       "items": [
         {
+          "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+          "link": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-18T19:57:35.000Z"
+        },
+        {
           "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
           "link": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-18T19:09:26.000Z"
-        },
-        {
-          "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-          "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-18T18:22:59.000Z"
         },
         {
           "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
@@ -31,6 +31,12 @@
       "name": "Business",
       "items": [
         {
+          "title": "Stocks off highs in final hour, but still up sharply as market rebounds — live",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d9487dbf-c8f1-4caa-bae4-3cb34d082fa2&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-18T20:10:50.000Z"
+        },
+        {
           "title": "A Chinese app lets strangers veto your impulse buys. It has a million users.",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=46911f28-fab8-4c2e-a893-19c2073e4254&mod=mw_rss_bulletins",
           "source": "MarketWatch",
@@ -41,12 +47,6 @@
           "link": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
           "source": "CNBC",
           "published": "2026-12-18T17:50:23.000Z"
-        },
-        {
-          "title": "Why Micron’s stock is sliding after earnings — and weighing down the AI trade",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=39e8d35c-3515-45a9-add9-2c017c4fc714&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-18T17:32:43.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Foxfire is the key to this wooden necklace's green glow",
+          "link": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
+          "source": "Ars Technica",
+          "published": "2026-12-18T19:40:03.000Z"
+        },
+        {
+          "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
+          "link": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
+          "source": "The Verge",
+          "published": "2026-12-18T19:01:12.000Z"
+        },
+        {
           "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
           "link": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
           "source": "Ars Technica",
           "published": "2026-12-18T18:41:54.000Z"
-        },
-        {
-          "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
-          "link": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
-          "source": "Ars Technica",
-          "published": "2026-12-18T17:59:32.000Z"
-        },
-        {
-          "title": "Amazon’s latest streaming sticks are over 50 percent off right now",
-          "link": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
-          "source": "The Verge",
-          "published": "2026-12-18T15:21:38.000Z"
         }
       ]
     }
