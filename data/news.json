@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T14:20:49.299Z",
+  "updated": "2026-12-19T15:20:48.610Z",
   "failed": [],
   "sections": [
     {
@@ -7,16 +7,16 @@
       "name": "US & World",
       "items": [
         {
+          "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+          "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-19T15:05:05.000Z"
+        },
+        {
           "title": "Sydney to host William's environmental Earthshot Prize in 2027",
           "link": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-19T13:01:23.000Z"
-        },
-        {
-          "title": "Dune apologises for costume designer's comments after China premiere cancelled",
-          "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-19T12:37:58.000Z"
         },
         {
           "title": "These widows lost nearly everything. They want to ensure that never happens to others",
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
+          "title": "Wall Street’s new theory — that AI is fueling the dollar — has one fatal flaw",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a9771f9d-f243-449f-8750-a809c14de979&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-19T15:09:28.000Z"
+        },
+        {
           "title": "How Nvidia’s stock faded from the hottest AI trade to a market laggard",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=72fc7027-772a-4c5a-8084-9d776d64f11a&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-19T00:28:08.000Z"
-        },
-        {
-          "title": "Anthropic is in rarefied air as stock surge pushes valuation above $2 trillion",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a8e6b6ad-ca70-439d-87c1-e837aa998afe&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-18T23:19:18.000Z"
         },
         {
           "title": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
@@ -55,16 +55,16 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Of course AI can’t make GTA VI",
-          "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+          "title": "The Verge’s 2026 holiday gift guide for kids",
+          "link": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
           "source": "The Verge",
-          "published": "2026-12-19T14:00:00.000Z"
+          "published": "2026-12-19T15:00:00.000Z"
         },
         {
-          "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
-          "link": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+          "title": "The year AI got better, and the backlash got worse",
+          "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
           "source": "The Verge",
-          "published": "2026-12-19T14:00:00.000Z"
+          "published": "2026-12-19T15:00:00.000Z"
         },
         {
           "title": "Trump aims to cement lax methane rules for oil and gas",
