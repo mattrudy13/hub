@@ -1,37 +1,9 @@
 {
-  "updated": "2026-12-19T00:20:54.193Z",
-  "from": "2026-12-19T00:20:53Z",
-  "to": "2027-01-02T00:20:53Z",
+  "updated": "2026-12-19T00:41:56.697Z",
+  "from": "2026-12-19T00:41:56Z",
+  "to": "2027-01-02T00:41:56Z",
   "radiusMiles": 25,
   "events": [
-    {
-      "id": "vv1AvZkoVGkd5w_zI",
-      "name": "John Cusack and a special screening of Say Anything",
-      "date": "2026-12-18",
-      "time": "19:30",
-      "status": "rescheduled",
-      "kind": "Other",
-      "genre": "Lecture/Seminar",
-      "venue": "Sandler Center For The Performing Arts",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/john-cusack-and-a-special-screening-virginia-beach-virginia-12-18-2026/event/01006474CBC99E28",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/a/346/ddb4956d-0bd1-4680-89a5-cbf41a624346_739501_RETINA_PORTRAIT_16_9.jpg"
-    },
-    {
-      "id": "vvG17Z_2Kpk2g1",
-      "name": "Virginia Symphony: Holiday Pops",
-      "date": "2026-12-18",
-      "time": "19:30",
-      "status": "onsale",
-      "kind": "Arts",
-      "genre": "Classical",
-      "venue": "Harrison Opera House",
-      "city": "Norfolk",
-      "url": "https://www.ticketmaster.com/virginia-symphony-holiday-pops-norfolk-virginia-12-18-2026/event/010064F4D618FD4A",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/a/322/8a677df3-208a-4b11-8fbd-ac4965a62322_844551_RETINA_PORTRAIT_16_9.jpg"
-    },
     {
       "id": "vv177Z_fGkXh2Bgl",
       "name": "Let's Get Rocked: The Def Leppard Experience & Poisonous Crue",

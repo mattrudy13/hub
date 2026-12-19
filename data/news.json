@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T00:20:49.582Z",
+  "updated": "2026-12-19T00:41:52.239Z",
   "failed": [],
   "sections": [
     {
@@ -7,16 +7,16 @@
       "name": "US & World",
       "items": [
         {
-          "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-          "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-19T00:12:39.000Z"
-        },
-        {
           "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
           "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-18T23:55:21.000Z"
+          "published": "2026-12-19T00:33:50.000Z"
+        },
+        {
+          "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
+          "link": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-19T00:28:59.000Z"
         },
         {
           "title": "Rep. Cory Mills referred to DOJ over cash payments, alleged misconduct",
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
+          "title": "How Nvidia’s stock faded from the hottest AI trade to a market laggard",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=72fc7027-772a-4c5a-8084-9d776d64f11a&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-19T00:28:08.000Z"
+        },
+        {
           "title": "Anthropic is in rarefied air as stock surge pushes valuation above $2 trillion",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a8e6b6ad-ca70-439d-87c1-e837aa998afe&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-18T23:19:18.000Z"
-        },
-        {
-          "title": "Could rogue AI agents empty my bank account and life savings?",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a21e03f0-73c9-492e-a182-9098383d9f9d&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-18T22:38:19.000Z"
         },
         {
           "title": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
