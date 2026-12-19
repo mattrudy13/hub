@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-19T21:20:52.775Z",
-  "from": "2026-12-19T21:20:52Z",
-  "to": "2027-01-02T21:20:52Z",
+  "updated": "2026-12-19T22:20:52.810Z",
+  "from": "2026-12-19T22:20:52Z",
+  "to": "2027-01-02T22:20:52Z",
   "radiusMiles": 25,
   "events": [
     {
@@ -533,6 +533,20 @@
       "venue": "Chartway Arena at Ted Constant Convocation Center",
       "city": "Norfolk",
       "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7doe",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/c/8d5/f95bdd17-1d94-4e98-9295-641e4db558d5_105621_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "Z7r9jZ1AAAFve",
+      "name": "Norfolk State Spartans Mens Basketball vs. North Carolina Central Eagles Basketball",
+      "date": "2027-01-02",
+      "time": "16:30",
+      "status": "onsale",
+      "kind": "Sports",
+      "genre": "Basketball",
+      "venue": "Joseph G Echols Hall",
+      "city": "Norfolk",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAFve",
       "priceMin": null,
       "image": "https://s1.ticketm.net/dam/c/8d5/f95bdd17-1d94-4e98-9295-641e4db558d5_105621_RETINA_PORTRAIT_16_9.jpg"
     }

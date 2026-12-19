@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T21:20:50.334Z",
+  "updated": "2026-12-19T22:20:49.895Z",
   "failed": [],
   "sections": [
     {
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
+          "title": "This bond-market indicator suggests the stock market’s selloff has further to go",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=49a8e504-5c21-4b43-8916-78fa7db1a554&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-19T21:26:33.000Z"
+        },
+        {
           "title": "Democrats will soon control Congress. Here are 3 stocks that could benefit.",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=cd1c2162-cc3f-44fb-8204-0e43f6f4e2e6&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-19T20:02:20.000Z"
-        },
-        {
-          "title": "Why wired headphones, digital cameras are topping holiday wish lists this year",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=ef671364-43de-4fdf-839e-88a7ce4bee03&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-19T18:36:17.000Z"
         },
         {
           "title": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
@@ -55,6 +55,12 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+          "link": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+          "source": "Ars Technica",
+          "published": "2026-12-19T21:46:30.000Z"
+        },
+        {
           "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
           "link": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
           "source": "The Verge",
@@ -65,12 +71,6 @@
           "link": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
           "source": "The Verge",
           "published": "2026-12-19T15:00:00.000Z"
-        },
-        {
-          "title": "Trump aims to cement lax methane rules for oil and gas",
-          "link": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
-          "source": "Ars Technica",
-          "published": "2026-12-19T12:15:32.000Z"
         }
       ]
     }
