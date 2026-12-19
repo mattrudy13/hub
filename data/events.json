@@ -1,37 +1,9 @@
 {
-  "updated": "2026-12-19T18:20:50.045Z",
-  "from": "2026-12-19T18:20:49Z",
-  "to": "2027-01-02T18:20:49Z",
+  "updated": "2026-12-19T19:20:53.497Z",
+  "from": "2026-12-19T19:20:53Z",
+  "to": "2027-01-02T19:20:53Z",
   "radiusMiles": 25,
   "events": [
-    {
-      "id": "Z7r9jZ1AA7-18",
-      "name": "Old Dominion Monarchs Womens Basketball vs. USM Golden Eagles Womens Basketball",
-      "date": "2026-12-19",
-      "time": "14:00",
-      "status": "onsale",
-      "kind": "Sports",
-      "genre": "Miscellaneous",
-      "venue": "Chartway Arena at Ted Constant Convocation Center",
-      "city": "Norfolk",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7-18",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/c/093/c74cfd95-af21-4e64-9f85-47677b951093_105651_RETINA_PORTRAIT_16_9.jpg"
-    },
-    {
-      "id": "vv177Z_oGkRNrKEE",
-      "name": "The Muppet Christmas Carol - 2pm - Classic Movie Nights!",
-      "date": "2026-12-19",
-      "time": "14:00",
-      "status": "onsale",
-      "kind": "Family",
-      "genre": "Family",
-      "venue": "American Theatre",
-      "city": "Hampton",
-      "url": "https://www.ticketmaster.com/the-muppet-christmas-carol-2pm-classic-hampton-virginia-12-19-2026/event/0100651BE37939E7",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/c/092/aea1ce0d-d042-425d-ae12-3d6cc3992092_105981_RETINA_PORTRAIT_16_9.jpg"
-    },
     {
       "id": "vvG17Z_293GSkH",
       "name": "PBJ: JINGLE BELL JAM",
@@ -577,6 +549,20 @@
       "url": "https://www.ticketmaster.com/bayport-credit-union-holiday-trail-of-virginia-beach-virginia-01-01-2027/event/0100653693FFAD7E",
       "priceMin": null,
       "image": "https://s1.ticketm.net/dam/a/cfd/a9f98386-edad-4051-94f7-f1d811ea1cfd_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "Z7r9jZ1AA7doe",
+      "name": "Old Dominion Monarchs Mens Basketball vs. Louisiana Tech Bulldogs Mens Basketball",
+      "date": "2027-01-02",
+      "time": "14:00",
+      "status": "onsale",
+      "kind": "Sports",
+      "genre": "Basketball",
+      "venue": "Chartway Arena at Ted Constant Convocation Center",
+      "city": "Norfolk",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7doe",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/c/8d5/f95bdd17-1d94-4e98-9295-641e4db558d5_105621_RETINA_PORTRAIT_16_9.jpg"
     }
   ]
 }

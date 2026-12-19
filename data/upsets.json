@@ -1,11 +1,34 @@
 {
-  "updated": "2026-12-19T18:20:48.261Z",
+  "updated": "2026-12-19T19:20:50.226Z",
   "minLine": 7,
   "days": [
     "2026-12-18",
     "2026-12-19"
   ],
-  "upsets": [],
+  "upsets": [
+    {
+      "league": "cbb",
+      "date": "2026-12-19",
+      "id": "401911268",
+      "line": 13.5,
+      "details": "SBU -13.5",
+      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911268/mercyhurst-st-bonaventure",
+      "winner": {
+        "id": "2385",
+        "name": "Mercyhurst",
+        "abbr": "MERC",
+        "rank": null,
+        "score": 67
+      },
+      "loser": {
+        "id": "179",
+        "name": "St Bonaventure",
+        "abbr": "SBU",
+        "rank": null,
+        "score": 64
+      }
+    }
+  ],
   "lines": {
     "cfb:401874405": {
       "date": "2026-12-18",
@@ -433,8 +456,8 @@
     "cbb:401929203": {
       "date": "2026-12-19",
       "fav": "326",
-      "line": 19.5,
-      "details": "TXST -19.5"
+      "line": 20.5,
+      "details": "TXST -20.5"
     },
     "cbb:401917174": {
       "date": "2026-12-19",
@@ -487,8 +510,8 @@
     "cbb:401911954": {
       "date": "2026-12-19",
       "fav": "256",
-      "line": 2.5,
-      "details": "JMU -2.5"
+      "line": 3.5,
+      "details": "JMU -3.5"
     },
     "cbb:401911953": {
       "date": "2026-12-19",
@@ -613,8 +636,8 @@
     "cbb:401920353": {
       "date": "2026-12-19",
       "fav": "278",
-      "line": 6.5,
-      "details": "FRES -6.5"
+      "line": 5.5,
+      "details": "FRES -5.5"
     },
     "cbb:401911956": {
       "date": "2026-12-19",
@@ -679,8 +702,8 @@
     "cbb:401920822": {
       "date": "2026-12-19",
       "fav": "2837",
-      "line": 2.5,
-      "details": "ETAM -2.5"
+      "line": 1.5,
+      "details": "ETAM -1.5"
     },
     "cbb:401911215": {
       "date": "2026-12-19",
