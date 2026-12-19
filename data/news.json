@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-19T13:20:50.076Z",
+  "updated": "2026-12-19T14:20:49.299Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+          "link": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-19T13:01:23.000Z"
+        },
         {
           "title": "Dune apologises for costume designer's comments after China premiere cancelled",
           "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
@@ -17,12 +23,6 @@
           "link": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
           "source": "NPR",
           "published": "2026-12-19T11:58:09.000Z"
-        },
-        {
-          "title": "High fuel costs are eating into city budgets, which has a domino effect",
-          "link": "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities",
-          "source": "NPR",
-          "published": "2026-12-19T11:00:00.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Our favorite Installer things of 2026",
-          "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+          "title": "Of course AI can’t make GTA VI",
+          "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
           "source": "The Verge",
-          "published": "2026-12-19T13:00:00.000Z"
+          "published": "2026-12-19T14:00:00.000Z"
+        },
+        {
+          "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+          "link": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+          "source": "The Verge",
+          "published": "2026-12-19T14:00:00.000Z"
         },
         {
           "title": "Trump aims to cement lax methane rules for oil and gas",
           "link": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
           "source": "Ars Technica",
           "published": "2026-12-19T12:15:32.000Z"
-        },
-        {
-          "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
-          "link": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
-          "source": "The Verge",
-          "published": "2026-12-18T23:47:42.000Z"
         }
       ]
     }
