@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T16:21:06.947Z",
+  "updated": "2026-12-19T17:20:54.334Z",
   "failed": [],
   "channels": [
     {
@@ -8,6 +8,13 @@
       "name": "Squeex VODs",
       "thumb": "https://yt3.ggpht.com/wKlKj0Xf1dGiQX6cdNQ4GYlTi_Mkkq-fT3s3Pqd2Qy_PKAKB2V6hROocAQHfLtXsI8puC_Aorg=s88-c-k-c0x00ffffff-no-rj",
       "videos": [
+        {
+          "id": "xxmAJY5xiAY",
+          "title": "Squeex plays Detroit: Become Human (1)",
+          "published": "2026-12-19T16:26:13Z",
+          "thumb": "https://i.ytimg.com/vi/xxmAJY5xiAY/mqdefault.jpg",
+          "seen": "2026-12-19T17:20:52.370Z"
+        },
         {
           "id": "v_dPsYsPFzM",
           "title": "Euro Truck Simulator but everytime I crash, I drink.",
@@ -35,13 +42,6 @@
           "published": "2026-12-16T02:26:52Z",
           "thumb": "https://i.ytimg.com/vi/cUkfLJ2gBR0/mqdefault.jpg",
           "seen": "2026-12-16T03:20:56.603Z"
-        },
-        {
-          "id": "QP-yM280d60",
-          "title": "We thought we were the best gamers of all time... we are cooked",
-          "published": "2026-12-12T16:13:07Z",
-          "thumb": "https://i.ytimg.com/vi/QP-yM280d60/mqdefault.jpg",
-          "seen": "2026-12-12T16:20:46.278Z"
         }
       ]
     },
