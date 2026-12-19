@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T11:20:50.592Z",
+  "updated": "2026-12-19T12:20:53.441Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
+          "title": "These widows lost nearly everything. They want to ensure that never happens to others",
+          "link": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
+          "source": "NPR",
+          "published": "2026-12-19T11:58:09.000Z"
+        },
+        {
+          "title": "Dune apologises for costume designer's comments after China premiere cancelled",
+          "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-19T11:55:10.000Z"
+        },
+        {
           "title": "High fuel costs are eating into city budgets, which has a domino effect",
           "link": "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities",
           "source": "NPR",
           "published": "2026-12-19T11:00:00.000Z"
-        },
-        {
-          "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-          "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-          "source": "NPR",
-          "published": "2026-12-19T10:00:00.000Z"
-        },
-        {
-          "title": "Chinese premiere of Dune: Part Three cancelled",
-          "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-19T08:04:25.000Z"
         }
       ]
     },
