@@ -1,23 +1,9 @@
 {
-  "updated": "2026-12-19T02:21:00.058Z",
-  "from": "2026-12-19T02:20:59Z",
-  "to": "2027-01-02T02:20:59Z",
+  "updated": "2026-12-19T03:21:11.064Z",
+  "from": "2026-12-19T03:21:10Z",
+  "to": "2027-01-02T03:21:10Z",
   "radiusMiles": 25,
   "events": [
-    {
-      "id": "Z7r9jZ1A70K_y",
-      "name": "Nate Jackson",
-      "date": "2026-12-18",
-      "time": "21:45",
-      "status": "onsale",
-      "kind": "Comedy",
-      "genre": "Comedy",
-      "venue": "Funny Bone Comedy Club - Virginia Beach",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A70K_y",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/a/1c5/2b452e00-bd3b-497a-bbc4-6b9e22eb11c5_RETINA_PORTRAIT_16_9.jpg"
-    },
     {
       "id": "vv1A8vPu8GAGwUj9",
       "name": "BayPort Credit Union Holiday Trail of Lights",
