@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T06:28:57.444Z",
+  "updated": "2026-12-19T11:20:50.592Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-          "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-19T05:13:33.000Z"
-        },
-        {
-          "title": "Fiji extends state of disaster as El Niño fuels severe drought",
-          "link": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-19T04:47:47.000Z"
-        },
-        {
-          "title": "House ethics panel refers Rep. Cory Mills for criminal investigation",
-          "link": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
+          "title": "High fuel costs are eating into city budgets, which has a domino effect",
+          "link": "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities",
           "source": "NPR",
-          "published": "2026-12-18T23:47:40.000Z"
+          "published": "2026-12-19T11:00:00.000Z"
+        },
+        {
+          "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+          "source": "NPR",
+          "published": "2026-12-19T10:00:00.000Z"
+        },
+        {
+          "title": "Chinese premiere of Dune: Part Three cancelled",
+          "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-19T08:04:25.000Z"
         }
       ]
     },
