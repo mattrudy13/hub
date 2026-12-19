@@ -1,23 +1,9 @@
 {
-  "updated": "2026-12-19T00:41:56.697Z",
-  "from": "2026-12-19T00:41:56Z",
-  "to": "2027-01-02T00:41:56Z",
+  "updated": "2026-12-19T01:20:51.998Z",
+  "from": "2026-12-19T01:20:51Z",
+  "to": "2027-01-02T01:20:51Z",
   "radiusMiles": 25,
   "events": [
-    {
-      "id": "vv177Z_fGkXh2Bgl",
-      "name": "Let's Get Rocked: The Def Leppard Experience & Poisonous Crue",
-      "date": "2026-12-18",
-      "time": "20:00",
-      "status": "onsale",
-      "kind": "Music",
-      "genre": "Rock",
-      "venue": "Elevation 27",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/lets-get-rocked-the-def-leppard-virginia-beach-virginia-12-18-2026/event/0100654F9B3FAD6B",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/e/2d5/9eda1b01-31c5-4f4e-b4a7-d965d4a5f2d5_RETINA_PORTRAIT_16_9.jpg"
-    },
     {
       "id": "Z7r9jZ1A70K_y",
       "name": "Nate Jackson",
@@ -605,6 +591,20 @@
       "url": "https://www.ticketmaster.com/bayport-credit-union-holiday-trail-of-virginia-beach-virginia-12-31-2026/event/0100653693F1AD3A",
       "priceMin": null,
       "image": "https://s1.ticketm.net/dam/a/cfd/a9f98386-edad-4051-94f7-f1d811ea1cfd_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "vv177Z_3GkmRcsWD",
+      "name": "Last Fair Deal: New Year's Day Night 2 w/ The Dirty Grass Players",
+      "date": "2027-01-01",
+      "time": "20:00",
+      "status": "onsale",
+      "kind": "Music",
+      "genre": "Rock",
+      "venue": "Elevation 27",
+      "city": "Virginia Beach",
+      "url": "https://www.ticketmaster.com/last-fair-deal-new-years-day-virginia-beach-virginia-01-01-2027/event/0100652BAFB71F7B",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_RETINA_PORTRAIT_16_9.jpg"
     }
   ]
 }
