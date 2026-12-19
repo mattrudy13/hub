@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T20:20:48.503Z",
+  "updated": "2026-12-19T21:20:50.683Z",
   "minLine": 7,
   "days": [
     "2026-12-18",
@@ -26,6 +26,28 @@
         "abbr": "SBU",
         "rank": null,
         "score": 64
+      }
+    },
+    {
+      "league": "cbb",
+      "date": "2026-12-19",
+      "id": "401918999",
+      "line": 9.5,
+      "details": "USF -9.5",
+      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401918999/kennesaw-st-south-florida",
+      "winner": {
+        "id": "338",
+        "name": "Kennesaw St",
+        "abbr": "KENN",
+        "rank": null,
+        "score": 90
+      },
+      "loser": {
+        "id": "58",
+        "name": "South Florida",
+        "abbr": "USF",
+        "rank": null,
+        "score": 82
       }
     }
   ],
@@ -594,8 +616,8 @@
     "cbb:401924862": {
       "date": "2026-12-19",
       "fav": "26",
-      "line": 33.5,
-      "details": "UCLA -33.5"
+      "line": 32.5,
+      "details": "UCLA -32.5"
     },
     "cbb:401920883": {
       "date": "2026-12-19",
@@ -618,8 +640,8 @@
     "cbb:401924958": {
       "date": "2026-12-19",
       "fav": "2277",
-      "line": 6.5,
-      "details": "HCU -6.5"
+      "line": 7.5,
+      "details": "HCU -7.5"
     },
     "cbb:401920969": {
       "date": "2026-12-19",
@@ -630,8 +652,8 @@
     "cbb:401920407": {
       "date": "2026-12-19",
       "fav": "259",
-      "line": 2.5,
-      "details": "VT -2.5"
+      "line": 3.5,
+      "details": "VT -3.5"
     },
     "cbb:401920353": {
       "date": "2026-12-19",
@@ -802,6 +824,11 @@
       "details": "BAY -7.5"
     },
     "cbb:401927344": {
+      "date": "2026-12-19",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401928820": {
       "date": "2026-12-19",
       "fav": null,
       "line": null
