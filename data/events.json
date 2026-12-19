@@ -1,37 +1,9 @@
 {
-  "updated": "2026-12-19T19:53:20.719Z",
-  "from": "2026-12-19T19:53:20Z",
-  "to": "2027-01-02T19:53:20Z",
+  "updated": "2026-12-19T20:20:50.660Z",
+  "from": "2026-12-19T20:20:50Z",
+  "to": "2027-01-02T20:20:50Z",
   "radiusMiles": 25,
   "events": [
-    {
-      "id": "vvG17Z_293GSkH",
-      "name": "PBJ: JINGLE BELL JAM",
-      "date": "2026-12-19",
-      "time": "15:00",
-      "status": "onsale",
-      "kind": "Arts",
-      "genre": "Classical",
-      "venue": "Sandler Center For The Performing Arts",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/pbj-jingle-bell-jam-virginia-beach-virginia-12-19-2026/event/010064F5D23331BC",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/e/801/773d1110-73c2-43c9-a33d-60ad07b36801_RETINA_PORTRAIT_16_9.jpg"
-    },
-    {
-      "id": "vvG17Z_CDjD3D_",
-      "name": "Disney On Ice presents Magic in the Stars",
-      "date": "2026-12-19",
-      "time": "15:00",
-      "status": "onsale",
-      "kind": "Other",
-      "genre": "Ice Shows",
-      "venue": "Scope Arena",
-      "city": "Norfolk",
-      "url": "https://www.ticketmaster.com/disney-on-ice-presents-magic-in-norfolk-virginia-12-19-2026/event/010064EEDCED2ED9",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/a/654/b07e2979-e523-483b-a209-ba7c1c04a654_RETINA_PORTRAIT_16_9.jpg"
-    },
     {
       "id": "Z7r9jZ1AAZf0N",
       "name": "Nate Jackson",
