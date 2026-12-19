@@ -1,23 +1,9 @@
 {
-  "updated": "2026-12-19T15:30:13.045Z",
-  "from": "2026-12-19T15:30:12Z",
-  "to": "2027-01-02T15:30:12Z",
+  "updated": "2026-12-19T16:21:07.303Z",
+  "from": "2026-12-19T16:21:06Z",
+  "to": "2027-01-02T16:21:06Z",
   "radiusMiles": 25,
   "events": [
-    {
-      "id": "vvG17Z_CDjB3BY",
-      "name": "Disney On Ice presents Magic in the Stars",
-      "date": "2026-12-19",
-      "time": "11:00",
-      "status": "onsale",
-      "kind": "Other",
-      "genre": "Ice Shows",
-      "venue": "Scope Arena",
-      "city": "Norfolk",
-      "url": "https://www.ticketmaster.com/disney-on-ice-presents-magic-in-norfolk-virginia-12-19-2026/event/010064EEDCE92EB0",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/a/654/b07e2979-e523-483b-a209-ba7c1c04a654_RETINA_PORTRAIT_16_9.jpg"
-    },
     {
       "id": "Z7r9jZ1AA7-18",
       "name": "Old Dominion Monarchs Womens Basketball vs. USM Golden Eagles Womens Basketball",
