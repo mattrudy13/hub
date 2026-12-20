@@ -1,23 +1,9 @@
 {
-  "updated": "2026-12-20T23:20:54.228Z",
-  "from": "2026-12-20T23:20:53Z",
-  "to": "2027-01-03T23:20:53Z",
+  "updated": "2026-12-20T23:41:57.059Z",
+  "from": "2026-12-20T23:41:56Z",
+  "to": "2027-01-03T23:41:56Z",
   "radiusMiles": 25,
   "events": [
-    {
-      "id": "Z7r9jZ1A703uK",
-      "name": "Nate Jackson",
-      "date": "2026-12-20",
-      "time": "18:30",
-      "status": "onsale",
-      "kind": "Comedy",
-      "genre": "Comedy",
-      "venue": "Funny Bone Comedy Club - Virginia Beach",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A703uK",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/a/1c5/2b452e00-bd3b-497a-bbc4-6b9e22eb11c5_RETINA_PORTRAIT_16_9.jpg"
-    },
     {
       "id": "vv177Z_3GklQBwvv",
       "name": "Virginia Beach Chorale - Unwrapped: The Surprises of Christmas",
