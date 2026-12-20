@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T14:21:06.539Z",
+  "updated": "2026-12-20T15:31:51.522Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
-          "link": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
-          "source": "NPR",
-          "published": "2026-12-20T14:12:40.000Z"
-        },
-        {
-          "title": "Hezbollah supporters stream into Beirut for anti-government protest",
-          "link": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
-          "source": "NPR",
-          "published": "2026-12-20T13:41:34.000Z"
-        },
-        {
-          "title": "Maldives says it has documents showing historic claim to Chagos Islands",
-          "link": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
+          "title": "Vance calls out hecklers as he's booed at conservative conference",
+          "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-20T13:11:23.000Z"
+          "published": "2026-12-20T15:29:13.000Z"
+        },
+        {
+          "title": "Senate burns the midnight oil in last gasp of 119th Congress",
+          "link": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress",
+          "source": "NPR",
+          "published": "2026-12-20T15:23:20.000Z"
+        },
+        {
+          "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+          "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-20T14:42:11.000Z"
         }
       ]
     },
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
-          "title": "U.S. stocks have surged out of correction territory — and that might be bad news",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b524529e-1c05-45ad-a0f3-54fe842cc274&mod=mw_rss_bulletins",
+          "title": "Three charts that depict Micron’s money-making metamorphosis",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=4df28666-4c67-4eb2-84f9-1450ac7fbfb1&mod=mw_rss_bulletins",
           "source": "MarketWatch",
-          "published": "2026-12-20T13:54:45.000Z"
+          "published": "2026-12-20T15:23:04.000Z"
+        },
+        {
+          "title": "It’s rare for stocks to fall 5% in December and then turn positive. Stay tuned.",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a87f211c-aaf3-4359-b97f-539796b06a3c&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-20T15:13:20.000Z"
         },
         {
           "title": "Airlines bet on the rich like never before to fuel profits for years to come",
           "link": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
           "source": "CNBC",
           "published": "2026-12-20T13:08:38.000Z"
-        },
-        {
-          "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
-          "link": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
-          "source": "CNBC",
-          "published": "2026-12-20T13:07:37.000Z"
         }
       ]
     },
