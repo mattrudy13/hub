@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T12:20:48.168Z",
+  "updated": "2026-12-20T13:20:48.158Z",
   "failed": [],
   "sections": [
     {
@@ -7,16 +7,16 @@
       "name": "US & World",
       "items": [
         {
+          "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+          "link": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-20T13:11:23.000Z"
+        },
+        {
           "title": "Jordan executes three men over deadly church shooting",
           "link": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-20T11:32:25.000Z"
-        },
-        {
-          "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
-          "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-20T11:14:22.000Z"
         },
         {
           "title": "4 million Americans have no vote in Congress. Who represents them?",
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
+          "title": "Airlines bet on the rich like never before to fuel profits for years to come",
+          "link": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
+          "source": "CNBC",
+          "published": "2026-12-20T13:08:38.000Z"
+        },
+        {
+          "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
+          "link": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
+          "source": "CNBC",
+          "published": "2026-12-20T13:07:37.000Z"
+        },
+        {
           "title": "Ready to retire? Answer these 5 questions to make sure life after work is good.",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=6a6d4f82-1bef-4606-87c1-c04be2d9477e&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-20T01:52:07.000Z"
-        },
-        {
-          "title": "Why buy-now-pay-later is a slippery slope for teens learning how to use money",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=662b7891-468c-4eda-b174-f08a20723245&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-20T01:15:16.000Z"
-        },
-        {
-          "title": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
-          "link": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
-          "source": "CNBC",
-          "published": "2026-12-18T17:50:23.000Z"
         }
       ]
     },
@@ -54,6 +54,12 @@
       "key": "tech",
       "name": "Tech",
       "items": [
+        {
+          "title": "The US is supercharging car dependency",
+          "link": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
+          "source": "The Verge",
+          "published": "2026-12-20T13:00:00.000Z"
+        },
         {
           "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
           "link": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
@@ -65,12 +71,6 @@
           "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
           "source": "The Verge",
           "published": "2026-12-20T11:59:15.000Z"
-        },
-        {
-          "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
-          "link": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
-          "source": "Ars Technica",
-          "published": "2026-12-19T21:46:30.000Z"
         }
       ]
     }
