@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T08:25:16.462Z",
+  "updated": "2026-12-20T11:20:50.682Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
-          "link": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
-          "source": "NPR",
-          "published": "2026-12-20T06:27:11.000Z"
-        },
-        {
-          "title": "Dozens injured as Israel anti-government protests turn violent",
+          "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
           "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-20T05:48:41.000Z"
+          "published": "2026-12-20T11:14:22.000Z"
         },
         {
-          "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-          "link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+          "title": "Jordan executes three men over deadly church shooting",
+          "link": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-20T05:26:43.000Z"
+          "published": "2026-12-20T10:57:22.000Z"
+        },
+        {
+          "title": "4 million Americans have no vote in Congress. Who represents them?",
+          "link": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
+          "source": "NPR",
+          "published": "2026-12-20T10:00:00.000Z"
         }
       ]
     },
