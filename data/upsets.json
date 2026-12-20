@@ -1,11 +1,33 @@
 {
-  "updated": "2026-12-20T20:21:06.947Z",
+  "updated": "2026-12-20T21:20:50.889Z",
   "minLine": 7,
   "days": [
     "2026-12-19",
     "2026-12-20"
   ],
   "upsets": [
+    {
+      "league": "cbb",
+      "date": "2026-12-20",
+      "id": "401924848",
+      "line": 16.5,
+      "details": "DUQ -16.5",
+      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401924848/niagara-duquesne",
+      "winner": {
+        "id": "315",
+        "name": "Niagara",
+        "abbr": "NIA",
+        "rank": null,
+        "score": 79
+      },
+      "loser": {
+        "id": "2184",
+        "name": "Duquesne",
+        "abbr": "DUQ",
+        "rank": null,
+        "score": 76
+      }
+    },
     {
       "league": "cbb",
       "date": "2026-12-19",
@@ -789,8 +811,8 @@
     "cbb:401920163": {
       "date": "2026-12-20",
       "fav": "2239",
-      "line": 9.5,
-      "details": "CSUF -9.5"
+      "line": 8.5,
+      "details": "CSUF -8.5"
     },
     "cbb:401925884": {
       "date": "2026-12-20",
@@ -841,6 +863,11 @@
       "details": "HAW -1.5"
     },
     "cbb:401920928": {
+      "date": "2026-12-20",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401920756": {
       "date": "2026-12-20",
       "fav": null,
       "line": null
