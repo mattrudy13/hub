@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T11:20:50.682Z",
+  "updated": "2026-12-20T12:20:48.168Z",
   "failed": [],
   "sections": [
     {
@@ -7,16 +7,16 @@
       "name": "US & World",
       "items": [
         {
+          "title": "Jordan executes three men over deadly church shooting",
+          "link": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-20T11:32:25.000Z"
+        },
+        {
           "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
           "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-20T11:14:22.000Z"
-        },
-        {
-          "title": "Jordan executes three men over deadly church shooting",
-          "link": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-20T10:57:22.000Z"
         },
         {
           "title": "4 million Americans have no vote in Congress. Who represents them?",
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
+          "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+          "link": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+          "source": "Ars Technica",
+          "published": "2026-12-20T12:05:36.000Z"
+        },
+        {
+          "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+          "source": "The Verge",
+          "published": "2026-12-20T11:59:15.000Z"
+        },
+        {
           "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
           "link": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
           "source": "Ars Technica",
           "published": "2026-12-19T21:46:30.000Z"
-        },
-        {
-          "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
-          "link": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
-          "source": "The Verge",
-          "published": "2026-12-19T18:00:00.000Z"
-        },
-        {
-          "title": "The Verge’s 2026 holiday gift guide for kids",
-          "link": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
-          "source": "The Verge",
-          "published": "2026-12-19T15:00:00.000Z"
         }
       ]
     }
