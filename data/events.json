@@ -1,37 +1,9 @@
 {
-  "updated": "2026-12-19T23:20:50.874Z",
-  "from": "2026-12-19T23:20:50Z",
-  "to": "2027-01-02T23:20:50Z",
+  "updated": "2026-12-20T00:20:52.956Z",
+  "from": "2026-12-20T00:20:52Z",
+  "to": "2027-01-03T00:20:52Z",
   "radiusMiles": 25,
   "events": [
-    {
-      "id": "Z7r9jZ1AAZf0N",
-      "name": "Nate Jackson",
-      "date": "2026-12-19",
-      "time": "18:30",
-      "status": "onsale",
-      "kind": "Comedy",
-      "genre": "Comedy",
-      "venue": "Funny Bone Comedy Club - Virginia Beach",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZf0N",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/a/1c5/2b452e00-bd3b-497a-bbc4-6b9e22eb11c5_RETINA_PORTRAIT_16_9.jpg"
-    },
-    {
-      "id": "vvG17Z_CDjHwD0",
-      "name": "Disney On Ice presents Magic in the Stars",
-      "date": "2026-12-19",
-      "time": "19:00",
-      "status": "onsale",
-      "kind": "Other",
-      "genre": "Ice Shows",
-      "venue": "Scope Arena",
-      "city": "Norfolk",
-      "url": "https://www.ticketmaster.com/disney-on-ice-presents-magic-in-norfolk-virginia-12-19-2026/event/010064EEDCF32EE4",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/a/654/b07e2979-e523-483b-a209-ba7c1c04a654_RETINA_PORTRAIT_16_9.jpg"
-    },
     {
       "id": "vvG17Z_29xghT1",
       "name": "Virginia Symphony: Holiday Pops",
@@ -549,6 +521,20 @@
       "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAFve",
       "priceMin": null,
       "image": "https://s1.ticketm.net/dam/c/8d5/f95bdd17-1d94-4e98-9295-641e4db558d5_105621_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "vv1AvZkfAGkdp3zE9",
+      "name": "Norfolk Admirals vs. Reading Royals",
+      "date": "2027-01-02",
+      "time": "19:05",
+      "status": "onsale",
+      "kind": "Sports",
+      "genre": "Hockey",
+      "venue": "Scope Arena",
+      "city": "Norfolk",
+      "url": "https://www.ticketmaster.com/norfolk-admirals-vs-reading-royals-norfolk-virginia-01-02-2027/event/01006505D64B89D7",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/a/a82/1bbe9229-3e86-41b2-89a6-3f9ee9488a82_RETINA_PORTRAIT_16_9.jpg"
     }
   ]
 }
