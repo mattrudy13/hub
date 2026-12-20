@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T00:20:50.888Z",
+  "updated": "2026-12-20T01:21:06.945Z",
   "minLine": 7,
   "days": [
     "2026-12-18",
@@ -48,6 +48,28 @@
         "abbr": "USF",
         "rank": null,
         "score": 82
+      }
+    },
+    {
+      "league": "cbb",
+      "date": "2026-12-19",
+      "id": "401922228",
+      "line": 8.5,
+      "details": "UTA -8.5",
+      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401922228/north-florida-ut-arlington",
+      "winner": {
+        "id": "2454",
+        "name": "North Florida",
+        "abbr": "UNF",
+        "rank": null,
+        "score": 100
+      },
+      "loser": {
+        "id": "250",
+        "name": "UT Arlington",
+        "abbr": "UTA",
+        "rank": null,
+        "score": 79
       }
     }
   ],

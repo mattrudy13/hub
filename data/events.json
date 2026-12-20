@@ -1,37 +1,9 @@
 {
-  "updated": "2026-12-20T00:20:52.956Z",
-  "from": "2026-12-20T00:20:52Z",
-  "to": "2027-01-03T00:20:52Z",
+  "updated": "2026-12-20T01:21:08.759Z",
+  "from": "2026-12-20T01:21:08Z",
+  "to": "2027-01-03T01:21:08Z",
   "radiusMiles": 25,
   "events": [
-    {
-      "id": "vvG17Z_29xghT1",
-      "name": "Virginia Symphony: Holiday Pops",
-      "date": "2026-12-19",
-      "time": "19:30",
-      "status": "onsale",
-      "kind": "Arts",
-      "genre": "Classical",
-      "venue": "Sandler Center For The Performing Arts",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/virginia-symphony-holiday-pops-virginia-beach-virginia-12-19-2026/event/010064F5E2D5BFCA",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/e/276/ecee25ce-2559-4d1a-9043-2af885fca276_RETINA_PORTRAIT_16_9.jpg"
-    },
-    {
-      "id": "vv1AvZkfNGkdTZGA0",
-      "name": "Deputy Dan: A Tribute To Steely Dan",
-      "date": "2026-12-19",
-      "time": "20:00",
-      "status": "onsale",
-      "kind": "Music",
-      "genre": "Rock",
-      "venue": "Elevation 27",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/deputy-dan-a-tribute-to-steely-virginia-beach-virginia-12-19-2026/event/01006523FF00C164",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/e/ec5/8345c0a7-0b6e-4bf5-aa4d-1fee33ad4ec5_RETINA_PORTRAIT_16_9.jpg"
-    },
     {
       "id": "Z7r9jZ1AAZf0E",
       "name": "Nate Jackson",
@@ -535,6 +507,20 @@
       "url": "https://www.ticketmaster.com/norfolk-admirals-vs-reading-royals-norfolk-virginia-01-02-2027/event/01006505D64B89D7",
       "priceMin": null,
       "image": "https://s1.ticketm.net/dam/a/a82/1bbe9229-3e86-41b2-89a6-3f9ee9488a82_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "vv177Z_pGkRKqTwe",
+      "name": "KR3TURE",
+      "date": "2027-01-02",
+      "time": "20:00",
+      "status": "onsale",
+      "kind": "Music",
+      "genre": "Dance/Electronic",
+      "venue": "Elevation 27",
+      "city": "Virginia Beach",
+      "url": "https://www.ticketmaster.com/kr3ture-virginia-beach-virginia-01-02-2027/event/0100656BD377FC82",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/a/a12/da5d0ccf-9083-4ec9-9906-04a9ed2e3a12_RETINA_PORTRAIT_16_9.jpg"
     }
   ]
 }
