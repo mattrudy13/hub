@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T03:20:48.267Z",
+  "updated": "2026-12-20T04:20:50.573Z",
   "minLine": 7,
   "days": [
     "2026-12-18",
@@ -70,6 +70,28 @@
         "abbr": "UTA",
         "rank": null,
         "score": 79
+      }
+    },
+    {
+      "league": "cbb",
+      "date": "2026-12-19",
+      "id": "401917581",
+      "line": 7.5,
+      "details": "LMU -7.5",
+      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917581/bakersfield-lmu",
+      "winner": {
+        "id": "2934",
+        "name": "Bakersfield",
+        "abbr": "CSUB",
+        "rank": null,
+        "score": 73
+      },
+      "loser": {
+        "id": "2351",
+        "name": "LMU",
+        "abbr": "LMU",
+        "rank": null,
+        "score": 59
       }
     }
   ],
