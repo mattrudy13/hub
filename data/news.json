@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-20T17:20:48.569Z",
+  "updated": "2026-12-20T18:20:48.961Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+          "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-20T17:57:08.000Z"
+        },
         {
           "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
           "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
@@ -17,12 +23,6 @@
           "link": "https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again",
           "source": "NPR",
           "published": "2026-12-20T17:02:00.000Z"
-        },
-        {
-          "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-          "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-20T15:59:49.000Z"
         }
       ]
     },
@@ -55,16 +55,16 @@
       "name": "Tech",
       "items": [
         {
+          "title": "The Verge’s 2026 holiday gift guide",
+          "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+          "source": "The Verge",
+          "published": "2026-12-20T18:00:00.000Z"
+        },
+        {
           "title": "Sonos’ original Ace headphones are a great buy at $120 off",
           "link": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
           "source": "The Verge",
           "published": "2026-12-20T14:00:00.000Z"
-        },
-        {
-          "title": "The US is supercharging car dependency",
-          "link": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
-          "source": "The Verge",
-          "published": "2026-12-20T13:00:00.000Z"
         },
         {
           "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
