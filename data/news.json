@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T15:20:53.001Z",
+  "updated": "2026-12-21T16:20:51.501Z",
   "failed": [],
   "sections": [
     {
@@ -7,16 +7,16 @@
       "name": "US & World",
       "items": [
         {
-          "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-          "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-21T14:53:39.000Z"
-        },
-        {
           "title": "China vows measures against US laws to restrict AI chip exports",
           "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-21T14:30:59.000Z"
+          "published": "2026-12-21T15:54:41.000Z"
+        },
+        {
+          "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+          "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-21T15:50:04.000Z"
         },
         {
           "title": "U.S. Soccer names Roberto Martínez as head coach of the men's national team",
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-          "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-          "source": "The Verge",
-          "published": "2026-12-21T15:00:00.000Z"
-        },
-        {
-          "title": "New heart disease guidelines change how doctors calculate risk—and how you can lower it",
-          "link": "https://arstechnica.com/health/2026/12/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it/",
+          "title": "Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe",
+          "link": "https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe/",
           "source": "Ars Technica",
-          "published": "2026-12-21T14:41:07.000Z"
+          "published": "2026-12-21T16:00:33.000Z"
         },
         {
-          "title": "Instinct is the first AI agent given access to Amazon listings",
-          "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+          "title": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
+          "link": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
           "source": "The Verge",
-          "published": "2026-12-21T14:00:00.000Z"
+          "published": "2026-12-21T15:45:26.000Z"
+        },
+        {
+          "title": "The AirPods Max 2 are still down to their lowest price",
+          "link": "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale",
+          "source": "The Verge",
+          "published": "2026-12-21T15:42:24.000Z"
         }
       ]
     }
