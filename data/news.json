@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-21T21:20:51.957Z",
+  "updated": "2026-12-21T22:20:50.790Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+          "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-21T21:43:20.000Z"
+        },
         {
           "title": "2026: The images that stayed with us",
           "link": "https://www.npr.org/sections/the-picture-show/2026/12/21/g-s1-159407/2026-the-images-that-stayed-with-us",
@@ -17,12 +23,6 @@
           "link": "https://www.npr.org/2026/12/21/nx-s1-6088017/epstein-trump-doj-files",
           "source": "NPR",
           "published": "2026-12-21T20:23:58.000Z"
-        },
-        {
-          "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
-          "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-21T19:12:03.000Z"
         }
       ]
     },
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
-          "title": "Medicare Advantage to cut back on drugstore freebies. What's next?",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d9e6b649-22d0-4120-960d-7c3b7da6b1dd&mod=mw_rss_bulletins",
+          "title": "Congress moves to curb foreign access to AI chips. Here's what it means.",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=27aae2f1-75be-44d8-8324-8203af88d09a&mod=mw_rss_bulletins",
           "source": "MarketWatch",
-          "published": "2026-12-21T21:14:31.000Z"
+          "published": "2026-12-21T22:11:48.000Z"
+        },
+        {
+          "title": "Anthropic dips back below $2 trillion market-cap mark",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=18c0ff3b-69ba-4213-a6ee-9eb20d9aca17&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-21T21:53:59.000Z"
         },
         {
           "title": "Capital One to buy Cars.com for about $993 million",
           "link": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
           "source": "CNBC",
           "published": "2026-12-21T21:05:55.000Z"
-        },
-        {
-          "title": "Dow ends up 220 points, S&P 500 and Nasdaq log fourth straight day of gains",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e87d3993-f1b5-461a-9625-0a39818ed042&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-21T21:04:53.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "When AI can outthink us, what still makes humans special?",
-          "link": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+          "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
+          "link": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
           "source": "Ars Technica",
-          "published": "2026-12-21T21:08:03.000Z"
+          "published": "2026-12-21T22:11:56.000Z"
         },
         {
-          "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
-          "link": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
+          "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+          "link": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+          "source": "Ars Technica",
+          "published": "2026-12-21T21:44:38.000Z"
+        },
+        {
+          "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+          "link": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
           "source": "The Verge",
-          "published": "2026-12-21T20:50:41.000Z"
-        },
-        {
-          "title": "Robots build solar farms as US solar power growth faces labor shortage",
-          "link": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
-          "source": "Ars Technica",
-          "published": "2026-12-21T20:29:59.000Z"
+          "published": "2026-12-21T21:42:20.000Z"
         }
       ]
     }
