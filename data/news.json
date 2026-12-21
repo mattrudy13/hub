@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T20:20:50.176Z",
+  "updated": "2026-12-21T21:20:51.957Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
+          "title": "2026: The images that stayed with us",
+          "link": "https://www.npr.org/sections/the-picture-show/2026/12/21/g-s1-159407/2026-the-images-that-stayed-with-us",
+          "source": "NPR",
+          "published": "2026-12-21T20:36:21.000Z"
+        },
+        {
+          "title": "The lawsuits are starting. When could we see more Epstein files?",
+          "link": "https://www.npr.org/2026/12/21/nx-s1-6088017/epstein-trump-doj-files",
+          "source": "NPR",
+          "published": "2026-12-21T20:23:58.000Z"
+        },
+        {
           "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
           "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-21T19:12:03.000Z"
-        },
-        {
-          "title": "Two polar bears killed in Iceland after rare sighting in country",
-          "link": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-21T18:58:37.000Z"
-        },
-        {
-          "title": "U.S. Soccer names Roberto Martínez as head coach of the men's national team",
-          "link": "https://www.npr.org/2026/12/21/nx-s1-6087174/usmnt-coach-roberto-martinez-us-soccer",
-          "source": "NPR",
-          "published": "2026-12-21T14:02:39.000Z"
         }
       ]
     },
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
-          "title": "How to take Buffett’s advice and provide a child with a valuable financial gift",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=cd8b9d5b-80f2-4a30-bf4f-faaa448a30e1&mod=mw_rss_bulletins",
+          "title": "Medicare Advantage to cut back on drugstore freebies. What's next?",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d9e6b649-22d0-4120-960d-7c3b7da6b1dd&mod=mw_rss_bulletins",
           "source": "MarketWatch",
-          "published": "2026-12-21T19:14:45.000Z"
-        },
-        {
-          "title": "More Epstein files may be released in days. Here’s how it could hit stocks.",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=36801744-8297-47c5-87fa-d5d7c2cc20f2&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-21T18:31:49.000Z"
+          "published": "2026-12-21T21:14:31.000Z"
         },
         {
           "title": "Capital One to buy Cars.com for about $993 million",
           "link": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
           "source": "CNBC",
-          "published": "2026-12-21T16:36:03.000Z"
+          "published": "2026-12-21T21:05:55.000Z"
+        },
+        {
+          "title": "Dow ends up 220 points, S&P 500 and Nasdaq log fourth straight day of gains",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e87d3993-f1b5-461a-9625-0a39818ed042&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-21T21:04:53.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Private companies will land astronauts on the Moon. But who's calling the shots?",
-          "link": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/",
+          "title": "When AI can outthink us, what still makes humans special?",
+          "link": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
           "source": "Ars Technica",
-          "published": "2026-12-21T19:11:18.000Z"
+          "published": "2026-12-21T21:08:03.000Z"
         },
         {
-          "title": "Democrats want to expose terms of shady Trump deals buying stakes in tech firms",
-          "link": "https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/",
-          "source": "Ars Technica",
-          "published": "2026-12-21T19:08:04.000Z"
-        },
-        {
-          "title": "Anthropic debuts new models with controversial restrictions on AI research",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+          "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
+          "link": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
           "source": "The Verge",
-          "published": "2026-12-21T19:00:00.000Z"
+          "published": "2026-12-21T20:50:41.000Z"
+        },
+        {
+          "title": "Robots build solar farms as US solar power growth faces labor shortage",
+          "link": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+          "source": "Ars Technica",
+          "published": "2026-12-21T20:29:59.000Z"
         }
       ]
     }

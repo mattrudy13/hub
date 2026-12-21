@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-21T20:20:53.602Z",
-  "from": "2026-12-21T20:20:53Z",
-  "to": "2027-01-04T20:20:53Z",
+  "updated": "2026-12-21T21:20:55.980Z",
+  "from": "2026-12-21T21:20:55Z",
+  "to": "2027-01-04T21:20:55Z",
   "radiusMiles": 25,
   "events": [
     {
@@ -269,20 +269,6 @@
       "url": "https://www.ticketmaster.com/deon-cole-live-virginia-beach-virginia-12-31-2026/event/0100653CCE0C37AC",
       "priceMin": null,
       "image": "https://s1.ticketm.net/dam/a/253/da895717-c4cd-40dd-9dd4-7130e750f253_RETINA_PORTRAIT_16_9.jpg"
-    },
-    {
-      "id": "vv1AvZk4zGkeJo9HV",
-      "name": "RnB Block Party",
-      "date": "2026-12-31",
-      "time": "20:00",
-      "status": "onsale",
-      "kind": "Music",
-      "genre": "R&B",
-      "venue": "Scope Arena",
-      "city": "Norfolk",
-      "url": "https://www.ticketmaster.com/rnb-block-party-norfolk-virginia-12-31-2026/event/01006578A6457F34",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/a/bd0/0f44b94b-f60b-4973-bb14-61cbaf06cbd0_RETINA_PORTRAIT_16_9.jpg"
     },
     {
       "id": "Z7r9jZ1AAAPGo",
