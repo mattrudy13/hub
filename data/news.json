@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T18:21:05.330Z",
+  "updated": "2026-12-21T19:21:12.864Z",
   "failed": [],
   "sections": [
     {
@@ -10,7 +10,7 @@
           "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
           "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-21T17:47:35.000Z"
+          "published": "2026-12-21T19:12:03.000Z"
         },
         {
           "title": "Greenland's PM says plan made in case he was seized by US",
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
-          "title": "Congress moves to tighten AI chip exports. A trade war could follow.",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d38fc2b4-0732-4114-a897-676aaebedc10&mod=mw_rss_bulletins",
+          "title": "How to take Buffett’s advice and provide a child with a valuable financial gift",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=cd8b9d5b-80f2-4a30-bf4f-faaa448a30e1&mod=mw_rss_bulletins",
           "source": "MarketWatch",
-          "published": "2026-12-21T17:07:16.000Z"
+          "published": "2026-12-21T19:14:45.000Z"
+        },
+        {
+          "title": "More Epstein files may be released in days. Here’s how it could hit stocks.",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=36801744-8297-47c5-87fa-d5d7c2cc20f2&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-21T18:31:49.000Z"
         },
         {
           "title": "Capital One to buy Cars.com for about $993 million",
           "link": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
           "source": "CNBC",
           "published": "2026-12-21T16:36:03.000Z"
-        },
-        {
-          "title": "Dow, S&P 500 and Nasdaq open higher — set to climb for a fourth day",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=0322a2c6-d479-40e9-af05-dc65cc58e0ae&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-21T14:30:49.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
-          "link": "https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale",
-          "source": "The Verge",
-          "published": "2026-12-21T17:57:29.000Z"
-        },
-        {
-          "title": "Coinbase customers’ identity verification data was exposed in a data breach",
-          "link": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
-          "source": "The Verge",
-          "published": "2026-12-21T17:22:16.000Z"
-        },
-        {
-          "title": "We may have spotted a cluster of the Universe's first stars",
-          "link": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/",
+          "title": "Private companies will land astronauts on the Moon. But who's calling the shots?",
+          "link": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/",
           "source": "Ars Technica",
-          "published": "2026-12-21T16:54:31.000Z"
+          "published": "2026-12-21T19:11:18.000Z"
+        },
+        {
+          "title": "Insiders say Trump rushed deals taking US stakes in untested tech firms",
+          "link": "https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/",
+          "source": "Ars Technica",
+          "published": "2026-12-21T19:08:04.000Z"
+        },
+        {
+          "title": "Anthropic debuts new models with controversial restrictions on AI research",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+          "source": "The Verge",
+          "published": "2026-12-21T19:00:00.000Z"
         }
       ]
     }
