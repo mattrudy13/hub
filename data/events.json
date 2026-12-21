@@ -1,23 +1,9 @@
 {
-  "updated": "2026-12-20T23:41:57.059Z",
-  "from": "2026-12-20T23:41:56Z",
-  "to": "2027-01-03T23:41:56Z",
+  "updated": "2026-12-21T00:20:58.616Z",
+  "from": "2026-12-21T00:20:58Z",
+  "to": "2027-01-04T00:20:58Z",
   "radiusMiles": 25,
   "events": [
-    {
-      "id": "vv177Z_3GklQBwvv",
-      "name": "Virginia Beach Chorale - Unwrapped: The Surprises of Christmas",
-      "date": "2026-12-20",
-      "time": "19:00",
-      "status": "onsale",
-      "kind": "Arts",
-      "genre": "Classical",
-      "venue": "Sandler Center For The Performing Arts",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/virginia-beach-chorale-unwrapped-the-surprises-virginia-beach-virginia-12-20-2026/event/0100652ADAEB2041",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/e/451/1ae3a0d5-6ee1-4d6f-88f5-a2009e343451_RETINA_PORTRAIT_16_9.jpg"
-    },
     {
       "id": "vv1A8vPu8GAGgpq-",
       "name": "BayPort Credit Union Holiday Trail of Lights",
