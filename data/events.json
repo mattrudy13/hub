@@ -1,23 +1,9 @@
 {
-  "updated": "2026-12-21T04:20:53.417Z",
-  "from": "2026-12-21T04:20:53Z",
-  "to": "2027-01-04T04:20:53Z",
+  "updated": "2026-12-21T05:20:53.446Z",
+  "from": "2026-12-21T05:20:53Z",
+  "to": "2027-01-04T05:20:53Z",
   "radiusMiles": 25,
   "events": [
-    {
-      "id": "vv1A8vPu8GAGgpq-",
-      "name": "BayPort Credit Union Holiday Trail of Lights",
-      "date": "2026-12-20",
-      "time": null,
-      "status": "offsale",
-      "kind": "Other",
-      "genre": "Holiday",
-      "venue": "Virginia Aquarium",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/bayport-credit-union-holiday-trail-of-virginia-beach-virginia-12-20-2026/event/010065350CD56761",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/a/cfd/a9f98386-edad-4051-94f7-f1d811ea1cfd_RETINA_PORTRAIT_16_9.jpg"
-    },
     {
       "id": "vv1AvZk3oGkdLPgwd",
       "name": "World Ballet Company: The Nutcracker with a Live Orchestra ",
@@ -465,6 +451,20 @@
       "url": "https://www.ticketmaster.com/norfolk-admirals-vs-reading-royals-norfolk-virginia-01-03-2027/event/01006505D64D89F2",
       "priceMin": null,
       "image": "https://s1.ticketm.net/dam/a/a82/1bbe9229-3e86-41b2-89a6-3f9ee9488a82_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "vv168vPut86Z75C1F",
+      "name": "BayPort Credit Union Holiday Trail of Lights",
+      "date": "2027-01-03",
+      "time": null,
+      "status": "onsale",
+      "kind": "Other",
+      "genre": "Holiday",
+      "venue": "Virginia Aquarium",
+      "city": "Virginia Beach",
+      "url": "https://www.ticketmaster.com/bayport-credit-union-holiday-trail-of-virginia-beach-virginia-01-03-2027/event/010065369407AD97",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/a/cfd/a9f98386-edad-4051-94f7-f1d811ea1cfd_RETINA_PORTRAIT_16_9.jpg"
     }
   ]
 }
