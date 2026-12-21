@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T22:20:50.790Z",
+  "updated": "2026-12-21T23:20:53.057Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-          "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+          "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+          "link": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-21T21:43:20.000Z"
+          "published": "2026-12-21T23:06:49.000Z"
         },
         {
-          "title": "2026: The images that stayed with us",
-          "link": "https://www.npr.org/sections/the-picture-show/2026/12/21/g-s1-159407/2026-the-images-that-stayed-with-us",
-          "source": "NPR",
-          "published": "2026-12-21T20:36:21.000Z"
+          "title": "Why Canada is asking citizens to keep cash on hand",
+          "link": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-21T23:02:47.000Z"
         },
         {
-          "title": "The lawsuits are starting. When could we see more Epstein files?",
-          "link": "https://www.npr.org/2026/12/21/nx-s1-6088017/epstein-trump-doj-files",
+          "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
+          "link": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
           "source": "NPR",
-          "published": "2026-12-21T20:23:58.000Z"
+          "published": "2026-12-21T22:29:58.000Z"
         }
       ]
     },
@@ -55,6 +55,12 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Congress approves warrantless surveillance — but swears change is coming",
+          "link": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+          "source": "The Verge",
+          "published": "2026-12-21T22:37:01.000Z"
+        },
+        {
           "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
           "link": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
           "source": "Ars Technica",
@@ -65,12 +71,6 @@
           "link": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
           "source": "Ars Technica",
           "published": "2026-12-21T21:44:38.000Z"
-        },
-        {
-          "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
-          "link": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
-          "source": "The Verge",
-          "published": "2026-12-21T21:42:20.000Z"
         }
       ]
     }
