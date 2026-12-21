@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T14:20:52.008Z",
+  "updated": "2026-12-21T15:20:53.001Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
+          "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+          "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-21T14:53:39.000Z"
+        },
+        {
+          "title": "China vows measures against US laws to restrict AI chip exports",
+          "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-21T14:30:59.000Z"
+        },
+        {
           "title": "U.S. Soccer names Roberto Martínez as head coach of the men's national team",
           "link": "https://www.npr.org/2026/12/21/nx-s1-6087174/usmnt-coach-roberto-martinez-us-soccer",
           "source": "NPR",
           "published": "2026-12-21T14:02:39.000Z"
-        },
-        {
-          "title": "Four Seasons singer Frankie Valli dies aged 92",
-          "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-21T13:26:08.000Z"
-        },
-        {
-          "title": "China threatens measures against US laws to restrict AI chip exports",
-          "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-21T13:12:53.000Z"
         }
       ]
     },
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
+          "title": "Capital One to buy Cars.com for about $993 million",
+          "link": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+          "source": "CNBC",
+          "published": "2026-12-21T14:43:00.000Z"
+        },
+        {
+          "title": "Dow, S&P 500 and Nasdaq open higher — set to climb for a fourth day",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=0322a2c6-d479-40e9-af05-dc65cc58e0ae&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-21T14:30:49.000Z"
+        },
+        {
           "title": "Economic data: GDP, consumer data come this week. Then Santa.",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f89458e6-472d-4232-9a3f-60aeb536c87c&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-21T12:00:50.000Z"
-        },
-        {
-          "title": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
-          "link": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
-          "source": "CNBC",
-          "published": "2026-12-20T18:18:29.000Z"
-        },
-        {
-          "title": "Three charts that depict Micron’s money-making metamorphosis",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=4df28666-4c67-4eb2-84f9-1450ac7fbfb1&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-20T15:23:04.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+          "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+          "source": "The Verge",
+          "published": "2026-12-21T15:00:00.000Z"
+        },
+        {
+          "title": "New heart disease guidelines change how doctors calculate risk—and how you can lower it",
+          "link": "https://arstechnica.com/health/2026/12/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it/",
+          "source": "Ars Technica",
+          "published": "2026-12-21T14:41:07.000Z"
+        },
+        {
           "title": "Instinct is the first AI agent given access to Amazon listings",
           "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
           "source": "The Verge",
           "published": "2026-12-21T14:00:00.000Z"
-        },
-        {
-          "title": "“The answer is no”: What comes next after Americans voted against data centers?",
-          "link": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
-          "source": "Ars Technica",
-          "published": "2026-12-21T12:00:51.000Z"
-        },
-        {
-          "title": "When we look at AI all we see is ourselves",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-          "source": "The Verge",
-          "published": "2026-12-21T12:00:00.000Z"
         }
       ]
     }
