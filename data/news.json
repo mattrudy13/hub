@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T13:20:50.172Z",
+  "updated": "2026-12-21T14:20:52.008Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "China threatens 'measures' against US laws to restrict AI chip exports",
+          "title": "U.S. Soccer names Roberto Martínez as head coach of the men's national team",
+          "link": "https://www.npr.org/2026/12/21/nx-s1-6087174/usmnt-coach-roberto-martinez-us-soccer",
+          "source": "NPR",
+          "published": "2026-12-21T14:02:39.000Z"
+        },
+        {
+          "title": "Four Seasons singer Frankie Valli dies aged 92",
+          "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-21T13:26:08.000Z"
+        },
+        {
+          "title": "China threatens measures against US laws to restrict AI chip exports",
           "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-21T13:12:53.000Z"
-        },
-        {
-          "title": "European investigators to help Serbia establish cause of deadly explosion",
-          "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-21T13:08:30.000Z"
-        },
-        {
-          "title": "GOP-led Congress tackles its last priorities. And, Israel's protests turn violent",
-          "link": "https://www.npr.org/2026/12/21/g-s1-160662/gop-led-congress-tackles-its-last-priorities-and-israels-protests-turn-violent",
-          "source": "NPR",
-          "published": "2026-12-21T12:10:21.000Z"
         }
       ]
     },
@@ -55,6 +55,12 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Instinct is the first AI agent given access to Amazon listings",
+          "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+          "source": "The Verge",
+          "published": "2026-12-21T14:00:00.000Z"
+        },
+        {
           "title": "“The answer is no”: What comes next after Americans voted against data centers?",
           "link": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
           "source": "Ars Technica",
@@ -65,12 +71,6 @@
           "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
           "source": "The Verge",
           "published": "2026-12-21T12:00:00.000Z"
-        },
-        {
-          "title": "We’re getting a Halo movie and Warcraft TV series",
-          "link": "https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series",
-          "source": "The Verge",
-          "published": "2026-12-21T11:53:59.000Z"
         }
       ]
     }
