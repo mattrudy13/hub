@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T16:20:51.501Z",
+  "updated": "2026-12-21T17:20:51.914Z",
   "failed": [],
   "sections": [
     {
@@ -7,16 +7,16 @@
       "name": "US & World",
       "items": [
         {
-          "title": "China vows measures against US laws to restrict AI chip exports",
-          "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+          "title": "Greenland's PM says plan made in case he was seized by US",
+          "link": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-21T15:54:41.000Z"
+          "published": "2026-12-21T16:47:35.000Z"
         },
         {
           "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
           "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-21T15:50:04.000Z"
+          "published": "2026-12-21T16:45:04.000Z"
         },
         {
           "title": "U.S. Soccer names Roberto Martínez as head coach of the men's national team",
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
+          "title": "Congress moves to tighten AI chip exports. A trade war could follow.",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d38fc2b4-0732-4114-a897-676aaebedc10&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-21T17:07:16.000Z"
+        },
+        {
           "title": "Capital One to buy Cars.com for about $993 million",
           "link": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
           "source": "CNBC",
-          "published": "2026-12-21T14:43:00.000Z"
+          "published": "2026-12-21T16:36:03.000Z"
         },
         {
           "title": "Dow, S&P 500 and Nasdaq open higher — set to climb for a fourth day",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=0322a2c6-d479-40e9-af05-dc65cc58e0ae&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-21T14:30:49.000Z"
-        },
-        {
-          "title": "Economic data: GDP, consumer data come this week. Then Santa.",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f89458e6-472d-4232-9a3f-60aeb536c87c&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-21T12:00:50.000Z"
         }
       ]
     },
@@ -54,6 +54,12 @@
       "key": "tech",
       "name": "Tech",
       "items": [
+        {
+          "title": "We may have spotted a cluster of the Universe's first stars",
+          "link": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/",
+          "source": "Ars Technica",
+          "published": "2026-12-21T16:54:31.000Z"
+        },
         {
           "title": "Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe",
           "link": "https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe/",
@@ -65,12 +71,6 @@
           "link": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
           "source": "The Verge",
           "published": "2026-12-21T15:45:26.000Z"
-        },
-        {
-          "title": "The AirPods Max 2 are still down to their lowest price",
-          "link": "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale",
-          "source": "The Verge",
-          "published": "2026-12-21T15:42:24.000Z"
         }
       ]
     }

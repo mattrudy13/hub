@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T16:20:53.631Z",
+  "updated": "2026-12-21T17:20:57.813Z",
   "failed": [],
   "channels": [
     {
@@ -95,6 +95,13 @@
       "thumb": "https://yt3.ggpht.com/ytc/AIdro_nfDvwu14-iN5YZcaLIomwno1_3oFcYTmG5_kn7SMj_nec=s88-c-k-c0x00ffffff-no-rj",
       "videos": [
         {
+          "id": "uep8xgT60ks",
+          "title": "I'M A MUSHROOM | Mycelarium",
+          "published": "2026-12-21T17:17:31Z",
+          "thumb": "https://i.ytimg.com/vi/uep8xgT60ks/mqdefault.jpg",
+          "seen": "2026-12-21T17:20:52.760Z"
+        },
+        {
           "id": "hgFoT9LceeU",
           "title": "3 SCARY GAMES #119",
           "published": "2026-12-20T19:10:26Z",
@@ -121,13 +128,6 @@
           "published": "2026-12-07T21:27:04Z",
           "thumb": "https://i.ytimg.com/vi/8SZsCqtGlzY/mqdefault.jpg",
           "seen": "2026-12-07T22:20:47.664Z"
-        },
-        {
-          "id": "BdKOLRl1RZ0",
-          "title": "3 SCARY GAMES #118",
-          "published": "2026-12-01T19:13:32Z",
-          "thumb": "https://i.ytimg.com/vi/BdKOLRl1RZ0/mqdefault.jpg",
-          "seen": "2026-12-01T19:20:47.195Z"
         }
       ]
     },
