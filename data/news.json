@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T17:20:51.914Z",
+  "updated": "2026-12-21T18:21:05.330Z",
   "failed": [],
   "sections": [
     {
@@ -7,16 +7,16 @@
       "name": "US & World",
       "items": [
         {
+          "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+          "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-21T17:47:35.000Z"
+        },
+        {
           "title": "Greenland's PM says plan made in case he was seized by US",
           "link": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-21T16:47:35.000Z"
-        },
-        {
-          "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
-          "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-21T16:45:04.000Z"
         },
         {
           "title": "U.S. Soccer names Roberto Martínez as head coach of the men's national team",
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
+          "title": "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
+          "link": "https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale",
+          "source": "The Verge",
+          "published": "2026-12-21T17:57:29.000Z"
+        },
+        {
+          "title": "Coinbase customers’ identity verification data was exposed in a data breach",
+          "link": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+          "source": "The Verge",
+          "published": "2026-12-21T17:22:16.000Z"
+        },
+        {
           "title": "We may have spotted a cluster of the Universe's first stars",
           "link": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/",
           "source": "Ars Technica",
           "published": "2026-12-21T16:54:31.000Z"
-        },
-        {
-          "title": "Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe",
-          "link": "https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe/",
-          "source": "Ars Technica",
-          "published": "2026-12-21T16:00:33.000Z"
-        },
-        {
-          "title": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
-          "link": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
-          "source": "The Verge",
-          "published": "2026-12-21T15:45:26.000Z"
         }
       ]
     }
