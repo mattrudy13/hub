@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T11:21:04.263Z",
+  "updated": "2026-12-21T12:21:12.392Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
+          "title": "GOP-led Congress tackles its last priorities. And, Israel's protests turn violent",
+          "link": "https://www.npr.org/2026/12/21/g-s1-160662/gop-led-congress-tackles-its-last-priorities-and-israels-protests-turn-violent",
+          "source": "NPR",
+          "published": "2026-12-21T12:10:21.000Z"
+        },
+        {
+          "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
+          "link": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
+          "source": "NPR",
+          "published": "2026-12-21T12:00:25.000Z"
+        },
+        {
           "title": "European investigators to help Serbia establish cause of deadly explosion",
           "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-21T10:36:32.000Z"
-        },
-        {
-          "title": "How Trump administration visa policy has led to a new wave of family separations",
-          "link": "https://www.npr.org/2026/12/21/nx-s1-6079965/visa-pause-trump-administration-family-separations",
-          "source": "NPR",
-          "published": "2026-12-21T10:00:00.000Z"
-        },
-        {
-          "title": "'Monumental' midterm leaves lessons, questions heading into presidential election",
-          "link": "https://www.npr.org/2026/12/21/nx-s1-6053024/election-results-lessons-democrats-republicans",
-          "source": "NPR",
-          "published": "2026-12-21T10:00:00.000Z"
+          "published": "2026-12-21T11:55:17.000Z"
         }
       ]
     },
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
+          "title": "Economic data: GDP, consumer data come this week. Then Santa.",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f89458e6-472d-4232-9a3f-60aeb536c87c&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-21T12:00:50.000Z"
+        },
+        {
           "title": "Three charts that depict Micron’s money-making metamorphosis",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=4df28666-4c67-4eb2-84f9-1450ac7fbfb1&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-20T15:23:04.000Z"
-        },
-        {
-          "title": "It’s rare for stocks to fall 5% in December and then turn positive. Stay tuned.",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a87f211c-aaf3-4359-b97f-539796b06a3c&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-20T15:13:20.000Z"
         },
         {
           "title": "Airlines bet on the rich like never before to fuel profits for years to come",
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-          "source": "The Verge",
-          "published": "2026-12-21T02:03:04.000Z"
-        },
-        {
-          "title": "The Verge’s 2026 holiday gift guide",
-          "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
-          "source": "The Verge",
-          "published": "2026-12-20T18:00:00.000Z"
-        },
-        {
-          "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
-          "link": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+          "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+          "link": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
           "source": "Ars Technica",
-          "published": "2026-12-20T12:05:36.000Z"
+          "published": "2026-12-21T12:00:51.000Z"
+        },
+        {
+          "title": "When we look at AI all we see is ourselves",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+          "source": "The Verge",
+          "published": "2026-12-21T12:00:00.000Z"
+        },
+        {
+          "title": "We’re getting a Halo movie and Warcraft TV series",
+          "link": "https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series",
+          "source": "The Verge",
+          "published": "2026-12-21T11:53:59.000Z"
         }
       ]
     }
