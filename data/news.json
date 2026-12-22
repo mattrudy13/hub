@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T12:20:48.849Z",
+  "updated": "2026-12-22T13:20:52.100Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "119th Congress comes to a close. And, Trump aims to expand federal childcare program",
-          "link": "https://www.npr.org/2026/12/22/g-s1-160794/up-first-newsletter-119th-congress-trump-gadi-eisenkot-subsidies-stay-at-home-parents",
+          "title": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks",
+          "link": "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks",
           "source": "NPR",
-          "published": "2026-12-22T12:16:06.000Z"
+          "published": "2026-12-22T13:10:33.000Z"
         },
         {
-          "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-          "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+          "title": "Serbia blast death toll rises to 20 as Russia denies involvement",
+          "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-22T11:42:30.000Z"
+          "published": "2026-12-22T12:57:35.000Z"
         },
         {
-          "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-          "link": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
+          "title": "Iran blames US for deadly drone strike in Iraq",
+          "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-22T11:40:09.000Z"
+          "published": "2026-12-22T12:47:13.000Z"
         }
       ]
     },
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
+          "title": "Economic calendar: Consumer-confidence data comes out at 10 a.m.",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=658e27ac-a30a-4fbb-8922-5f09572ae4fc&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-22T12:31:37.000Z"
+        },
+        {
           "title": "These 13 bargain stocks may be prime plays on the AI buildout",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5b8585eb-04d2-4835-8670-e1a3161d281e&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-22T00:23:20.000Z"
-        },
-        {
-          "title": "Here's the best use for SpaceX shares that are now hitting ‘Trump accounts’",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=acfcca1a-973d-4a6d-ac09-29e1cc0c7d73&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-21T23:32:26.000Z"
         },
         {
           "title": "Capital One to buy Cars.com for about $993 million",
@@ -55,16 +55,16 @@
       "name": "Tech",
       "items": [
         {
-          "title": "The smart home in 2026 was all talk",
-          "link": "https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk",
+          "title": "Xbox is down, stopping users from signing in and playing games",
+          "link": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
           "source": "The Verge",
-          "published": "2026-12-22T12:00:00.000Z"
+          "published": "2026-12-22T13:07:33.000Z"
         },
         {
-          "title": "Meta Muses can now talk to each other",
-          "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+          "title": "The Arc browser is dead. It’s also everywhere",
+          "link": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy",
           "source": "The Verge",
-          "published": "2026-12-22T10:41:22.000Z"
+          "published": "2026-12-22T13:00:00.000Z"
         },
         {
           "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
