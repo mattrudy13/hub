@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T17:36:07.177Z",
+  "updated": "2026-12-22T18:20:54.438Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
+          "title": "Trump announces deal to sell Red Cross building to his library foundation",
+          "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-22T18:10:32.000Z"
+        },
+        {
           "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
           "link": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-22T17:24:24.000Z"
+          "published": "2026-12-22T18:05:19.000Z"
         },
         {
-          "title": "Democrats vow to block sale of American Red Cross HQ to Trump library foundation",
-          "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-22T17:17:06.000Z"
-        },
-        {
-          "title": "OpenAI agents wrote poetry and organized a 'wedding'",
-          "link": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
+          "title": "CDC releases a measles-response plan, but it's short on specifics",
+          "link": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
           "source": "NPR",
-          "published": "2026-12-22T16:12:09.000Z"
+          "published": "2026-12-22T17:51:18.000Z"
         }
       ]
     },
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
+          "title": "Nvidia, other chip stocks slide after Congress passes export-control legislation",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=0b0657ae-ad59-45a8-afd7-7025d6f3bda0&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-22T17:54:30.000Z"
+        },
+        {
           "title": "Jensen Huang details Nvidia's plan in case he's 'hit by a bus'",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=fd5f701d-254e-4757-94f1-69d0d2c14322&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-22T16:47:24.000Z"
-        },
-        {
-          "title": "Surging AI debt is driving up mortgage rates — and 2027 looks rough",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=9b85d7eb-9e70-4639-9d33-85fa54f2c364&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-22T16:16:59.000Z"
         },
         {
           "title": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
@@ -55,6 +55,12 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026",
+          "link": "https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale",
+          "source": "The Verge",
+          "published": "2026-12-22T17:49:44.000Z"
+        },
+        {
           "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
           "link": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
           "source": "Ars Technica",
@@ -65,12 +71,6 @@
           "link": "https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale",
           "source": "The Verge",
           "published": "2026-12-22T16:00:00.000Z"
-        },
-        {
-          "title": "Uh-oh—Congress is no longer reaffirming support for its favorite rocket",
-          "link": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/",
-          "source": "Ars Technica",
-          "published": "2026-12-22T15:22:25.000Z"
         }
       ]
     }

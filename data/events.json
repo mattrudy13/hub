@@ -1,23 +1,9 @@
 {
-  "updated": "2026-12-22T17:36:09.599Z",
-  "from": "2026-12-22T17:36:09Z",
-  "to": "2027-01-05T17:36:09Z",
+  "updated": "2026-12-22T18:20:59.848Z",
+  "from": "2026-12-22T18:20:59Z",
+  "to": "2027-01-05T18:20:59Z",
   "radiusMiles": 25,
   "events": [
-    {
-      "id": "Z7r9jZ1AA7doZ",
-      "name": "Old Dominion Monarchs Mens Basketball vs. The Apprentice School Builders Mens Basketball",
-      "date": "2026-12-22",
-      "time": "13:00",
-      "status": "onsale",
-      "kind": "Sports",
-      "genre": "Basketball",
-      "venue": "Chartway Arena at Ted Constant Convocation Center",
-      "city": "Norfolk",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7doZ",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/c/8d5/f95bdd17-1d94-4e98-9295-641e4db558d5_105621_RETINA_PORTRAIT_16_9.jpg"
-    },
     {
       "id": "vv1AvZk3oGkdLJ4wK",
       "name": "World Ballet Company: The Nutcracker with a Live Orchestra ",
