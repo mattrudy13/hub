@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T21:21:07.786Z",
+  "updated": "2026-12-22T22:21:02.313Z",
   "failed": [],
   "sections": [
     {
@@ -7,16 +7,16 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Trump confirms deal to sell historic building near White House to his library foundation",
-          "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+          "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+          "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-22T21:08:21.000Z"
+          "published": "2026-12-22T22:17:03.000Z"
         },
         {
-          "title": "What we know about Ukraine's new ballistic missile",
-          "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+          "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+          "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-22T20:04:03.000Z"
+          "published": "2026-12-22T21:32:03.000Z"
         },
         {
           "title": "CDC releases a measles-response plan, but it's short on specifics",
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
+          "title": "SpaceX achieves its ‘holy grail’ — and Wall Street should pay attention",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=3e462bcd-5e90-4e05-a44d-ea1af558812c&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-22T22:16:33.000Z"
+        },
+        {
+          "title": "‘Jarring’ new forecast shows Social Security’s insolvency arriving even earlier",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=39ca3c03-73e6-4e63-bee5-05de5e68b296&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-22T21:37:15.000Z"
+        },
+        {
           "title": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
           "link": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
           "source": "CNBC",
           "published": "2026-12-22T21:19:22.000Z"
-        },
-        {
-          "title": "Dow ends flat, Nasdaq sharply lower as chip stocks fall on new export controls",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=682a1b02-8d21-4248-944b-eb7e457000c0&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-22T21:06:23.000Z"
-        },
-        {
-          "title": "Nasdaq leading stocks lower in final hour as rebound rally runs out of steam",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=1a86c150-46c4-4cbe-ad08-96d85607aac7&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-22T20:09:05.000Z"
         }
       ]
     },
