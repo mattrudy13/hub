@@ -1,23 +1,9 @@
 {
-  "updated": "2026-12-22T04:20:57.565Z",
-  "from": "2026-12-22T04:20:56Z",
-  "to": "2027-01-05T04:20:56Z",
+  "updated": "2026-12-22T05:20:59.252Z",
+  "from": "2026-12-22T05:20:58Z",
+  "to": "2027-01-05T05:20:58Z",
   "radiusMiles": 25,
   "events": [
-    {
-      "id": "vv168vPut83Z75C51",
-      "name": "BayPort Credit Union Holiday Trail of Lights",
-      "date": "2026-12-21",
-      "time": null,
-      "status": "offsale",
-      "kind": "Other",
-      "genre": "Holiday",
-      "venue": "Virginia Aquarium",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/bayport-credit-union-holiday-trail-of-virginia-beach-virginia-12-21-2026/event/010065369412ADA9",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/a/cfd/a9f98386-edad-4051-94f7-f1d811ea1cfd_RETINA_PORTRAIT_16_9.jpg"
-    },
     {
       "id": "Z7r9jZ1AA7doZ",
       "name": "Old Dominion Monarchs Mens Basketball vs. The Apprentice School Builders Mens Basketball",
