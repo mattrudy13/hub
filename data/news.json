@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T13:20:52.100Z",
+  "updated": "2026-12-22T14:20:50.712Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks",
-          "link": "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks",
+          "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+          "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-22T14:07:48.000Z"
+        },
+        {
+          "title": "China and EU criticise US move to restrict AI chip exports",
+          "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-22T14:04:29.000Z"
+        },
+        {
+          "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
+          "link": "https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule",
           "source": "NPR",
-          "published": "2026-12-22T13:10:33.000Z"
-        },
-        {
-          "title": "Serbia blast death toll rises to 20 as Russia denies involvement",
-          "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-22T12:57:35.000Z"
-        },
-        {
-          "title": "Iran blames US for deadly drone strike in Iraq",
-          "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-22T12:47:13.000Z"
+          "published": "2026-12-22T13:30:00.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Xbox is down, stopping users from signing in and playing games",
-          "link": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
-          "source": "The Verge",
-          "published": "2026-12-22T13:07:33.000Z"
-        },
-        {
-          "title": "The Arc browser is dead. It’s also everywhere",
-          "link": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy",
-          "source": "The Verge",
-          "published": "2026-12-22T13:00:00.000Z"
-        },
-        {
-          "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
-          "link": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
+          "title": "\"Pervert glasses\" are just the start of the wearable surveillance nightmare",
+          "link": "https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/",
           "source": "Ars Technica",
-          "published": "2026-12-22T03:49:39.000Z"
+          "published": "2026-12-22T14:12:21.000Z"
+        },
+        {
+          "title": "Hyrule comes to life in the first Legend of Zelda movie trailer",
+          "link": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
+          "source": "The Verge",
+          "published": "2026-12-22T14:09:36.000Z"
+        },
+        {
+          "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+          "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+          "source": "The Verge",
+          "published": "2026-12-22T13:27:18.000Z"
         }
       ]
     }
