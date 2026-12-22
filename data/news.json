@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T09:10:48.622Z",
+  "updated": "2026-12-22T11:20:54.458Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "India bans foreigners from joining anti-government protests",
-          "link": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-22T07:46:08.000Z"
-        },
-        {
-          "title": "2 SpaceX shares arrive in millions of Trump Accounts for children",
-          "link": "https://www.npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children",
+          "title": "AI made 2026 stranger than science fiction. Here's why 2027 could be even weirder",
+          "link": "https://www.npr.org/sections/planet-money/2026/12/22/g-s1-160433/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder",
           "source": "NPR",
-          "published": "2026-12-22T07:19:02.000Z"
+          "published": "2026-12-22T11:00:00.000Z"
         },
         {
-          "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-          "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+          "title": "How 'compute' went from a verb to the tech industry's favorite noun",
+          "link": "https://www.npr.org/2026/12/22/nx-s1-6078859/compute-meaning-ai",
+          "source": "NPR",
+          "published": "2026-12-22T11:00:00.000Z"
+        },
+        {
+          "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+          "link": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-22T06:54:51.000Z"
+          "published": "2026-12-22T09:13:47.000Z"
         }
       ]
     },
@@ -55,6 +55,12 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Meta Muses can now talk to each other",
+          "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+          "source": "The Verge",
+          "published": "2026-12-22T10:41:22.000Z"
+        },
+        {
           "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
           "link": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
           "source": "Ars Technica",
@@ -65,12 +71,6 @@
           "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
           "source": "The Verge",
           "published": "2026-12-21T23:05:26.000Z"
-        },
-        {
-          "title": "Congress approves warrantless surveillance — but swears change is coming",
-          "link": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
-          "source": "The Verge",
-          "published": "2026-12-21T22:37:01.000Z"
         }
       ]
     }
