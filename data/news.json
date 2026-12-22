@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T14:20:50.712Z",
+  "updated": "2026-12-22T15:20:52.929Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-          "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+          "title": "Major Xbox outage stops some gamers from logging in and playing games",
+          "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-22T14:07:48.000Z"
+          "published": "2026-12-22T15:01:38.000Z"
+        },
+        {
+          "title": "As famine looms, the people of the world's youngest nation are losing hope",
+          "link": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
+          "source": "NPR",
+          "published": "2026-12-22T14:43:21.000Z"
         },
         {
           "title": "China and EU criticise US move to restrict AI chip exports",
           "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-22T14:04:29.000Z"
-        },
-        {
-          "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
-          "link": "https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule",
-          "source": "NPR",
-          "published": "2026-12-22T13:30:00.000Z"
+          "published": "2026-12-22T14:38:28.000Z"
         }
       ]
     },
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
+          "title": "Dow, S&P 500 and Nasdaq see mixed start as rebound rally runs out of steam",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c4d774fc-324f-472b-95cc-0a28bb7efbe9&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-22T14:31:27.000Z"
+        },
+        {
           "title": "Economic calendar: Consumer-confidence data comes out at 10 a.m.",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=658e27ac-a30a-4fbb-8922-5f09572ae4fc&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-22T12:31:37.000Z"
-        },
-        {
-          "title": "These 13 bargain stocks may be prime plays on the AI buildout",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5b8585eb-04d2-4835-8670-e1a3161d281e&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-22T00:23:20.000Z"
         },
         {
           "title": "Capital One to buy Cars.com for about $993 million",
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
+          "title": "FTC sues Roblox for allegedly misleading parents about child safety",
+          "link": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
+          "source": "The Verge",
+          "published": "2026-12-22T15:19:40.000Z"
+        },
+        {
+          "title": "Cheap stuff that doesn’t suck, take 4",
+          "link": "https://www.theverge.com/gadgets/1059105/cheap-gadgets-tech-under-50-controllers-chargers-bluetooth-trackers",
+          "source": "The Verge",
+          "published": "2026-12-22T14:44:11.000Z"
+        },
+        {
           "title": "\"Pervert glasses\" are just the start of the wearable surveillance nightmare",
           "link": "https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/",
           "source": "Ars Technica",
           "published": "2026-12-22T14:12:21.000Z"
-        },
-        {
-          "title": "Hyrule comes to life in the first Legend of Zelda movie trailer",
-          "link": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
-          "source": "The Verge",
-          "published": "2026-12-22T14:09:36.000Z"
-        },
-        {
-          "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-          "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-          "source": "The Verge",
-          "published": "2026-12-22T13:27:18.000Z"
         }
       ]
     }
