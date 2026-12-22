@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T18:20:54.438Z",
+  "updated": "2026-12-22T19:21:11.212Z",
   "failed": [],
   "sections": [
     {
@@ -7,10 +7,10 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Trump announces deal to sell Red Cross building to his library foundation",
+          "title": "Trump confirms deal to sell historic building near White House to his library foundation",
           "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-22T18:10:32.000Z"
+          "published": "2026-12-22T18:59:35.000Z"
         },
         {
           "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
+          "title": "Cybersecurity is the next big AI trade after an ‘unprecedented’ wave of attacks",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d80422f0-12a3-4b26-83c8-6f1d787df766&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-22T18:32:54.000Z"
+        },
+        {
           "title": "Nvidia, other chip stocks slide after Congress passes export-control legislation",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=0b0657ae-ad59-45a8-afd7-7025d6f3bda0&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-22T17:54:30.000Z"
-        },
-        {
-          "title": "Jensen Huang details Nvidia's plan in case he's 'hit by a bus'",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=fd5f701d-254e-4757-94f1-69d0d2c14322&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-22T16:47:24.000Z"
         },
         {
           "title": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
