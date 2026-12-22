@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T05:20:58.658Z",
+  "updated": "2026-12-22T09:10:52.222Z",
   "failed": [],
   "channels": [
     {
@@ -8,6 +8,13 @@
       "name": "Squeex VODs",
       "thumb": "https://yt3.ggpht.com/wKlKj0Xf1dGiQX6cdNQ4GYlTi_Mkkq-fT3s3Pqd2Qy_PKAKB2V6hROocAQHfLtXsI8puC_Aorg=s88-c-k-c0x00ffffff-no-rj",
       "videos": [
+        {
+          "id": "cgWipZa8-0s",
+          "title": "Squeex plays Detroit: Become Human (2)",
+          "published": "2026-12-22T06:45:44Z",
+          "thumb": "https://i.ytimg.com/vi/cgWipZa8-0s/mqdefault.jpg",
+          "seen": "2026-12-22T09:10:49.682Z"
+        },
         {
           "id": "UvINO1U7VJo",
           "title": "I'm too old for this... (Krillion, Daily Games, Chat Recap 2026)",
@@ -35,13 +42,6 @@
           "published": "2026-12-18T16:27:20Z",
           "thumb": "https://i.ytimg.com/vi/B2cmtOxDqTI/mqdefault.jpg",
           "seen": "2026-12-18T17:21:13.832Z"
-        },
-        {
-          "id": "Q-8i0sdH5z0",
-          "title": "Driving truck to make a buck (this is gonna $uck)",
-          "published": "2026-12-16T02:59:28Z",
-          "thumb": "https://i.ytimg.com/vi/Q-8i0sdH5z0/mqdefault.jpg",
-          "seen": "2026-12-16T03:20:56.603Z"
         }
       ]
     },
