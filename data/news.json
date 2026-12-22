@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T15:20:52.929Z",
+  "updated": "2026-12-22T16:20:50.826Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Major Xbox outage stops some gamers from logging in and playing games",
-          "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-22T15:01:38.000Z"
-        },
-        {
-          "title": "As famine looms, the people of the world's youngest nation are losing hope",
-          "link": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
+          "title": "OpenAI agents wrote poetry and organized a 'wedding'",
+          "link": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
           "source": "NPR",
-          "published": "2026-12-22T14:43:21.000Z"
+          "published": "2026-12-22T16:12:09.000Z"
         },
         {
-          "title": "China and EU criticise US move to restrict AI chip exports",
-          "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+          "title": "Six members of Maradona's medical team guilty of contributing to his death",
+          "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-22T14:38:28.000Z"
+          "published": "2026-12-22T15:51:34.000Z"
+        },
+        {
+          "title": "Red Cross says there is 'no mechanism' to sell its D.C. HQ to Trump's foundation",
+          "link": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
+          "source": "NPR",
+          "published": "2026-12-22T15:48:40.000Z"
         }
       ]
     },
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
+          "title": "Surging AI debt is driving up mortgage rates — and 2027 looks rough",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=9b85d7eb-9e70-4639-9d33-85fa54f2c364&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-22T16:16:59.000Z"
+        },
+        {
+          "title": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
+          "link": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
+          "source": "CNBC",
+          "published": "2026-12-22T15:46:19.000Z"
+        },
+        {
           "title": "Dow, S&P 500 and Nasdaq see mixed start as rebound rally runs out of steam",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c4d774fc-324f-472b-95cc-0a28bb7efbe9&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-22T14:31:27.000Z"
-        },
-        {
-          "title": "Economic calendar: Consumer-confidence data comes out at 10 a.m.",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=658e27ac-a30a-4fbb-8922-5f09572ae4fc&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-22T12:31:37.000Z"
-        },
-        {
-          "title": "Capital One to buy Cars.com for about $993 million",
-          "link": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-          "source": "CNBC",
-          "published": "2026-12-21T21:05:55.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Amazon is now knocking more than 80 percent off select streaming services",
+          "link": "https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale",
+          "source": "The Verge",
+          "published": "2026-12-22T16:00:00.000Z"
+        },
+        {
+          "title": "Uh-oh—Congress is no longer reaffirming support for its favorite rocket",
+          "link": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/",
+          "source": "Ars Technica",
+          "published": "2026-12-22T15:22:25.000Z"
+        },
+        {
           "title": "FTC sues Roblox for allegedly misleading parents about child safety",
           "link": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
           "source": "The Verge",
           "published": "2026-12-22T15:19:40.000Z"
-        },
-        {
-          "title": "Cheap stuff that doesn’t suck, take 4",
-          "link": "https://www.theverge.com/gadgets/1059105/cheap-gadgets-tech-under-50-controllers-chargers-bluetooth-trackers",
-          "source": "The Verge",
-          "published": "2026-12-22T14:44:11.000Z"
-        },
-        {
-          "title": "\"Pervert glasses\" are just the start of the wearable surveillance nightmare",
-          "link": "https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/",
-          "source": "Ars Technica",
-          "published": "2026-12-22T14:12:21.000Z"
         }
       ]
     }
