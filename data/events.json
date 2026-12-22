@@ -1,23 +1,9 @@
 {
-  "updated": "2026-12-21T23:20:57.218Z",
-  "from": "2026-12-21T23:20:56Z",
-  "to": "2027-01-04T23:20:56Z",
+  "updated": "2026-12-22T00:20:53.158Z",
+  "from": "2026-12-22T00:20:52Z",
+  "to": "2027-01-05T00:20:52Z",
   "radiusMiles": 25,
   "events": [
-    {
-      "id": "vv1AvZk3oGkdLPgwd",
-      "name": "World Ballet Company: The Nutcracker with a Live Orchestra ",
-      "date": "2026-12-21",
-      "time": "19:00",
-      "status": "onsale",
-      "kind": "Arts",
-      "genre": "Dance",
-      "venue": "Harrison Opera House",
-      "city": "Norfolk",
-      "url": "https://www.ticketmaster.com/world-ballet-company-the-nutcracker-with-norfolk-virginia-12-21-2026/event/01006491DF975C83",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/a/ebe/b76ccc52-aee4-40e1-91c3-c44c7110eebe_RETINA_PORTRAIT_16_9.jpg"
-    },
     {
       "id": "vv168vPut83Z75C51",
       "name": "BayPort Credit Union Holiday Trail of Lights",
