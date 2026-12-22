@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T20:20:50.481Z",
+  "updated": "2026-12-22T21:21:07.786Z",
   "failed": [],
   "sections": [
     {
@@ -10,13 +10,13 @@
           "title": "Trump confirms deal to sell historic building near White House to his library foundation",
           "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-22T19:51:49.000Z"
+          "published": "2026-12-22T21:08:21.000Z"
         },
         {
-          "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
-          "link": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
+          "title": "What we know about Ukraine's new ballistic missile",
+          "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-22T18:05:19.000Z"
+          "published": "2026-12-22T20:04:03.000Z"
         },
         {
           "title": "CDC releases a measles-response plan, but it's short on specifics",
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
+          "title": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
+          "link": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
+          "source": "CNBC",
+          "published": "2026-12-22T21:19:22.000Z"
+        },
+        {
+          "title": "Dow ends flat, Nasdaq sharply lower as chip stocks fall on new export controls",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=682a1b02-8d21-4248-944b-eb7e457000c0&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-22T21:06:23.000Z"
+        },
+        {
           "title": "Nasdaq leading stocks lower in final hour as rebound rally runs out of steam",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=1a86c150-46c4-4cbe-ad08-96d85607aac7&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-22T20:09:05.000Z"
-        },
-        {
-          "title": "Cybersecurity is the next big AI trade after an ‘unprecedented’ wave of attacks",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d80422f0-12a3-4b26-83c8-6f1d787df766&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-22T18:32:54.000Z"
-        },
-        {
-          "title": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
-          "link": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
-          "source": "CNBC",
-          "published": "2026-12-22T15:46:19.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "US unseals indictment unmasking two allegedly key ShinyHunters hackers",
-          "link": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
+          "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
+          "link": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
           "source": "Ars Technica",
-          "published": "2026-12-22T19:55:05.000Z"
+          "published": "2026-12-22T20:54:28.000Z"
+        },
+        {
+          "title": "An 8-year-old Linux kernel flaw gives attackers root access",
+          "link": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
+          "source": "Ars Technica",
+          "published": "2026-12-22T20:30:45.000Z"
         },
         {
           "title": "Mathematicians challenge OpenAI to show its receipts",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
           "source": "The Verge",
           "published": "2026-12-22T19:43:10.000Z"
-        },
-        {
-          "title": "Xbox service is ‘back to normal’ after this morning’s outage",
-          "link": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
-          "source": "The Verge",
-          "published": "2026-12-22T19:33:44.000Z"
         }
       ]
     }
