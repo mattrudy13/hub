@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T16:20:50.826Z",
+  "updated": "2026-12-22T17:20:51.950Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
+          "title": "Democrats vow to block sale of American Red Cross HQ to Trump library foundation",
+          "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-22T17:17:06.000Z"
+        },
+        {
+          "title": "Houthis and Yemen government trade blame after strike kills 17",
+          "link": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-22T17:11:51.000Z"
+        },
+        {
           "title": "OpenAI agents wrote poetry and organized a 'wedding'",
           "link": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
           "source": "NPR",
           "published": "2026-12-22T16:12:09.000Z"
-        },
-        {
-          "title": "Six members of Maradona's medical team guilty of contributing to his death",
-          "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-22T15:51:34.000Z"
-        },
-        {
-          "title": "Red Cross says there is 'no mechanism' to sell its D.C. HQ to Trump's foundation",
-          "link": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
-          "source": "NPR",
-          "published": "2026-12-22T15:48:40.000Z"
         }
       ]
     },
@@ -30,6 +30,12 @@
       "key": "business",
       "name": "Business",
       "items": [
+        {
+          "title": "Jensen Huang details Nvidia's plan in case he's 'hit by a bus'",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=fd5f701d-254e-4757-94f1-69d0d2c14322&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-22T16:47:24.000Z"
+        },
         {
           "title": "Surging AI debt is driving up mortgage rates — and 2027 looks rough",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=9b85d7eb-9e70-4639-9d33-85fa54f2c364&mod=mw_rss_bulletins",
@@ -41,12 +47,6 @@
           "link": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
           "source": "CNBC",
           "published": "2026-12-22T15:46:19.000Z"
-        },
-        {
-          "title": "Dow, S&P 500 and Nasdaq see mixed start as rebound rally runs out of steam",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c4d774fc-324f-472b-95cc-0a28bb7efbe9&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-22T14:31:27.000Z"
         }
       ]
     },
