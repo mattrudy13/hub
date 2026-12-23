@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T16:20:50.441Z",
+  "updated": "2026-12-23T17:20:50.257Z",
   "failed": [],
   "sections": [
     {
@@ -7,16 +7,16 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-          "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+          "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+          "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-23T16:02:19.000Z"
+          "published": "2026-12-23T16:56:28.000Z"
         },
         {
-          "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-          "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+          "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+          "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-23T15:26:37.000Z"
+          "published": "2026-12-23T16:54:36.000Z"
         },
         {
           "title": "Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II",
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
+          "title": "Rare-earth stocks surge as China weighs mineral-export ban",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=76ca830a-a479-4f97-a823-a83dea94e141&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-23T17:10:12.000Z"
+        },
+        {
           "title": "We may be stuck with 7%-plus mortgage rates in 2027. And AI deserves some blame.",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=50179fd4-2da6-4a13-b14a-1cdbbe5662a3&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-23T16:17:47.000Z"
-        },
-        {
-          "title": "Why major retailers are quietly patenting ‘surveillance pricing’ tech",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=532b1b81-7f06-4e42-8db2-31b5ef1b6945&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-23T15:20:46.000Z"
         },
         {
           "title": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
@@ -55,7 +55,13 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Anthropic’s AI models could get better at evading oversight, AI safety researchers warn",
+          "title": "Samsung’s new stove will watch your pot so it doesn’t boil over",
+          "link": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
+          "source": "The Verge",
+          "published": "2026-12-23T16:46:55.000Z"
+        },
+        {
+          "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
           "source": "The Verge",
           "published": "2026-12-23T16:07:21.000Z"
@@ -65,12 +71,6 @@
           "link": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
           "source": "Ars Technica",
           "published": "2026-12-23T16:01:07.000Z"
-        },
-        {
-          "title": "2026, shipped",
-          "link": "https://www.theverge.com/verge-product-updates/1060629/2026-shipped",
-          "source": "The Verge",
-          "published": "2026-12-23T16:00:00.000Z"
         }
       ]
     }
