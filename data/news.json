@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-23T17:20:50.257Z",
+  "updated": "2026-12-23T18:20:49.937Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
+          "link": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel",
+          "source": "NPR",
+          "published": "2026-12-23T17:19:49.000Z"
+        },
         {
           "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
           "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
@@ -17,12 +23,6 @@
           "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-23T16:54:36.000Z"
-        },
-        {
-          "title": "Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II",
-          "link": "https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation",
-          "source": "NPR",
-          "published": "2026-12-23T15:15:40.000Z"
         }
       ]
     },
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
-          "title": "Rare-earth stocks surge as China weighs mineral-export ban",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=76ca830a-a479-4f97-a823-a83dea94e141&mod=mw_rss_bulletins",
+          "title": "Software engineers face an AI identity crisis: ‘No one’s writing code anymore’",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=61fc0e4a-0a12-4be3-bc10-dcd027ffcec7&mod=mw_rss_bulletins",
           "source": "MarketWatch",
-          "published": "2026-12-23T17:10:12.000Z"
+          "published": "2026-12-23T18:14:35.000Z"
         },
         {
-          "title": "We may be stuck with 7%-plus mortgage rates in 2027. And AI deserves some blame.",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=50179fd4-2da6-4a13-b14a-1cdbbe5662a3&mod=mw_rss_bulletins",
+          "title": "Old-school stocks Kodak and Xerox are back in fashion. Here’s why.",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=1e1ce532-eac1-426a-a1b3-c943ef49f2b9&mod=mw_rss_bulletins",
           "source": "MarketWatch",
-          "published": "2026-12-23T16:17:47.000Z"
+          "published": "2026-12-23T17:22:39.000Z"
         },
         {
           "title": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Hundreds of papers include randomly generated data",
+          "link": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+          "source": "Ars Technica",
+          "published": "2026-12-23T17:50:51.000Z"
+        },
+        {
+          "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+          "link": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+          "source": "Ars Technica",
+          "published": "2026-12-23T17:22:03.000Z"
+        },
+        {
           "title": "Samsung’s new stove will watch your pot so it doesn’t boil over",
           "link": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
           "source": "The Verge",
           "published": "2026-12-23T16:46:55.000Z"
-        },
-        {
-          "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-          "source": "The Verge",
-          "published": "2026-12-23T16:07:21.000Z"
-        },
-        {
-          "title": "US AI regulations, from principles to (a lack of) actions",
-          "link": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
-          "source": "Ars Technica",
-          "published": "2026-12-23T16:01:07.000Z"
         }
       ]
     }
