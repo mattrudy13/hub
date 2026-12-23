@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-23T18:20:49.937Z",
+  "updated": "2026-12-23T19:08:46.239Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+          "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-23T18:43:15.000Z"
+        },
         {
           "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
           "link": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel",
@@ -17,12 +23,6 @@
           "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-23T16:56:28.000Z"
-        },
-        {
-          "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
-          "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-23T16:54:36.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Hundreds of papers include randomly generated data",
-          "link": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+          "title": "Europe's BepiColombo spacecraft finds another obstacle on rocky ride to Mercury",
+          "link": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
           "source": "Ars Technica",
-          "published": "2026-12-23T17:50:51.000Z"
+          "published": "2026-12-23T19:00:10.000Z"
         },
         {
-          "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-          "link": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-          "source": "Ars Technica",
-          "published": "2026-12-23T17:22:03.000Z"
-        },
-        {
-          "title": "Samsung’s new stove will watch your pot so it doesn’t boil over",
-          "link": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
+          "title": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
+          "link": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale",
           "source": "The Verge",
-          "published": "2026-12-23T16:46:55.000Z"
+          "published": "2026-12-23T18:47:35.000Z"
+        },
+        {
+          "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+          "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+          "source": "Ars Technica",
+          "published": "2026-12-23T18:30:32.000Z"
         }
       ]
     }
