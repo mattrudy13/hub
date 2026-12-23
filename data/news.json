@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T11:38:54.727Z",
+  "updated": "2026-12-23T12:20:48.457Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
+          "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
+          "link": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
+          "source": "NPR",
+          "published": "2026-12-23T12:14:37.000Z"
+        },
+        {
+          "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+          "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-23T12:13:13.000Z"
+        },
+        {
           "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
           "link": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-23T11:09:01.000Z"
-        },
-        {
-          "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-          "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-23T10:59:03.000Z"
-        },
-        {
-          "title": "Trump upended education in America. What can a new Congress do about it?",
-          "link": "https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress",
-          "source": "NPR",
-          "published": "2026-12-23T10:00:00.000Z"
         }
       ]
     },
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
+          "title": "Economic calendar: GDP, inflation data, new-home sales",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=9c1b4842-5b6f-4c50-8d4d-86d5eafd71d4&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-23T12:15:33.000Z"
+        },
+        {
+          "title": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
+          "link": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html",
+          "source": "CNBC",
+          "published": "2026-12-23T12:00:01.000Z"
+        },
+        {
           "title": "You could have over $400 in unused perks hiding in your subscriptions",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e3723e03-427c-44f1-a4fb-dda380caa3ce&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-22T23:02:13.000Z"
-        },
-        {
-          "title": "SpaceX achieves its ‘holy grail’ — and Wall Street should pay attention",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=3e462bcd-5e90-4e05-a44d-ea1af558812c&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-22T22:16:33.000Z"
-        },
-        {
-          "title": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
-          "link": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
-          "source": "CNBC",
-          "published": "2026-12-22T21:19:22.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "This $99 phone has a vibe-codable OS",
-          "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
-          "source": "The Verge",
-          "published": "2026-12-23T10:39:56.000Z"
-        },
-        {
-          "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
-          "link": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
+          "title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
+          "link": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
           "source": "Ars Technica",
-          "published": "2026-12-22T23:14:44.000Z"
+          "published": "2026-12-23T12:00:55.000Z"
         },
         {
-          "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+          "title": "Ars Technica's top video games of 2026",
+          "link": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/",
+          "source": "Ars Technica",
+          "published": "2026-12-23T12:00:48.000Z"
+        },
+        {
+          "title": "No human in the loop",
+          "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
           "source": "The Verge",
-          "published": "2026-12-22T22:54:35.000Z"
+          "published": "2026-12-23T12:00:00.000Z"
         }
       ]
     }
