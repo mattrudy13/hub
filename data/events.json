@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-23T23:21:02.750Z",
-  "from": "2026-12-23T23:21:02Z",
-  "to": "2027-01-06T23:21:02Z",
+  "updated": "2026-12-23T23:45:54.987Z",
+  "from": "2026-12-23T23:45:54Z",
+  "to": "2027-01-06T23:45:54Z",
   "radiusMiles": 25,
   "events": [
     {
@@ -395,6 +395,20 @@
       "url": "https://www.ticketmaster.com/waitress-touring-norfolk-virginia-01-05-2027/event/0100647EB860EDAD",
       "priceMin": null,
       "image": "https://s1.ticketm.net/dam/a/949/790418d7-1517-4339-997c-26a62eff6949_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "Z7r9jZ1AA7-13",
+      "name": "Old Dominion Monarchs Womens Basketball vs. Louisiana Lafayette Ragin Cajuns Womens Basketball",
+      "date": "2027-01-06",
+      "time": "18:30",
+      "status": "onsale",
+      "kind": "Sports",
+      "genre": "Miscellaneous",
+      "venue": "Chartway Arena at Ted Constant Convocation Center",
+      "city": "Norfolk",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7-13",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/c/093/c74cfd95-af21-4e64-9f85-47677b951093_105651_RETINA_PORTRAIT_16_9.jpg"
     }
   ]
 }
