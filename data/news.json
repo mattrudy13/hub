@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T14:20:49.842Z",
+  "updated": "2026-12-23T15:21:10.886Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
-          "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-23T13:37:26.000Z"
-        },
-        {
-          "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
-          "link": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
+          "title": "Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II",
+          "link": "https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation",
           "source": "NPR",
-          "published": "2026-12-23T12:14:37.000Z"
+          "published": "2026-12-23T15:15:40.000Z"
         },
         {
-          "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
-          "link": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+          "title": "Novelist William Kennedy, who made Albany his muse, dies at 98",
+          "link": "https://www.npr.org/2026/12/23/511471769/william-kennedy-dead",
+          "source": "NPR",
+          "published": "2026-12-23T15:06:47.000Z"
+        },
+        {
+          "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+          "link": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-23T11:09:01.000Z"
+          "published": "2026-12-23T14:08:12.000Z"
         }
       ]
     },
@@ -30,6 +30,12 @@
       "key": "business",
       "name": "Business",
       "items": [
+        {
+          "title": "Nasdaq, S&P 500 open lower, Dow climbs after latest inflation report",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2fec8155-fa4b-453b-8bea-c5b477349994&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-23T14:31:33.000Z"
+        },
         {
           "title": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
           "link": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html",
@@ -41,12 +47,6 @@
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5c77e865-bc03-4a98-b680-edbf8b985b14&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-23T13:41:01.000Z"
-        },
-        {
-          "title": "Economic calendar: GDP, inflation data, new-home sales",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=9c1b4842-5b6f-4c50-8d4d-86d5eafd71d4&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-23T12:15:33.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Werwulf is Robert Eggers’ nastiest nightmare yet",
+          "link": "https://www.theverge.com/entertainment/1058313/werwulf-review-robert-eggers",
+          "source": "The Verge",
+          "published": "2026-12-23T15:00:00.000Z"
+        },
+        {
+          "title": "Slate starts truck production, says deliveries will start in 2026",
+          "link": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/",
+          "source": "Ars Technica",
+          "published": "2026-12-23T14:41:35.000Z"
+        },
+        {
           "title": "Friend’s AI pendant is now $999 per month",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
           "source": "The Verge",
           "published": "2026-12-23T14:03:21.000Z"
-        },
-        {
-          "title": "I tested five of the latest MacBook Neo competitors — they’re surprisingly good",
-          "link": "https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review",
-          "source": "The Verge",
-          "published": "2026-12-23T13:30:00.000Z"
-        },
-        {
-          "title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
-          "link": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
-          "source": "Ars Technica",
-          "published": "2026-12-23T12:00:55.000Z"
         }
       ]
     }
