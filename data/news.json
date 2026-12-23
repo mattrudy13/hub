@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T13:20:51.613Z",
+  "updated": "2026-12-23T14:20:49.842Z",
   "failed": [],
   "sections": [
     {
@@ -7,10 +7,10 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+          "title": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
           "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-23T13:01:38.000Z"
+          "published": "2026-12-23T13:37:26.000Z"
         },
         {
           "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
+          "title": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
+          "link": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html",
+          "source": "CNBC",
+          "published": "2026-12-23T13:51:38.000Z"
+        },
+        {
+          "title": "Cheaper gas eased inflation in November, but price pressures linger",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5c77e865-bc03-4a98-b680-edbf8b985b14&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-23T13:41:01.000Z"
+        },
+        {
           "title": "Economic calendar: GDP, inflation data, new-home sales",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=9c1b4842-5b6f-4c50-8d4d-86d5eafd71d4&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-23T12:15:33.000Z"
-        },
-        {
-          "title": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
-          "link": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html",
-          "source": "CNBC",
-          "published": "2026-12-23T12:00:01.000Z"
-        },
-        {
-          "title": "You could have over $400 in unused perks hiding in your subscriptions",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e3723e03-427c-44f1-a4fb-dda380caa3ce&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-22T23:02:13.000Z"
         }
       ]
     },
@@ -55,16 +55,16 @@
       "name": "Tech",
       "items": [
         {
-          "title": "The year wearables got creepy",
-          "link": "https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap",
+          "title": "Friend’s AI pendant is now $999 per month",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
           "source": "The Verge",
-          "published": "2026-12-23T13:00:00.000Z"
+          "published": "2026-12-23T14:03:21.000Z"
         },
         {
-          "title": "Meta is glasslighting me on smart glasses privacy",
-          "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+          "title": "I tested five of the latest MacBook Neo competitors — they’re surprisingly good",
+          "link": "https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review",
           "source": "The Verge",
-          "published": "2026-12-23T12:30:00.000Z"
+          "published": "2026-12-23T13:30:00.000Z"
         },
         {
           "title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
