@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T19:08:46.239Z",
+  "updated": "2026-12-23T19:21:06.386Z",
   "failed": [],
   "sections": [
     {
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
+          "title": "AI is hungry for energy and debt. Individual investors may help feed it in 2027.",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c7440fb1-4bcc-404d-8089-f5db465537aa&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-23T19:12:21.000Z"
+        },
+        {
           "title": "Software engineers face an AI identity crisis: ‘No one’s writing code anymore’",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=61fc0e4a-0a12-4be3-bc10-dcd027ffcec7&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-23T18:14:35.000Z"
-        },
-        {
-          "title": "Old-school stocks Kodak and Xerox are back in fashion. Here’s why.",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=1e1ce532-eac1-426a-a1b3-c943ef49f2b9&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-23T17:22:39.000Z"
         },
         {
           "title": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
@@ -55,7 +55,7 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Europe's BepiColombo spacecraft finds another obstacle on rocky ride to Mercury",
+          "title": "One of the most intricate planetary missions ever stung by its own complexity",
           "link": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
           "source": "Ars Technica",
           "published": "2026-12-23T19:00:10.000Z"
