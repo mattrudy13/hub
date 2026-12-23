@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T15:21:10.886Z",
+  "updated": "2026-12-23T16:20:50.441Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
+          "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+          "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-23T16:02:19.000Z"
+        },
+        {
+          "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+          "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-23T15:26:37.000Z"
+        },
+        {
           "title": "Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II",
           "link": "https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation",
           "source": "NPR",
           "published": "2026-12-23T15:15:40.000Z"
-        },
-        {
-          "title": "Novelist William Kennedy, who made Albany his muse, dies at 98",
-          "link": "https://www.npr.org/2026/12/23/511471769/william-kennedy-dead",
-          "source": "NPR",
-          "published": "2026-12-23T15:06:47.000Z"
-        },
-        {
-          "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
-          "link": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-23T14:08:12.000Z"
         }
       ]
     },
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
-          "title": "Nasdaq, S&P 500 open lower, Dow climbs after latest inflation report",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2fec8155-fa4b-453b-8bea-c5b477349994&mod=mw_rss_bulletins",
+          "title": "We may be stuck with 7%-plus mortgage rates in 2027. And AI deserves some blame.",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=50179fd4-2da6-4a13-b14a-1cdbbe5662a3&mod=mw_rss_bulletins",
           "source": "MarketWatch",
-          "published": "2026-12-23T14:31:33.000Z"
+          "published": "2026-12-23T16:17:47.000Z"
+        },
+        {
+          "title": "Why major retailers are quietly patenting ‘surveillance pricing’ tech",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=532b1b81-7f06-4e42-8db2-31b5ef1b6945&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-23T15:20:46.000Z"
         },
         {
           "title": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
           "link": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html",
           "source": "CNBC",
           "published": "2026-12-23T13:51:38.000Z"
-        },
-        {
-          "title": "Cheaper gas eased inflation in November, but price pressures linger",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5c77e865-bc03-4a98-b680-edbf8b985b14&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-23T13:41:01.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Werwulf is Robert Eggers’ nastiest nightmare yet",
-          "link": "https://www.theverge.com/entertainment/1058313/werwulf-review-robert-eggers",
+          "title": "Anthropic’s AI models could get better at evading oversight, AI safety researchers warn",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
           "source": "The Verge",
-          "published": "2026-12-23T15:00:00.000Z"
+          "published": "2026-12-23T16:07:21.000Z"
         },
         {
-          "title": "Slate starts truck production, says deliveries will start in 2026",
-          "link": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/",
+          "title": "US AI regulations, from principles to (a lack of) actions",
+          "link": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
           "source": "Ars Technica",
-          "published": "2026-12-23T14:41:35.000Z"
+          "published": "2026-12-23T16:01:07.000Z"
         },
         {
-          "title": "Friend’s AI pendant is now $999 per month",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+          "title": "2026, shipped",
+          "link": "https://www.theverge.com/verge-product-updates/1060629/2026-shipped",
           "source": "The Verge",
-          "published": "2026-12-23T14:03:21.000Z"
+          "published": "2026-12-23T16:00:00.000Z"
         }
       ]
     }
