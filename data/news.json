@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T22:20:50.336Z",
+  "updated": "2026-12-23T23:20:56.890Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-          "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+          "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
+          "link": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-23T18:43:15.000Z"
+          "published": "2026-12-23T23:00:52.000Z"
+        },
+        {
+          "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+          "link": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-23T23:00:48.000Z"
         },
         {
           "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
           "link": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel",
           "source": "NPR",
           "published": "2026-12-23T17:19:49.000Z"
-        },
-        {
-          "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-          "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-23T16:56:28.000Z"
         }
       ]
     },
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
+          "title": "How can I get out of the annual holiday gift exchange with my friends?",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d97c97c5-0eff-49ca-bd26-b22ae3ef6403&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-23T23:13:25.000Z"
+        },
+        {
           "title": "It pays to book your spring-break flight now if you use this travel hack",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=357e764f-4be8-4c03-85f8-7ce0e147289b&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-23T22:17:04.000Z"
-        },
-        {
-          "title": "Dow reclaims 50,000, S&P 500 turns positive for December as stocks end on gains",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c6fb1a24-f5fc-4863-b563-9af3d9b72313&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-23T21:05:23.000Z"
         },
         {
           "title": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
@@ -55,6 +55,12 @@
       "name": "Tech",
       "items": [
         {
+          "title": "In Memoriam: Clint Eastwood",
+          "link": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+          "source": "Ars Technica",
+          "published": "2026-12-23T23:10:59.000Z"
+        },
+        {
           "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
           "link": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
           "source": "The Verge",
@@ -65,12 +71,6 @@
           "link": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
           "source": "The Verge",
           "published": "2026-12-23T21:09:22.000Z"
-        },
-        {
-          "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
-          "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
-          "source": "Ars Technica",
-          "published": "2026-12-23T21:00:50.000Z"
         }
       ]
     }
