@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T12:20:48.457Z",
+  "updated": "2026-12-23T13:20:51.613Z",
   "failed": [],
   "sections": [
     {
@@ -7,16 +7,16 @@
       "name": "US & World",
       "items": [
         {
+          "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+          "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-23T13:01:38.000Z"
+        },
+        {
           "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
           "link": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
           "source": "NPR",
           "published": "2026-12-23T12:14:37.000Z"
-        },
-        {
-          "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-          "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-23T12:13:13.000Z"
         },
         {
           "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
+          "title": "The year wearables got creepy",
+          "link": "https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap",
+          "source": "The Verge",
+          "published": "2026-12-23T13:00:00.000Z"
+        },
+        {
+          "title": "Meta is glasslighting me on smart glasses privacy",
+          "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+          "source": "The Verge",
+          "published": "2026-12-23T12:30:00.000Z"
+        },
+        {
           "title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
           "link": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
           "source": "Ars Technica",
           "published": "2026-12-23T12:00:55.000Z"
-        },
-        {
-          "title": "Ars Technica's top video games of 2026",
-          "link": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/",
-          "source": "Ars Technica",
-          "published": "2026-12-23T12:00:48.000Z"
-        },
-        {
-          "title": "No human in the loop",
-          "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-          "source": "The Verge",
-          "published": "2026-12-23T12:00:00.000Z"
         }
       ]
     }
