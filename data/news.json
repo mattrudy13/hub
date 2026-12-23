@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T20:20:50.978Z",
+  "updated": "2026-12-23T21:20:52.837Z",
   "failed": [],
   "sections": [
     {
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
-          "title": "Anthropic’s stock jumping 10% as analysts chart a path to more gains in 2027",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=3befa860-9b6c-4697-91ce-f64dc2e04675&mod=mw_rss_bulletins",
+          "title": "Dow reclaims 50,000, S&P 500 turns positive for December as stocks end on gains",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c6fb1a24-f5fc-4863-b563-9af3d9b72313&mod=mw_rss_bulletins",
           "source": "MarketWatch",
-          "published": "2026-12-23T19:45:52.000Z"
+          "published": "2026-12-23T21:05:23.000Z"
         },
         {
-          "title": "AI is hungry for energy and debt. Individual investors may help feed it in 2027.",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c7440fb1-4bcc-404d-8089-f5db465537aa&mod=mw_rss_bulletins",
+          "title": "Dow, S&P 500 and Nasdaq rising in final hour as stock market's rebound continues",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=8b40d82f-160d-4028-a014-8c3c5d8a583c&mod=mw_rss_bulletins",
           "source": "MarketWatch",
-          "published": "2026-12-23T19:12:21.000Z"
+          "published": "2026-12-23T20:20:07.000Z"
         },
         {
           "title": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+          "link": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+          "source": "The Verge",
+          "published": "2026-12-23T21:09:22.000Z"
+        },
+        {
+          "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+          "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+          "source": "Ars Technica",
+          "published": "2026-12-23T21:00:50.000Z"
+        },
+        {
           "title": "One of the most intricate planetary missions ever stung by its own complexity",
           "link": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
           "source": "Ars Technica",
           "published": "2026-12-23T19:00:10.000Z"
-        },
-        {
-          "title": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
-          "link": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale",
-          "source": "The Verge",
-          "published": "2026-12-23T18:47:35.000Z"
-        },
-        {
-          "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-          "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-          "source": "Ars Technica",
-          "published": "2026-12-23T18:30:32.000Z"
         }
       ]
     }
