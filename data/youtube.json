@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T16:21:06.146Z",
+  "updated": "2026-12-24T17:20:53.886Z",
   "failed": [],
   "channels": [
     {
@@ -8,6 +8,13 @@
       "name": "Squeex VODs",
       "thumb": "https://yt3.ggpht.com/wKlKj0Xf1dGiQX6cdNQ4GYlTi_Mkkq-fT3s3Pqd2Qy_PKAKB2V6hROocAQHfLtXsI8puC_Aorg=s88-c-k-c0x00ffffff-no-rj",
       "videos": [
+        {
+          "id": "UFi094hAnZY",
+          "title": "I solved healthcare (and made everyone hate me)",
+          "published": "2026-12-24T17:19:38Z",
+          "thumb": "https://i.ytimg.com/vi/UFi094hAnZY/mqdefault.jpg",
+          "seen": "2026-12-24T17:20:52.041Z"
+        },
         {
           "id": "felSrccvSKE",
           "title": "Squeex plays Detroit: Become Human (3/3)",
@@ -35,13 +42,6 @@
           "published": "2026-12-19T16:26:13Z",
           "thumb": "https://i.ytimg.com/vi/xxmAJY5xiAY/mqdefault.jpg",
           "seen": "2026-12-19T17:20:52.370Z"
-        },
-        {
-          "id": "v_dPsYsPFzM",
-          "title": "Euro Truck Simulator but everytime I crash, I drink.",
-          "published": "2026-12-18T18:57:27Z",
-          "thumb": "https://i.ytimg.com/vi/v_dPsYsPFzM/mqdefault.jpg",
-          "seen": "2026-12-18T19:20:55.537Z"
         }
       ]
     },
