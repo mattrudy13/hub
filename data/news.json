@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-24T23:05:29.377Z",
+  "updated": "2026-12-24T23:21:02.251Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+          "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-24T23:14:29.000Z"
+        },
         {
           "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
           "link": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
@@ -17,12 +23,6 @@
           "link": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
           "source": "NPR",
           "published": "2026-12-24T21:27:24.000Z"
-        },
-        {
-          "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-          "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-24T21:22:33.000Z"
         }
       ]
     },
