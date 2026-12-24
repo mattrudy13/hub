@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T11:20:50.941Z",
+  "updated": "2026-12-24T12:20:51.025Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-          "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-24T11:15:33.000Z"
-        },
-        {
-          "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-          "link": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
-          "source": "NPR",
-          "published": "2026-12-24T11:13:06.000Z"
-        },
-        {
           "title": "Ukraine and European allies call for 48-hour truce to extend into January",
           "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-24T10:53:36.000Z"
+          "published": "2026-12-24T12:14:10.000Z"
+        },
+        {
+          "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+          "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-24T12:04:53.000Z"
+        },
+        {
+          "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+          "link": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+          "source": "NPR",
+          "published": "2026-12-24T11:30:18.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-          "source": "The Verge",
-          "published": "2026-12-24T10:50:37.000Z"
-        },
-        {
-          "title": "In Memoriam: Clint Eastwood",
-          "link": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+          "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
+          "link": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
           "source": "Ars Technica",
-          "published": "2026-12-23T23:10:59.000Z"
+          "published": "2026-12-24T12:00:10.000Z"
         },
         {
-          "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
-          "link": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+          "title": "The night sky is not your server farm",
+          "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
           "source": "The Verge",
-          "published": "2026-12-23T21:40:44.000Z"
+          "published": "2026-12-24T12:00:00.000Z"
+        },
+        {
+          "title": "The FCC is retroactively banning ‘DJI white-label’ products",
+          "link": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
+          "source": "The Verge",
+          "published": "2026-12-24T11:27:03.000Z"
         }
       ]
     }
