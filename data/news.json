@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T19:20:48.466Z",
+  "updated": "2026-12-24T20:20:49.403Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
+          "title": "Small fixes helping cities like New York recover faster from heavy rains and floods",
+          "link": "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods",
+          "source": "NPR",
+          "published": "2026-12-24T19:39:49.000Z"
+        },
+        {
+          "title": "Why talk of US military action against Cuba is growing",
+          "link": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-24T19:30:36.000Z"
+        },
+        {
           "title": "Where's Santa? Follow his sleigh with US military's annual tracker",
           "link": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-24T18:08:52.000Z"
-        },
-        {
-          "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
-          "link": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-24T17:33:06.000Z"
-        },
-        {
-          "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-          "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
-          "source": "NPR",
-          "published": "2026-12-24T14:40:34.000Z"
         }
       ]
     },
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
+          "title": "Diesel drops below $5 a gallon for first time since July, easing inflation fears",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a5471530-acf3-4136-92e7-2f9fa6e6135c&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-24T19:37:59.000Z"
+        },
+        {
           "title": "Dow ends holiday-shortened session up 430 points as 'Santa rally' period begins",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=ccd5535b-fa0a-4ffd-8d93-88a018b783f5&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-24T18:06:36.000Z"
-        },
-        {
-          "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e608f1d9-2a42-4605-9bbe-68f6a15c702c&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-24T17:42:15.000Z"
         },
         {
           "title": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
