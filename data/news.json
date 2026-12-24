@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-24T22:20:50.747Z",
+  "updated": "2026-12-24T23:05:29.377Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
+          "link": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-24T22:55:49.000Z"
+        },
         {
           "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
           "link": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
@@ -17,12 +23,6 @@
           "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-24T21:22:33.000Z"
-        },
-        {
-          "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-          "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-24T20:56:02.000Z"
         }
       ]
     },
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
+          "title": "Sound smart at your holiday table with these MarketWatch conversation starters",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=dceb2301-a661-4fbb-9871-9f290b3fa3b4&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-24T22:44:07.000Z"
+        },
+        {
           "title": "Mortgage rates inch higher above 7%, offering no help for home buyers in 2027",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=0084c92b-4024-4dd4-b256-7d8ef7415832&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-24T20:41:16.000Z"
-        },
-        {
-          "title": "Diesel drops below $5 a gallon for first time since July, easing inflation fears",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a5471530-acf3-4136-92e7-2f9fa6e6135c&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-24T19:37:59.000Z"
         },
         {
           "title": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
