@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T18:20:48.873Z",
+  "updated": "2026-12-24T19:20:48.466Z",
   "failed": [],
   "sections": [
     {
@@ -7,16 +7,16 @@
       "name": "US & World",
       "items": [
         {
+          "title": "Where's Santa? Follow his sleigh with US military's annual tracker",
+          "link": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-24T18:08:52.000Z"
+        },
+        {
           "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
           "link": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-24T17:33:06.000Z"
-        },
-        {
-          "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-          "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-24T17:14:35.000Z"
         },
         {
           "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
@@ -55,6 +55,12 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+          "link": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+          "source": "Ars Technica",
+          "published": "2026-12-24T18:44:38.000Z"
+        },
+        {
           "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
           "source": "The Verge",
@@ -65,12 +71,6 @@
           "link": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
           "source": "The Verge",
           "published": "2026-12-24T15:30:00.000Z"
-        },
-        {
-          "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-          "link": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
-          "source": "Ars Technica",
-          "published": "2026-12-24T15:00:23.000Z"
         }
       ]
     }
