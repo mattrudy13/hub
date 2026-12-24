@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T14:20:49.102Z",
+  "updated": "2026-12-24T15:20:48.769Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Ukraine and European allies call for 48-hour truce to extend into January",
-          "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+          "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+          "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-24T13:27:00.000Z"
+          "published": "2026-12-24T14:53:43.000Z"
         },
         {
-          "title": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
-          "link": "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-24T13:22:27.000Z"
-        },
-        {
-          "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
-          "link": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+          "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+          "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
           "source": "NPR",
-          "published": "2026-12-24T11:30:18.000Z"
+          "published": "2026-12-24T14:40:34.000Z"
+        },
+        {
+          "title": "US and China agree to extend trade truce by six months",
+          "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-24T14:25:11.000Z"
         }
       ]
     },
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
+          "title": "Stock-market ‘Santa Claus rally’ period kicks off with gains — live updates",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=0b55eb14-a576-4395-8479-a5b6c78bb5c3&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-24T14:44:33.000Z"
+        },
+        {
           "title": "AI is getting smarter than people, Sam Altman warns. His pitch: a new regulator.",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5c2602c2-9158-4031-9c1a-3baf5a8b542e&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-24T13:51:20.000Z"
-        },
-        {
-          "title": "Economic calendar: Trade-gap data and wholesale and retail inventories up next",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=589fea90-4691-4d57-b89b-3a349f83f339&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-24T13:28:37.000Z"
         },
         {
           "title": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
@@ -55,6 +55,12 @@
       "name": "Tech",
       "items": [
         {
+          "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+          "link": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+          "source": "Ars Technica",
+          "published": "2026-12-24T15:00:23.000Z"
+        },
+        {
           "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
           "source": "The Verge",
@@ -65,12 +71,6 @@
           "link": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
           "source": "Ars Technica",
           "published": "2026-12-24T13:00:41.000Z"
-        },
-        {
-          "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
-          "link": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
-          "source": "The Verge",
-          "published": "2026-12-24T13:00:00.000Z"
         }
       ]
     }
