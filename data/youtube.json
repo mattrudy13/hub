@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T04:20:51.074Z",
+  "updated": "2026-12-24T05:20:53.300Z",
   "failed": [],
   "channels": [
     {
@@ -8,6 +8,13 @@
       "name": "Squeex VODs",
       "thumb": "https://yt3.ggpht.com/wKlKj0Xf1dGiQX6cdNQ4GYlTi_Mkkq-fT3s3Pqd2Qy_PKAKB2V6hROocAQHfLtXsI8puC_Aorg=s88-c-k-c0x00ffffff-no-rj",
       "videos": [
+        {
+          "id": "felSrccvSKE",
+          "title": "Squeex plays Detroit: Become Human (3/3)",
+          "published": "2026-12-24T04:21:34Z",
+          "thumb": "https://i.ytimg.com/vi/felSrccvSKE/mqdefault.jpg",
+          "seen": "2026-12-24T05:20:50.375Z"
+        },
         {
           "id": "cgWipZa8-0s",
           "title": "Squeex plays Detroit: Become Human (2/3)",
@@ -35,13 +42,6 @@
           "published": "2026-12-18T18:57:27Z",
           "thumb": "https://i.ytimg.com/vi/v_dPsYsPFzM/mqdefault.jpg",
           "seen": "2026-12-18T19:20:55.537Z"
-        },
-        {
-          "id": "B2cmtOxDqTI",
-          "title": "I'm driving this bus into bankruptcy (Squeex plays Euro Truck Simulator)",
-          "published": "2026-12-18T16:27:20Z",
-          "thumb": "https://i.ytimg.com/vi/B2cmtOxDqTI/mqdefault.jpg",
-          "seen": "2026-12-18T17:21:13.832Z"
         }
       ]
     },
