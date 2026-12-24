@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T00:20:47.838Z",
+  "updated": "2026-12-24T01:20:51.222Z",
   "failed": [],
   "sections": [
     {
@@ -7,16 +7,16 @@
       "name": "US & World",
       "items": [
         {
+          "title": "US-China trade truce extended by six months",
+          "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-24T00:39:29.000Z"
+        },
+        {
           "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
           "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-23T23:54:02.000Z"
-        },
-        {
-          "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-          "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-23T23:35:36.000Z"
         },
         {
           "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
