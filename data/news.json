@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T06:24:07.465Z",
+  "updated": "2026-12-24T11:20:50.941Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-          "link": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+          "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+          "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-24T05:21:40.000Z"
+          "published": "2026-12-24T11:15:33.000Z"
         },
         {
-          "title": "US and China agree to extend trade truce by six months",
-          "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-24T04:50:47.000Z"
-        },
-        {
-          "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
-          "link": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel",
+          "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+          "link": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
           "source": "NPR",
-          "published": "2026-12-23T17:19:49.000Z"
+          "published": "2026-12-24T11:13:06.000Z"
+        },
+        {
+          "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+          "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-24T10:53:36.000Z"
         }
       ]
     },
@@ -55,6 +55,12 @@
       "name": "Tech",
       "items": [
         {
+          "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+          "source": "The Verge",
+          "published": "2026-12-24T10:50:37.000Z"
+        },
+        {
           "title": "In Memoriam: Clint Eastwood",
           "link": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
           "source": "Ars Technica",
@@ -65,12 +71,6 @@
           "link": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
           "source": "The Verge",
           "published": "2026-12-23T21:40:44.000Z"
-        },
-        {
-          "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
-          "link": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
-          "source": "The Verge",
-          "published": "2026-12-23T21:09:22.000Z"
         }
       ]
     }
