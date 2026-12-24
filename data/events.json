@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-24T20:20:51.763Z",
-  "from": "2026-12-24T20:20:51Z",
-  "to": "2027-01-07T20:20:51Z",
+  "updated": "2026-12-24T21:20:52.886Z",
+  "from": "2026-12-24T21:20:52Z",
+  "to": "2027-01-07T21:20:52Z",
   "radiusMiles": 25,
   "events": [
     {
@@ -157,20 +157,6 @@
       "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAefFI",
       "priceMin": null,
       "image": "https://s1.ticketm.net/dam/c/8d5/f95bdd17-1d94-4e98-9295-641e4db558d5_105621_RETINA_PORTRAIT_16_9.jpg"
-    },
-    {
-      "id": "vv177Z_KGkSCddri",
-      "name": "Deon Cole Live",
-      "date": "2026-12-31",
-      "time": "19:30",
-      "status": "onsale",
-      "kind": "Comedy",
-      "genre": "Comedy",
-      "venue": "The Dome by Rutter Mills",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/deon-cole-live-virginia-beach-virginia-12-31-2026/event/0100653CCE0C37AC",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/a/253/da895717-c4cd-40dd-9dd4-7130e750f253_RETINA_PORTRAIT_16_9.jpg"
     },
     {
       "id": "Z7r9jZ1AAAPGo",
