@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T03:20:49.449Z",
+  "updated": "2026-12-25T04:20:50.678Z",
   "failed": [],
   "sections": [
     {
@@ -7,16 +7,16 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+          "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+          "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-25T03:16:22.000Z"
+        },
+        {
+          "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
           "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-25T01:21:15.000Z"
-        },
-        {
-          "title": "Australian mainland set for first white Christmas in 20 years",
-          "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-24T23:45:25.000Z"
         },
         {
           "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
