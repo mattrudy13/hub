@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-25T04:20:50.678Z",
+  "updated": "2026-12-25T05:20:50.666Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "California encourages Colorado River states to follow its lead",
+          "link": "https://www.npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis",
+          "source": "NPR",
+          "published": "2026-12-25T05:01:00.000Z"
+        },
         {
           "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
           "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
@@ -17,12 +23,6 @@
           "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-25T01:21:15.000Z"
-        },
-        {
-          "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
-          "link": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
-          "source": "NPR",
-          "published": "2026-12-24T21:27:24.000Z"
         }
       ]
     },
