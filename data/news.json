@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-25T18:21:02.252Z",
+  "updated": "2026-12-25T19:20:48.233Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
+          "link": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
+          "source": "NPR",
+          "published": "2026-12-25T18:50:32.000Z"
+        },
         {
           "title": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
           "link": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult",
@@ -17,12 +23,6 @@
           "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-25T17:30:13.000Z"
-        },
-        {
-          "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-          "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-25T17:00:53.000Z"
         }
       ]
     },
