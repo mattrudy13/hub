@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-25T10:48:39.789Z",
+  "updated": "2026-12-25T11:21:08.632Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+          "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+          "source": "NPR",
+          "published": "2026-12-25T10:56:42.000Z"
+        },
         {
           "title": "How 'love thy neighbor' became a political rallying cry",
           "link": "https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry",
@@ -17,12 +23,6 @@
           "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-25T09:57:25.000Z"
-        },
-        {
-          "title": "Morning news brief",
-          "link": "https://www.npr.org/2026/12/25/nx-s1-6081712/morning-news-brief",
-          "source": "NPR",
-          "published": "2026-12-25T09:47:36.000Z"
         }
       ]
     },
@@ -55,6 +55,12 @@
       "name": "Tech",
       "items": [
         {
+          "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+          "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+          "source": "Ars Technica",
+          "published": "2026-12-25T11:00:28.000Z"
+        },
+        {
           "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
           "link": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
           "source": "Ars Technica",
@@ -65,12 +71,6 @@
           "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
           "source": "The Verge",
           "published": "2026-12-24T18:00:00.000Z"
-        },
-        {
-          "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
-          "link": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
-          "source": "The Verge",
-          "published": "2026-12-24T15:30:00.000Z"
         }
       ]
     }
