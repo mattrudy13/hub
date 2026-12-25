@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T23:21:02.251Z",
+  "updated": "2026-12-25T00:20:50.534Z",
   "failed": [],
   "sections": [
     {
@@ -7,16 +7,16 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+          "title": "Australian mainland set for first white Christmas in 20 years",
+          "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-24T23:45:25.000Z"
+        },
+        {
+          "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
           "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-24T23:14:29.000Z"
-        },
-        {
-          "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
-          "link": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-24T22:55:49.000Z"
         },
         {
           "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
