@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-25T13:20:54.967Z",
-  "from": "2026-12-25T13:20:54Z",
-  "to": "2027-01-08T13:20:54Z",
+  "updated": "2026-12-25T14:20:50.230Z",
+  "from": "2026-12-25T14:20:49Z",
+  "to": "2027-01-08T14:20:49Z",
   "radiusMiles": 25,
   "events": [
     {
@@ -395,6 +395,20 @@
       "url": "https://www.ticketmaster.com/waitress-touring-norfolk-virginia-01-07-2027/event/0100647EB862EDB3",
       "priceMin": null,
       "image": "https://s1.ticketm.net/dam/a/949/790418d7-1517-4339-997c-26a62eff6949_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "vv177Z_pGkMNL7Ai",
+      "name": "Virginia Duals Wrestling Tournament - Friday Session Pass",
+      "date": "2027-01-08",
+      "time": "09:00",
+      "status": "onsale",
+      "kind": "Sports",
+      "genre": "Wrestling",
+      "venue": "Hampton Coliseum",
+      "city": "Hampton",
+      "url": "https://www.ticketmaster.com/virginia-duals-wrestling-tournament-friday-session-hampton-virginia-01-08-2027/event/0100656DE37C416C",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/c/fd9/1f5e7187-e73c-485b-b5d5-edbeb41c4fd9_106131_RETINA_PORTRAIT_16_9.jpg"
     }
   ]
 }
