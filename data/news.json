@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T22:20:51.359Z",
+  "updated": "2026-12-25T23:03:40.501Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
+          "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+          "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-25T22:23:34.000Z"
+        },
+        {
+          "title": "Faith leaders warn AI personhood would harm society",
+          "link": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
+          "source": "NPR",
+          "published": "2026-12-25T22:23:20.000Z"
+        },
+        {
           "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
           "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-25T21:15:05.000Z"
-        },
-        {
-          "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
-          "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-25T21:14:34.000Z"
-        },
-        {
-          "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
-          "link": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
-          "source": "NPR",
-          "published": "2026-12-25T18:50:32.000Z"
         }
       ]
     },
