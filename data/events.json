@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-26T01:21:13.264Z",
-  "from": "2026-12-26T01:21:13Z",
-  "to": "2027-01-09T01:21:13Z",
+  "updated": "2026-12-26T02:21:02.969Z",
+  "from": "2026-12-26T02:21:02Z",
+  "to": "2027-01-09T02:21:02Z",
   "radiusMiles": 25,
   "events": [
     {
@@ -9,7 +9,7 @@
       "name": "BayPort Credit Union Holiday Trail of Lights",
       "date": "2026-12-25",
       "time": null,
-      "status": "onsale",
+      "status": "offsale",
       "kind": "Other",
       "genre": "Holiday",
       "venue": "Virginia Aquarium",
