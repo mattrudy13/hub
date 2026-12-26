@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-26T20:59:06.298Z",
-  "from": "2026-12-26T20:59:05Z",
-  "to": "2027-01-09T20:59:05Z",
+  "updated": "2026-12-26T21:20:55.991Z",
+  "from": "2026-12-26T21:20:55Z",
+  "to": "2027-01-09T21:20:55Z",
   "radiusMiles": 25,
   "events": [
     {
@@ -507,6 +507,20 @@
       "url": "https://www.ticketmaster.com/waitress-touring-norfolk-virginia-01-09-2027/event/0100647EB864EDBC",
       "priceMin": null,
       "image": "https://s1.ticketm.net/dam/a/949/790418d7-1517-4339-997c-26a62eff6949_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "vv177Z_pGkM0JffW",
+      "name": "Virginia Duals Wrestling Tournament - Sat. Second Session Pass",
+      "date": "2027-01-09",
+      "time": "16:00",
+      "status": "onsale",
+      "kind": "Sports",
+      "genre": "Wrestling",
+      "venue": "Hampton Coliseum",
+      "city": "Hampton",
+      "url": "https://www.ticketmaster.com/virginia-duals-wrestling-tournament-sat-second-hampton-virginia-01-09-2027/event/0100656DE499453D",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/c/fd9/1f5e7187-e73c-485b-b5d5-edbeb41c4fd9_106131_RETINA_PORTRAIT_16_9.jpg"
     }
   ]
 }
