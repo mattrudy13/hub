@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T12:20:49.039Z",
+  "updated": "2026-12-26T13:20:54.800Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
+          "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+          "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-26T13:05:14.000Z"
+        },
+        {
+          "title": "Perspective: Another year, another chat with the man in the big red suit",
+          "link": "https://www.npr.org/2026/12/26/nx-s1-6077383/perspective-another-year-another-chat-with-the-man-in-the-big-red-suit",
+          "source": "NPR",
+          "published": "2026-12-26T13:00:00.000Z"
+        },
+        {
           "title": "At least 14 elderly people killed in retirement home fire in Brazil",
           "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-26T12:10:29.000Z"
-        },
-        {
-          "title": "Boko Haram attack kills dozens of Chadian soldiers",
-          "link": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
-          "source": "NPR",
-          "published": "2026-12-26T11:32:03.000Z"
-        },
-        {
-          "title": "Ahead of 2028, Vance navigates the VP trap",
-          "link": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
-          "source": "NPR",
-          "published": "2026-12-26T10:00:00.000Z"
         }
       ]
     },
@@ -55,16 +55,16 @@
       "name": "Tech",
       "items": [
         {
+          "title": "One company says Congress just gave it a green light for deep-sea mining",
+          "link": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+          "source": "The Verge",
+          "published": "2026-12-26T13:00:00.000Z"
+        },
+        {
           "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
           "link": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
           "source": "The Verge",
           "published": "2026-12-26T12:00:00.000Z"
-        },
-        {
-          "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
-          "link": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
-          "source": "The Verge",
-          "published": "2026-12-25T13:00:00.000Z"
         },
         {
           "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
