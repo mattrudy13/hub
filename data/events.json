@@ -1,23 +1,9 @@
 {
-  "updated": "2026-12-26T04:20:52.944Z",
-  "from": "2026-12-26T04:20:52Z",
-  "to": "2027-01-09T04:20:52Z",
+  "updated": "2026-12-26T05:21:11.353Z",
+  "from": "2026-12-26T05:21:11Z",
+  "to": "2027-01-09T05:21:11Z",
   "radiusMiles": 25,
   "events": [
-    {
-      "id": "vv1A8vPu8GAGBJrc",
-      "name": "BayPort Credit Union Holiday Trail of Lights",
-      "date": "2026-12-25",
-      "time": null,
-      "status": "offsale",
-      "kind": "Other",
-      "genre": "Holiday",
-      "venue": "Virginia Aquarium",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/bayport-credit-union-holiday-trail-of-virginia-beach-virginia-12-25-2026/event/010065350CEA67AD",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/a/cfd/a9f98386-edad-4051-94f7-f1d811ea1cfd_RETINA_PORTRAIT_16_9.jpg"
-    },
     {
       "id": "vv1A8vPu8GAGDUrD",
       "name": "BayPort Credit Union Holiday Trail of Lights",
