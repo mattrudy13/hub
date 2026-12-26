@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-26T21:20:55.991Z",
-  "from": "2026-12-26T21:20:55Z",
-  "to": "2027-01-09T21:20:55Z",
+  "updated": "2026-12-26T22:20:52.952Z",
+  "from": "2026-12-26T22:20:52Z",
+  "to": "2027-01-09T22:20:52Z",
   "radiusMiles": 25,
   "events": [
     {
@@ -521,6 +521,20 @@
       "url": "https://www.ticketmaster.com/virginia-duals-wrestling-tournament-sat-second-hampton-virginia-01-09-2027/event/0100656DE499453D",
       "priceMin": null,
       "image": "https://s1.ticketm.net/dam/c/fd9/1f5e7187-e73c-485b-b5d5-edbeb41c4fd9_106131_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "Z7r9jZ1AAAFvd",
+      "name": "Norfolk State Spartans Mens Basketball vs. Delaware State Hornets Men's Basketball",
+      "date": "2027-01-09",
+      "time": "16:30",
+      "status": "onsale",
+      "kind": "Sports",
+      "genre": "Basketball",
+      "venue": "Joseph G Echols Hall",
+      "city": "Norfolk",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAFvd",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/c/8d5/f95bdd17-1d94-4e98-9295-641e4db558d5_105621_RETINA_PORTRAIT_16_9.jpg"
     }
   ]
 }
