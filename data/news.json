@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-26T02:21:00.312Z",
+  "updated": "2026-12-26T03:08:15.929Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "Cockroaches, memes and cricket: What got India talking in 2026",
+          "link": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-26T02:46:24.000Z"
+        },
         {
           "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
           "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
@@ -17,12 +23,6 @@
           "link": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
           "source": "NPR",
           "published": "2026-12-25T22:23:20.000Z"
-        },
-        {
-          "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-          "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-25T21:15:05.000Z"
         }
       ]
     },
