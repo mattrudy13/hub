@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-26T13:20:56.674Z",
-  "from": "2026-12-26T13:20:56Z",
-  "to": "2027-01-09T13:20:56Z",
+  "updated": "2026-12-26T14:20:52.273Z",
+  "from": "2026-12-26T14:20:51Z",
+  "to": "2027-01-09T14:20:51Z",
   "radiusMiles": 25,
   "events": [
     {
@@ -437,6 +437,48 @@
       "url": "https://www.ticketmaster.com/double-duran-the-ultimate-duran-duran-virginia-beach-virginia-01-08-2027/event/0100654203B115DF",
       "priceMin": null,
       "image": "https://s1.ticketm.net/dam/e/5a8/0838596d-2697-498c-9879-1076471955a8_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "vv177Z_pGkM0uV22",
+      "name": "Virginia Duals Wrestling Tournament / 2-Day Fri & Sat All Session Pass",
+      "date": "2027-01-09",
+      "time": "09:00",
+      "status": "onsale",
+      "kind": "Sports",
+      "genre": "Wrestling",
+      "venue": "Hampton Coliseum",
+      "city": "Hampton",
+      "url": "https://www.ticketmaster.com/virginia-duals-wrestling-tournament-2day-fri-hampton-virginia-01-09-2027/event/0100656DE43743CF",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/c/fd9/1f5e7187-e73c-485b-b5d5-edbeb41c4fd9_106131_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "vv177Z_pGkMNB75i",
+      "name": "Virginia Duals Wrestling Tournament - Saturday 2-Session Pass",
+      "date": "2027-01-09",
+      "time": "09:00",
+      "status": "onsale",
+      "kind": "Sports",
+      "genre": "Wrestling",
+      "venue": "Hampton Coliseum",
+      "city": "Hampton",
+      "url": "https://www.ticketmaster.com/virginia-duals-wrestling-tournament-saturday-2session-hampton-virginia-01-09-2027/event/0100656DE3E842EC",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/c/fd9/1f5e7187-e73c-485b-b5d5-edbeb41c4fd9_106131_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "LvZ18QYeE496GNqevrdQe",
+      "name": "Dinosaur Adventure - Hampton, VA Jan 2027",
+      "date": "2027-01-09",
+      "time": "09:00",
+      "status": "onsale",
+      "kind": "Family",
+      "genre": "Family",
+      "venue": "Hampton Roads Convention Center",
+      "city": "Hampton",
+      "url": "https://www.universe.com/events/dinosaur-adventure-hampton-va-jan-2027-tickets-DW2C5R?ref=ticketmaster",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/a/738/f54ed95d-4f63-45a4-8e4c-8d28aef6d738_RETINA_PORTRAIT_16_9.jpg"
     }
   ]
 }
