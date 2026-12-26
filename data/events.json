@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-25T23:21:06.364Z",
-  "from": "2026-12-25T23:21:06Z",
-  "to": "2027-01-08T23:21:06Z",
+  "updated": "2026-12-26T00:20:51.931Z",
+  "from": "2026-12-26T00:20:51Z",
+  "to": "2027-01-09T00:20:51Z",
   "radiusMiles": 25,
   "events": [
     {
@@ -409,6 +409,20 @@
       "url": "https://www.ticketmaster.com/virginia-duals-wrestling-tournament-friday-session-hampton-virginia-01-08-2027/event/0100656DE37C416C",
       "priceMin": null,
       "image": "https://s1.ticketm.net/dam/c/fd9/1f5e7187-e73c-485b-b5d5-edbeb41c4fd9_106131_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "vv1AvZkfAGkdpKzET",
+      "name": "Norfolk Admirals vs. Worcester Railers",
+      "date": "2027-01-08",
+      "time": "19:05",
+      "status": "onsale",
+      "kind": "Sports",
+      "genre": "Hockey",
+      "venue": "Scope Arena",
+      "city": "Norfolk",
+      "url": "https://www.ticketmaster.com/norfolk-admirals-vs-worcester-railers-norfolk-virginia-01-08-2027/event/01006505D64F89FF",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/a/a82/1bbe9229-3e86-41b2-89a6-3f9ee9488a82_RETINA_PORTRAIT_16_9.jpg"
     }
   ]
 }
