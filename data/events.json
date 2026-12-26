@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-26T17:20:55.493Z",
-  "from": "2026-12-26T17:20:55Z",
-  "to": "2027-01-09T17:20:55Z",
+  "updated": "2026-12-26T18:20:57.185Z",
+  "from": "2026-12-26T18:20:56Z",
+  "to": "2027-01-09T18:20:56Z",
   "radiusMiles": 25,
   "events": [
     {
@@ -479,6 +479,20 @@
       "url": "https://www.universe.com/events/dinosaur-adventure-hampton-va-jan-2027-tickets-DW2C5R?ref=ticketmaster",
       "priceMin": null,
       "image": "https://s1.ticketm.net/dam/a/738/f54ed95d-4f63-45a4-8e4c-8d28aef6d738_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "Z7r9jZ1AA7-1K",
+      "name": "Old Dominion Monarchs Womens Basketball vs. South Alabama Jaguars Womens Basketball",
+      "date": "2027-01-09",
+      "time": "13:00",
+      "status": "onsale",
+      "kind": "Sports",
+      "genre": "Miscellaneous",
+      "venue": "Chartway Arena at Ted Constant Convocation Center",
+      "city": "Norfolk",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7-1K",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/c/093/c74cfd95-af21-4e64-9f85-47677b951093_105651_RETINA_PORTRAIT_16_9.jpg"
     }
   ]
 }
