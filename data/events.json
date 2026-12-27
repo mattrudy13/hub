@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-26T23:20:54.403Z",
-  "from": "2026-12-26T23:20:53Z",
-  "to": "2027-01-09T23:20:53Z",
+  "updated": "2026-12-27T00:20:54.379Z",
+  "from": "2026-12-27T00:20:53Z",
+  "to": "2027-01-10T00:20:53Z",
   "radiusMiles": 25,
   "events": [
     {
@@ -535,6 +535,20 @@
       "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAFvd",
       "priceMin": null,
       "image": "https://s1.ticketm.net/dam/c/8d5/f95bdd17-1d94-4e98-9295-641e4db558d5_105621_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "vv1AvZkfAGkdpfII5",
+      "name": "Norfolk Admirals vs. Worcester Railers",
+      "date": "2027-01-09",
+      "time": "19:05",
+      "status": "onsale",
+      "kind": "Sports",
+      "genre": "Hockey",
+      "venue": "Scope Arena",
+      "city": "Norfolk",
+      "url": "https://www.ticketmaster.com/norfolk-admirals-vs-worcester-railers-norfolk-virginia-01-09-2027/event/01006505D6528A0B",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/a/a82/1bbe9229-3e86-41b2-89a6-3f9ee9488a82_RETINA_PORTRAIT_16_9.jpg"
     }
   ]
 }
