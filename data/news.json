@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-27T12:20:55.987Z",
+  "updated": "2026-12-27T13:20:50.282Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "Funeral procession taking place for Hezbollah commander killed in Israeli strike",
+          "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-27T12:53:59.000Z"
+        },
         {
           "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
           "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
@@ -17,12 +23,6 @@
           "link": "https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana",
           "source": "NPR",
           "published": "2026-12-27T12:00:00.000Z"
-        },
-        {
-          "title": "Get stronger in 2027. Sign up for our 5-day Guide to Building Strength",
-          "link": "https://www.npr.org/2026/12/27/g-s1-160746/get-stronger-in-2027-sign-up-for-our-5-day-guide-to-building-strength",
-          "source": "NPR",
-          "published": "2026-12-27T10:01:00.000Z"
         }
       ]
     },
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
+          "title": "What you should be worrying about instead of a stock-market-wide crash",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=3e9a5c93-75e2-427b-b6df-85b7dc02d536&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-27T13:18:10.000Z"
+        },
+        {
           "title": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2cf991b2-4d18-42b1-87e6-9d9d0d5c4bb0&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-26T13:59:31.000Z"
-        },
-        {
-          "title": "Sound smart at your holiday table with these MarketWatch conversation starters",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=dceb2301-a661-4fbb-9871-9f290b3fa3b4&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-24T22:44:07.000Z"
         },
         {
           "title": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
@@ -55,16 +55,16 @@
       "name": "Tech",
       "items": [
         {
+          "title": "How China’s EVs became an existential threat to the US",
+          "link": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+          "source": "The Verge",
+          "published": "2026-12-27T12:00:00.000Z"
+        },
+        {
           "title": "One company says Congress just gave it a green light for deep-sea mining",
           "link": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
           "source": "The Verge",
           "published": "2026-12-26T13:00:00.000Z"
-        },
-        {
-          "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
-          "link": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
-          "source": "The Verge",
-          "published": "2026-12-26T12:00:00.000Z"
         },
         {
           "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
