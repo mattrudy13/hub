@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-27T17:20:52.455Z",
-  "from": "2026-12-27T17:20:52Z",
-  "to": "2027-01-10T17:20:52Z",
+  "updated": "2026-12-27T18:20:54.214Z",
+  "from": "2026-12-27T18:20:53Z",
+  "to": "2027-01-10T18:20:53Z",
   "radiusMiles": 25,
   "events": [
     {
@@ -591,6 +591,20 @@
       "url": "https://www.ticketmaster.com/virginia-duals-wrestling-tournament-sunday-pass-hampton-virginia-01-10-2027/event/0100656DE53B484A",
       "priceMin": null,
       "image": "https://s1.ticketm.net/dam/c/fd9/1f5e7187-e73c-485b-b5d5-edbeb41c4fd9_106131_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "vv177Z_6GkBz_mMe",
+      "name": "Waitress (Touring)",
+      "date": "2027-01-10",
+      "time": "13:00",
+      "status": "onsale",
+      "kind": "Arts",
+      "genre": "Theatre",
+      "venue": "Harrison Opera House",
+      "city": "Norfolk",
+      "url": "https://www.ticketmaster.com/waitress-touring-norfolk-virginia-01-10-2027/event/0100647EB866EDC2",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/a/949/790418d7-1517-4339-997c-26a62eff6949_RETINA_PORTRAIT_16_9.jpg"
     }
   ]
 }
