@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-27T19:20:48.032Z",
+  "updated": "2026-12-27T20:20:49.937Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "Polls close in Serbia's election for new president weeks after Vučić ousted",
+          "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-27T20:01:39.000Z"
+        },
         {
           "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
           "link": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
@@ -17,12 +23,6 @@
           "link": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-27T19:07:14.000Z"
-        },
-        {
-          "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-          "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-27T18:18:37.000Z"
         }
       ]
     },
