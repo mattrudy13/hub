@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-27T13:20:52.490Z",
-  "from": "2026-12-27T13:20:52Z",
-  "to": "2027-01-10T13:20:52Z",
+  "updated": "2026-12-27T14:20:52.615Z",
+  "from": "2026-12-27T14:20:52Z",
+  "to": "2027-01-10T14:20:52Z",
   "radiusMiles": 25,
   "events": [
     {
@@ -563,6 +563,20 @@
       "url": "https://www.ticketmaster.com/shot-thru-the-heart-a-bon-virginia-beach-virginia-01-09-2027/event/01006546E156FCD6",
       "priceMin": null,
       "image": "https://s1.ticketm.net/dam/e/af9/18647b5a-cb36-4bd5-96af-42ab76c1eaf9_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "LvZ18QYeIFb5AGrhNHNsj",
+      "name": "Dinosaur Adventure - Hampton, VA Jan 2027",
+      "date": "2027-01-10",
+      "time": "09:00",
+      "status": "onsale",
+      "kind": "Family",
+      "genre": "Family",
+      "venue": "Hampton Roads Convention Center",
+      "city": "Hampton",
+      "url": "https://www.universe.com/events/dinosaur-adventure-hampton-va-jan-2027-tickets-DW2C5R?ref=ticketmaster",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/a/738/f54ed95d-4f63-45a4-8e4c-8d28aef6d738_RETINA_PORTRAIT_16_9.jpg"
     }
   ]
 }
