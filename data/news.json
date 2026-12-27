@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T11:21:06.975Z",
+  "updated": "2026-12-27T12:20:55.987Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
+          "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+          "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-27T12:01:12.000Z"
+        },
+        {
+          "title": "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared",
+          "link": "https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana",
+          "source": "NPR",
+          "published": "2026-12-27T12:00:00.000Z"
+        },
+        {
           "title": "Get stronger in 2027. Sign up for our 5-day Guide to Building Strength",
           "link": "https://www.npr.org/2026/12/27/g-s1-160746/get-stronger-in-2027-sign-up-for-our-5-day-guide-to-building-strength",
           "source": "NPR",
           "published": "2026-12-27T10:01:00.000Z"
-        },
-        {
-          "title": "Quiz: It's our good news in global health exam! Please, no peeking at your phone!",
-          "link": "https://www.npr.org/2026/12/27/g-s1-160423/quiz-global-health-good-news",
-          "source": "NPR",
-          "published": "2026-12-27T10:00:00.000Z"
-        },
-        {
-          "title": "Beirut flights to resume after street protests stopped air travel",
-          "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-27T09:18:03.000Z"
         }
       ]
     },
