@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T14:20:50.278Z",
+  "updated": "2026-12-27T15:21:04.706Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
+          "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+          "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-27T15:04:29.000Z"
+        },
+        {
+          "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
+          "link": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
+          "source": "NPR",
+          "published": "2026-12-27T14:56:47.000Z"
+        },
+        {
           "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
           "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-27T13:34:38.000Z"
-        },
-        {
-          "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
-          "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-27T12:53:59.000Z"
-        },
-        {
-          "title": "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared",
-          "link": "https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana",
-          "source": "NPR",
-          "published": "2026-12-27T12:00:00.000Z"
         }
       ]
     },
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
+          "title": "One session in, and Wall Street is already anxious about its ‘Santa Claus rally’",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=cbe37581-1f04-4acb-9cc1-1b84faac1226&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-27T14:57:43.000Z"
+        },
+        {
           "title": "Economic calendar: New Year’s Eve brings jobless-claims data",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b128a44a-18a1-47bf-a167-9d622d525edc&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-27T13:56:01.000Z"
-        },
-        {
-          "title": "What you should be worrying about instead of a stock-market-wide crash",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=3e9a5c93-75e2-427b-b6df-85b7dc02d536&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-27T13:18:10.000Z"
         },
         {
           "title": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
