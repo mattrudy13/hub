@@ -1,23 +1,9 @@
 {
-  "updated": "2026-12-27T04:20:50.433Z",
-  "from": "2026-12-27T04:20:49Z",
-  "to": "2027-01-10T04:20:49Z",
+  "updated": "2026-12-27T05:20:51.353Z",
+  "from": "2026-12-27T05:20:50Z",
+  "to": "2027-01-10T05:20:50Z",
   "radiusMiles": 25,
   "events": [
-    {
-      "id": "vv1A8vPu8GAGDUrD",
-      "name": "BayPort Credit Union Holiday Trail of Lights",
-      "date": "2026-12-26",
-      "time": null,
-      "status": "offsale",
-      "kind": "Other",
-      "genre": "Holiday",
-      "venue": "Virginia Aquarium",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/bayport-credit-union-holiday-trail-of-virginia-beach-virginia-12-26-2026/event/010065350CEF67BB",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/a/cfd/a9f98386-edad-4051-94f7-f1d811ea1cfd_RETINA_PORTRAIT_16_9.jpg"
-    },
     {
       "id": "vv177Z_KGklKWwHG",
       "name": "WWE Holiday LIVE Tour",
