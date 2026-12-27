@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T18:20:51.268Z",
+  "updated": "2026-12-27T19:20:48.032Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
+          "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+          "link": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+          "source": "NPR",
+          "published": "2026-12-27T19:07:38.000Z"
+        },
+        {
+          "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+          "link": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-27T19:07:14.000Z"
+        },
+        {
           "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
           "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-27T18:18:37.000Z"
-        },
-        {
-          "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-          "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-27T17:51:10.000Z"
-        },
-        {
-          "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
-          "link": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
-          "source": "NPR",
-          "published": "2026-12-27T14:56:47.000Z"
         }
       ]
     },
