@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-27T20:20:52.626Z",
-  "from": "2026-12-27T20:20:52Z",
-  "to": "2027-01-10T20:20:52Z",
+  "updated": "2026-12-27T21:21:03.826Z",
+  "from": "2026-12-27T21:21:03Z",
+  "to": "2027-01-10T21:21:03Z",
   "radiusMiles": 25,
   "events": [
     {
@@ -619,6 +619,20 @@
       "url": "https://www.ticketmaster.com/norfolk-admirals-vs-worcester-railers-norfolk-virginia-01-10-2027/event/01006505D6548A18",
       "priceMin": null,
       "image": "https://s1.ticketm.net/dam/a/a82/1bbe9229-3e86-41b2-89a6-3f9ee9488a82_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "vv177Z_pGknlznOs",
+      "name": "Symphonicity- Lollipop Childrens Concert",
+      "date": "2027-01-10",
+      "time": "16:00",
+      "status": "onsale",
+      "kind": "Family",
+      "genre": "Children's Theatre",
+      "venue": "Sandler Center For The Performing Arts",
+      "city": "Virginia Beach",
+      "url": "https://www.ticketmaster.com/symphonicity-lollipop-childrens-concert-virginia-beach-virginia-01-10-2027/event/0100656AABE2A831",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/e/2de/dbfef7d8-3bc0-487b-97da-1da1406022de_RETINA_PORTRAIT_16_9.jpg"
     }
   ]
 }

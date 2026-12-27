@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T20:20:49.937Z",
+  "updated": "2026-12-27T21:21:00.565Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Polls close in Serbia's election for new president weeks after Vučić ousted",
+          "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+          "link": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+          "source": "NPR",
+          "published": "2026-12-27T21:12:10.000Z"
+        },
+        {
+          "title": "Serbia's student-led movement declares victory in presidential election",
           "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-27T20:01:39.000Z"
+          "published": "2026-12-27T21:08:48.000Z"
         },
         {
           "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
           "link": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
           "source": "NPR",
           "published": "2026-12-27T19:07:38.000Z"
-        },
-        {
-          "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
-          "link": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-27T19:07:14.000Z"
         }
       ]
     },
