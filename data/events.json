@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-27T00:20:54.379Z",
-  "from": "2026-12-27T00:20:53Z",
-  "to": "2027-01-10T00:20:53Z",
+  "updated": "2026-12-27T00:56:13.138Z",
+  "from": "2026-12-27T00:56:12Z",
+  "to": "2027-01-10T00:56:12Z",
   "radiusMiles": 25,
   "events": [
     {
@@ -549,6 +549,20 @@
       "url": "https://www.ticketmaster.com/norfolk-admirals-vs-worcester-railers-norfolk-virginia-01-09-2027/event/01006505D6528A0B",
       "priceMin": null,
       "image": "https://s1.ticketm.net/dam/a/a82/1bbe9229-3e86-41b2-89a6-3f9ee9488a82_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "vv177Z_6GkBz_rMZ",
+      "name": "Waitress (Touring)",
+      "date": "2027-01-09",
+      "time": "19:30",
+      "status": "onsale",
+      "kind": "Arts",
+      "genre": "Theatre",
+      "venue": "Harrison Opera House",
+      "city": "Norfolk",
+      "url": "https://www.ticketmaster.com/waitress-touring-norfolk-virginia-01-09-2027/event/0100647EB865EDC0",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/a/949/790418d7-1517-4339-997c-26a62eff6949_RETINA_PORTRAIT_16_9.jpg"
     }
   ]
 }
