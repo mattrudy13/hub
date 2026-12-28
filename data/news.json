@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T19:20:48.867Z",
+  "updated": "2026-12-28T20:20:50.470Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
-          "link": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba",
+          "title": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
+          "link": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
           "source": "NPR",
-          "published": "2026-12-28T16:42:44.000Z"
+          "published": "2026-12-28T19:34:09.000Z"
+        },
+        {
+          "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war?",
+          "link": "https://www.npr.org/2026/12/28/nx-s1-6094055/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
+          "source": "NPR",
+          "published": "2026-12-28T19:30:58.000Z"
         },
         {
           "title": "Why has the US struck Cuba and what do we know so far?",
           "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-28T16:36:02.000Z"
-        },
-        {
-          "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
-          "link": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
-          "source": "NPR",
-          "published": "2026-12-28T15:00:24.000Z"
         }
       ]
     },
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
+          "title": "Dow flat, Nasdaq and S&P 500 down in final hour after U.S. strikes Cuba — live",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=deedd363-7c35-4fd1-ae7f-508d5e0aa9bf&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-28T20:07:40.000Z"
+        },
+        {
           "title": "Young American families are moving to these affordable places with good jobs",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=8472e005-c06b-4e49-b8ea-9845b85c8e2d&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-28T19:18:32.000Z"
-        },
-        {
-          "title": "Not just chips: How new controls on China exports could hit the broader AI trade",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a42ef146-e190-495d-b036-056c8a8a83ff&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-28T18:18:37.000Z"
         },
         {
           "title": "FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted",
@@ -55,6 +55,12 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Scientists turned fish cells into lasers",
+          "link": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+          "source": "Ars Technica",
+          "published": "2026-12-28T19:35:02.000Z"
+        },
+        {
           "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
           "link": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
           "source": "The Verge",
@@ -65,12 +71,6 @@
           "link": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
           "source": "Ars Technica",
           "published": "2026-12-28T17:05:07.000Z"
-        },
-        {
-          "title": "Springer Nature’s websites have been offline for days after a cyberattack",
-          "link": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
-          "source": "The Verge",
-          "published": "2026-12-28T15:46:39.000Z"
         }
       ]
     }
