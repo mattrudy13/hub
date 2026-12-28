@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T15:20:49.944Z",
+  "updated": "2026-12-28T16:20:50.668Z",
   "failed": [],
   "sections": [
     {
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
+          "title": "Cruise stocks take a hit as U.S. strikes on Cuba fuel new travel concerns",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=edefbc48-bf9c-4d94-894a-b88419ff98d7&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-28T16:08:00.000Z"
+        },
+        {
+          "title": "Markets are facing two brand-new threats as the year draws to a close",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=0aeddb08-9e13-4ae9-bee6-f8cc88bbe86a&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-28T15:45:32.000Z"
+        },
+        {
           "title": "FAA bars U.S. commercial flights from Cuba airspace after attack",
           "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
           "source": "CNBC",
           "published": "2026-12-28T15:08:28.000Z"
-        },
-        {
-          "title": "Chip-export curbs and strikes on Cuba are factors as U.S. stocks open lower",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=3da49173-d5ef-492c-9afe-de426ed08723&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-28T14:35:20.000Z"
-        },
-        {
-          "title": "Wall Street ‘fear gauge’ heads for biggest one-day rise since early December",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f4ece833-c4da-45e4-9524-26f17046d29f&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-28T13:39:45.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+          "link": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+          "source": "The Verge",
+          "published": "2026-12-28T15:46:39.000Z"
+        },
+        {
           "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
           "source": "The Verge",
           "published": "2026-12-28T15:13:10.000Z"
         },
         {
-          "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
-          "link": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
+          "title": "Big scientific publisher down for five days due to cybersecurity incident",
+          "link": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
           "source": "Ars Technica",
-          "published": "2026-12-28T14:00:34.000Z"
-        },
-        {
-          "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
-          "link": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
-          "source": "The Verge",
-          "published": "2026-12-28T14:00:00.000Z"
+          "published": "2026-12-28T15:13:05.000Z"
         }
       ]
     }
