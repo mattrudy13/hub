@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-27T23:21:08.305Z",
-  "from": "2026-12-27T23:21:07Z",
-  "to": "2027-01-10T23:21:07Z",
+  "updated": "2026-12-28T00:21:07.150Z",
+  "from": "2026-12-28T00:21:06Z",
+  "to": "2027-01-11T00:21:06Z",
   "radiusMiles": 25,
   "events": [
     {
@@ -633,6 +633,20 @@
       "url": "https://www.ticketmaster.com/symphonicity-lollipop-childrens-concert-virginia-beach-virginia-01-10-2027/event/0100656AABE2A831",
       "priceMin": null,
       "image": "https://s1.ticketm.net/dam/e/2de/dbfef7d8-3bc0-487b-97da-1da1406022de_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "vv177Z_6GkBz_XM5",
+      "name": "Waitress (Touring)",
+      "date": "2027-01-10",
+      "time": "18:30",
+      "status": "onsale",
+      "kind": "Arts",
+      "genre": "Theatre",
+      "venue": "Harrison Opera House",
+      "city": "Norfolk",
+      "url": "https://www.ticketmaster.com/waitress-touring-norfolk-virginia-01-10-2027/event/0100647EB867EDCB",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/a/949/790418d7-1517-4339-997c-26a62eff6949_RETINA_PORTRAIT_16_9.jpg"
     }
   ]
 }
