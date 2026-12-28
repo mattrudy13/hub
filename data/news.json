@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T04:20:50.536Z",
+  "updated": "2026-12-28T05:20:50.085Z",
   "failed": [],
   "sections": [
     {
@@ -7,16 +7,16 @@
       "name": "US & World",
       "items": [
         {
+          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+          "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-28T04:52:41.000Z"
+        },
+        {
           "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
           "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-28T03:37:58.000Z"
-        },
-        {
-          "title": "Serbia's student-led movement declares victory in presidential election",
-          "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-28T03:10:33.000Z"
         },
         {
           "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",

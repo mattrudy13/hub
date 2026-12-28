@@ -1,65 +1,12 @@
 {
-  "updated": "2026-12-28T04:20:50.948Z",
+  "updated": "2026-12-28T05:20:50.492Z",
   "minLine": 7,
   "days": [
-    "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28"
   ],
-  "upsets": [
-    {
-      "league": "cfb",
-      "date": "2026-12-26",
-      "id": "401874419",
-      "line": 8.5,
-      "details": "UNC -8.5",
-      "link": "https://www.espn.com/college-football/game/_/gameId/401874419/illinois-north-carolina",
-      "winner": {
-        "id": "356",
-        "name": "Illinois",
-        "abbr": "ILL",
-        "rank": null,
-        "score": 35
-      },
-      "loser": {
-        "id": "153",
-        "name": "North Carolina",
-        "abbr": "UNC",
-        "rank": null,
-        "score": 14
-      }
-    }
-  ],
+  "upsets": [],
   "lines": {
-    "cfb:401874417": {
-      "date": "2026-12-26",
-      "fav": "258",
-      "line": 1.5,
-      "details": "UVA -1.5"
-    },
-    "cfb:401874418": {
-      "date": "2026-12-26",
-      "fav": "256",
-      "line": 10,
-      "details": "JMU -10"
-    },
-    "cfb:401874419": {
-      "date": "2026-12-26",
-      "fav": "153",
-      "line": 8.5,
-      "details": "UNC -8.5"
-    },
-    "cfb:401874420": {
-      "date": "2026-12-26",
-      "fav": "276",
-      "line": 7,
-      "details": "MRSH -7"
-    },
-    "cfb:401874422": {
-      "date": "2026-12-26",
-      "fav": "2116",
-      "line": 3.5,
-      "details": "UCF -3.5"
-    },
     "cbb:401925784": {
       "date": "2026-12-27",
       "fav": null,
@@ -79,6 +26,84 @@
       "date": "2026-12-27",
       "fav": null,
       "line": null
+    },
+    "cfb:401874423": {
+      "date": "2026-12-28",
+      "fav": "349",
+      "line": 3.5,
+      "details": "ARMY -3.5"
+    },
+    "cfb:401915453": {
+      "date": "2026-12-28",
+      "fav": "12",
+      "line": 9.5,
+      "details": "ARIZ -9.5"
+    },
+    "cbb:401911388": {
+      "date": "2026-12-28",
+      "fav": "295",
+      "line": 12.5,
+      "details": "ODU -12.5"
+    },
+    "cbb:401921041": {
+      "date": "2026-12-28",
+      "fav": "145",
+      "line": 34.5,
+      "details": "MISS -34.5"
+    },
+    "cbb:401911400": {
+      "date": "2026-12-28",
+      "fav": "96",
+      "line": 30.5,
+      "details": "UK -30.5"
+    },
+    "cbb:401921138": {
+      "date": "2026-12-28",
+      "fav": "2641",
+      "line": 37.5,
+      "details": "TTU -37.5"
+    },
+    "cbb:401917946": {
+      "date": "2026-12-28",
+      "fav": "2110",
+      "line": 14.5,
+      "details": "CARK -14.5"
+    },
+    "cbb:401906799": {
+      "date": "2026-12-28",
+      "fav": "344",
+      "line": 18.5,
+      "details": "MSST -18.5"
+    },
+    "cbb:401921814": {
+      "date": "2026-12-28",
+      "fav": "99",
+      "line": 20.5,
+      "details": "LSU -20.5"
+    },
+    "cbb:401922258": {
+      "date": "2026-12-28",
+      "fav": "2627",
+      "line": 6.5,
+      "details": "TAR -6.5"
+    },
+    "cbb:401906814": {
+      "date": "2026-12-28",
+      "fav": "201",
+      "line": 27.5,
+      "details": "OU -27.5"
+    },
+    "cbb:401909749": {
+      "date": "2026-12-28",
+      "fav": "12",
+      "line": 36.5,
+      "details": "ARIZ -36.5"
+    },
+    "cbb:401924726": {
+      "date": "2026-12-28",
+      "fav": "264",
+      "line": 14.5,
+      "details": "WASH -14.5"
     }
   }
 }
