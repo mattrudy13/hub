@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T09:57:44.733Z",
+  "updated": "2026-12-28T11:20:49.431Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
+          "title": "Remembering the actors, writers and artists we lost in 2026",
+          "link": "https://www.npr.org/2026/12/28/nx-s1-6022250/obituaries-2026",
+          "source": "NPR",
+          "published": "2026-12-28T11:00:00.000Z"
+        },
+        {
           "title": "Why has the US struck Cuba and what do we know so far?",
           "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-28T09:53:59.000Z"
+          "published": "2026-12-28T10:28:26.000Z"
         },
         {
-          "title": "Morning news brief",
-          "link": "https://www.npr.org/2026/12/28/nx-s1-6088731/morning-news-brief",
+          "title": "How botched executions and a firing squad defined the death penalty in 2026",
+          "link": "https://www.npr.org/2026/12/28/nx-s1-6088104/death-penalty-2026-year-executions",
           "source": "NPR",
-          "published": "2026-12-28T09:49:54.000Z"
-        },
-        {
-          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-          "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-28T08:29:23.000Z"
+          "published": "2026-12-28T10:00:00.000Z"
         }
       ]
     },
