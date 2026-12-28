@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-28T22:20:48.569Z",
+  "updated": "2026-12-28T23:20:49.806Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "Cubans in Florida rejoice, see glimmer of hope in US strike",
+          "link": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
+          "source": "NPR",
+          "published": "2026-12-28T23:12:47.000Z"
+        },
         {
           "title": "Why has the US struck Cuba and what do we know so far?",
           "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
@@ -17,12 +23,6 @@
           "link": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
           "source": "NPR",
           "published": "2026-12-28T19:34:09.000Z"
-        },
-        {
-          "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war?",
-          "link": "https://www.npr.org/2026/12/28/nx-s1-6094055/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
-          "source": "NPR",
-          "published": "2026-12-28T19:30:58.000Z"
         }
       ]
     },
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
+          "title": "What student-loan borrowers should be watching in 2027",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=3bc1cdec-60e9-4061-954f-9b3e479ccf50&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-28T22:58:27.000Z"
+        },
+        {
           "title": "Trump says the Fed is America’s biggest enemy. Why he can’t stop rate hikes.",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=9844f27c-c560-4d05-acee-2939ac35cb78&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-28T21:35:34.000Z"
-        },
-        {
-          "title": "Dow, S&P 500 and Nasdaq end lower as bill to curb chip exports hurts tech stocks",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e6250942-67b5-46e0-963d-f95ea32272fe&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-28T21:01:58.000Z"
         },
         {
           "title": "FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted",
