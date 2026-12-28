@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T14:20:50.949Z",
+  "updated": "2026-12-28T15:20:49.944Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
+          "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
+          "link": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
+          "source": "NPR",
+          "published": "2026-12-28T15:00:24.000Z"
+        },
+        {
+          "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
+          "link": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-28T14:47:15.000Z"
+        },
+        {
           "title": "Why has the US struck Cuba and what do we know so far?",
           "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-28T14:00:17.000Z"
-        },
-        {
-          "title": "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
-          "link": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel",
-          "source": "NPR",
-          "published": "2026-12-28T12:24:34.000Z"
-        },
-        {
-          "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
-          "link": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-28T12:07:00.000Z"
+          "published": "2026-12-28T14:23:43.000Z"
         }
       ]
     },
@@ -34,19 +34,19 @@
           "title": "FAA bars U.S. commercial flights from Cuba airspace after attack",
           "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
           "source": "CNBC",
-          "published": "2026-12-28T14:15:59.000Z"
+          "published": "2026-12-28T15:08:28.000Z"
+        },
+        {
+          "title": "Chip-export curbs and strikes on Cuba are factors as U.S. stocks open lower",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=3da49173-d5ef-492c-9afe-de426ed08723&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-28T14:35:20.000Z"
         },
         {
           "title": "Wall Street ‘fear gauge’ heads for biggest one-day rise since early December",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f4ece833-c4da-45e4-9524-26f17046d29f&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-28T13:39:45.000Z"
-        },
-        {
-          "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
-          "link": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
-          "source": "CNBC",
-          "published": "2026-12-28T13:00:41.000Z"
         }
       ]
     },
@@ -54,6 +54,12 @@
       "key": "tech",
       "name": "Tech",
       "items": [
+        {
+          "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+          "source": "The Verge",
+          "published": "2026-12-28T15:13:10.000Z"
+        },
         {
           "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
           "link": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
@@ -65,12 +71,6 @@
           "link": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
           "source": "The Verge",
           "published": "2026-12-28T14:00:00.000Z"
-        },
-        {
-          "title": "2026 was the year that AI changed security forever",
-          "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-          "source": "Ars Technica",
-          "published": "2026-12-28T13:00:38.000Z"
         }
       ]
     }
