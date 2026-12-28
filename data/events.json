@@ -1,23 +1,9 @@
 {
-  "updated": "2026-12-28T18:20:57.510Z",
-  "from": "2026-12-28T18:20:57Z",
-  "to": "2027-01-11T18:20:57Z",
+  "updated": "2026-12-28T19:20:51.259Z",
+  "from": "2026-12-28T19:20:50Z",
+  "to": "2027-01-11T19:20:50Z",
   "radiusMiles": 25,
   "events": [
-    {
-      "id": "Z7r9jZ1AA7-1o",
-      "name": "Old Dominion Monarchs Womens Basketball vs. Morgan State Golden Bears Womens Basketball",
-      "date": "2026-12-28",
-      "time": "14:00",
-      "status": "onsale",
-      "kind": "Sports",
-      "genre": "Miscellaneous",
-      "venue": "Chartway Arena at Ted Constant Convocation Center",
-      "city": "Norfolk",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7-1o",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/c/093/c74cfd95-af21-4e64-9f85-47677b951093_105651_RETINA_PORTRAIT_16_9.jpg"
-    },
     {
       "id": "Z7r9jZ1AA7dov",
       "name": "Old Dominion Monarchs Mens Basketball vs. Charleston Southern Buccaneers Mens Basketball",
