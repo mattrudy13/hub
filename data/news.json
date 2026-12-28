@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T05:20:50.085Z",
+  "updated": "2026-12-28T09:57:44.733Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
+          "title": "Why has the US struck Cuba and what do we know so far?",
+          "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-28T09:53:59.000Z"
+        },
+        {
+          "title": "Morning news brief",
+          "link": "https://www.npr.org/2026/12/28/nx-s1-6088731/morning-news-brief",
+          "source": "NPR",
+          "published": "2026-12-28T09:49:54.000Z"
+        },
+        {
           "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
           "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-28T04:52:41.000Z"
-        },
-        {
-          "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-          "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-28T03:37:58.000Z"
-        },
-        {
-          "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
-          "link": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
-          "source": "NPR",
-          "published": "2026-12-27T21:12:10.000Z"
+          "published": "2026-12-28T08:29:23.000Z"
         }
       ]
     },
