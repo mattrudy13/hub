@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T11:20:49.431Z",
+  "updated": "2026-12-28T12:20:50.497Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Remembering the actors, writers and artists we lost in 2026",
-          "link": "https://www.npr.org/2026/12/28/nx-s1-6022250/obituaries-2026",
-          "source": "NPR",
-          "published": "2026-12-28T11:00:00.000Z"
+          "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
+          "link": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-28T12:07:00.000Z"
         },
         {
           "title": "Why has the US struck Cuba and what do we know so far?",
           "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-28T10:28:26.000Z"
+          "published": "2026-12-28T11:41:32.000Z"
         },
         {
-          "title": "How botched executions and a firing squad defined the death penalty in 2026",
-          "link": "https://www.npr.org/2026/12/28/nx-s1-6088104/death-penalty-2026-year-executions",
+          "title": "Remembering the actors, writers and artists we lost in 2026",
+          "link": "https://www.npr.org/2026/12/28/nx-s1-6022250/obituaries-2026",
           "source": "NPR",
-          "published": "2026-12-28T10:00:00.000Z"
+          "published": "2026-12-28T11:00:00.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
-          "link": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
-          "source": "The Verge",
-          "published": "2026-12-27T14:00:00.000Z"
-        },
-        {
-          "title": "How China’s EVs became an existential threat to the US",
-          "link": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
-          "source": "The Verge",
-          "published": "2026-12-27T12:00:00.000Z"
-        },
-        {
-          "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
-          "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+          "title": "TV Technica: Our picks for best 2026 shows",
+          "link": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/",
           "source": "Ars Technica",
-          "published": "2026-12-25T11:00:28.000Z"
+          "published": "2026-12-28T12:00:05.000Z"
+        },
+        {
+          "title": "The Pixel Tag is almost the best Android tracker around",
+          "link": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+          "source": "The Verge",
+          "published": "2026-12-28T12:00:00.000Z"
+        },
+        {
+          "title": "The AI race to where?",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+          "source": "The Verge",
+          "published": "2026-12-28T12:00:00.000Z"
         }
       ]
     }
