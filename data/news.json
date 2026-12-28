@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T13:20:53.596Z",
+  "updated": "2026-12-28T14:20:50.949Z",
   "failed": [],
   "sections": [
     {
@@ -10,7 +10,7 @@
           "title": "Why has the US struck Cuba and what do we know so far?",
           "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-28T13:10:17.000Z"
+          "published": "2026-12-28T14:00:17.000Z"
         },
         {
           "title": "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
+          "title": "FAA bars U.S. commercial flights from Cuba airspace after attack",
+          "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+          "source": "CNBC",
+          "published": "2026-12-28T14:15:59.000Z"
+        },
+        {
+          "title": "Wall Street ‘fear gauge’ heads for biggest one-day rise since early December",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f4ece833-c4da-45e4-9524-26f17046d29f&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-28T13:39:45.000Z"
+        },
+        {
           "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
           "link": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
           "source": "CNBC",
           "published": "2026-12-28T13:00:41.000Z"
-        },
-        {
-          "title": "U.S. closes Cuba airspace to commercial flights after attack",
-          "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
-          "source": "CNBC",
-          "published": "2026-12-28T13:00:02.000Z"
-        },
-        {
-          "title": "Economic calendar: Trade-gap and business-inventories data on tap",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=15d00f01-ba67-4c7c-a187-46296b27db15&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-28T12:43:32.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
+          "link": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
+          "source": "Ars Technica",
+          "published": "2026-12-28T14:00:34.000Z"
+        },
+        {
+          "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
+          "link": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+          "source": "The Verge",
+          "published": "2026-12-28T14:00:00.000Z"
+        },
+        {
           "title": "2026 was the year that AI changed security forever",
           "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
           "source": "Ars Technica",
           "published": "2026-12-28T13:00:38.000Z"
-        },
-        {
-          "title": "I’m ready to hand my inbox over to AI",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-          "source": "The Verge",
-          "published": "2026-12-28T13:00:00.000Z"
-        },
-        {
-          "title": "The year AI broke our faith in the written world",
-          "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-          "source": "The Verge",
-          "published": "2026-12-28T12:30:00.000Z"
         }
       ]
     }
