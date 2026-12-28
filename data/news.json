@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T16:20:50.668Z",
+  "updated": "2026-12-28T17:20:49.581Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
-          "link": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
+          "title": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
+          "link": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba",
           "source": "NPR",
-          "published": "2026-12-28T15:00:24.000Z"
-        },
-        {
-          "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
-          "link": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-28T14:47:15.000Z"
+          "published": "2026-12-28T16:42:44.000Z"
         },
         {
           "title": "Why has the US struck Cuba and what do we know so far?",
           "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-28T14:23:43.000Z"
+          "published": "2026-12-28T16:36:02.000Z"
+        },
+        {
+          "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
+          "link": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
+          "source": "NPR",
+          "published": "2026-12-28T15:00:24.000Z"
         }
       ]
     },
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
-          "title": "Cruise stocks take a hit as U.S. strikes on Cuba fuel new travel concerns",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=edefbc48-bf9c-4d94-894a-b88419ff98d7&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-28T16:08:00.000Z"
-        },
-        {
-          "title": "Markets are facing two brand-new threats as the year draws to a close",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=0aeddb08-9e13-4ae9-bee6-f8cc88bbe86a&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-28T15:45:32.000Z"
-        },
-        {
-          "title": "FAA bars U.S. commercial flights from Cuba airspace after attack",
+          "title": "FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted",
           "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
           "source": "CNBC",
-          "published": "2026-12-28T15:08:28.000Z"
+          "published": "2026-12-28T16:52:31.000Z"
+        },
+        {
+          "title": "How much money you need to save — by income level — next year to become wealthy",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=28faba9b-5935-4b8c-b0c1-0df2809b8490&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-28T16:43:59.000Z"
+        },
+        {
+          "title": "Trump suggests U.S. is ‘not finished’ with Cuba",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=499ef1b9-c8bd-4b1a-bdee-fc80c5f2a942&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-28T16:27:48.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
+          "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+          "link": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+          "source": "The Verge",
+          "published": "2026-12-28T17:16:06.000Z"
+        },
+        {
+          "title": "Why zombie-ant corpses linger longer",
+          "link": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
+          "source": "Ars Technica",
+          "published": "2026-12-28T17:05:07.000Z"
+        },
+        {
           "title": "Springer Nature’s websites have been offline for days after a cyberattack",
           "link": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
           "source": "The Verge",
           "published": "2026-12-28T15:46:39.000Z"
-        },
-        {
-          "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-          "source": "The Verge",
-          "published": "2026-12-28T15:13:10.000Z"
-        },
-        {
-          "title": "Big scientific publisher down for five days due to cybersecurity incident",
-          "link": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
-          "source": "Ars Technica",
-          "published": "2026-12-28T15:13:05.000Z"
         }
       ]
     }
