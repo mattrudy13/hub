@@ -1,23 +1,9 @@
 {
-  "updated": "2026-12-28T00:21:07.150Z",
-  "from": "2026-12-28T00:21:06Z",
-  "to": "2027-01-11T00:21:06Z",
+  "updated": "2026-12-28T01:20:52.564Z",
+  "from": "2026-12-28T01:20:52Z",
+  "to": "2027-01-11T01:20:52Z",
   "radiusMiles": 25,
   "events": [
-    {
-      "id": "vv177Z_KGklKWwHG",
-      "name": "WWE Holiday LIVE Tour",
-      "date": "2026-12-27",
-      "time": "19:30",
-      "status": "onsale",
-      "kind": "Sports",
-      "genre": "Wrestling",
-      "venue": "Hampton Coliseum",
-      "city": "Hampton",
-      "url": "https://www.ticketmaster.com/wwe-holiday-live-tour-hampton-virginia-12-27-2026/event/0100653AD3F72F0C",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/a/e23/59bd4a1a-43bf-478c-96fb-3ac7d2841e23_RETINA_PORTRAIT_16_9.jpg"
-    },
     {
       "id": "vv168vPut84Z75CGa",
       "name": "BayPort Credit Union Holiday Trail of Lights",
