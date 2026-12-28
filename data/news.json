@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T20:54:52.562Z",
+  "updated": "2026-12-28T21:20:54.152Z",
   "failed": [],
   "sections": [
     {
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
+          "title": "Dow, S&P 500 and Nasdaq end lower as bill to curb chip exports hurts tech stocks",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e6250942-67b5-46e0-963d-f95ea32272fe&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-28T21:01:58.000Z"
+        },
+        {
           "title": "Dow flat, Nasdaq and S&P 500 down in final hour after U.S. strikes Cuba — live",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=deedd363-7c35-4fd1-ae7f-508d5e0aa9bf&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-28T20:07:40.000Z"
-        },
-        {
-          "title": "Young American families are moving to these affordable places with good jobs",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=8472e005-c06b-4e49-b8ea-9845b85c8e2d&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-28T19:18:32.000Z"
         },
         {
           "title": "FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted",
@@ -55,6 +55,12 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Trump's attempts to prop up coal aren't working",
+          "link": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+          "source": "Ars Technica",
+          "published": "2026-12-28T21:06:04.000Z"
+        },
+        {
           "title": "Scientists turned fish cells into lasers",
           "link": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
           "source": "Ars Technica",
@@ -65,12 +71,6 @@
           "link": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
           "source": "The Verge",
           "published": "2026-12-28T17:16:06.000Z"
-        },
-        {
-          "title": "Why zombie-ant corpses linger longer",
-          "link": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
-          "source": "Ars Technica",
-          "published": "2026-12-28T17:05:07.000Z"
         }
       ]
     }
