@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T12:20:50.497Z",
+  "updated": "2026-12-28T13:20:53.596Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
+          "title": "Why has the US struck Cuba and what do we know so far?",
+          "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-28T13:10:17.000Z"
+        },
+        {
+          "title": "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
+          "link": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel",
+          "source": "NPR",
+          "published": "2026-12-28T12:24:34.000Z"
+        },
+        {
           "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
           "link": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-28T12:07:00.000Z"
-        },
-        {
-          "title": "Why has the US struck Cuba and what do we know so far?",
-          "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-28T11:41:32.000Z"
-        },
-        {
-          "title": "Remembering the actors, writers and artists we lost in 2026",
-          "link": "https://www.npr.org/2026/12/28/nx-s1-6022250/obituaries-2026",
-          "source": "NPR",
-          "published": "2026-12-28T11:00:00.000Z"
         }
       ]
     },
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
-          "title": "One session in, and Wall Street is already anxious about its ‘Santa Claus rally’",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=cbe37581-1f04-4acb-9cc1-1b84faac1226&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-27T14:57:43.000Z"
-        },
-        {
-          "title": "Economic calendar: New Year’s Eve brings jobless-claims data",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b128a44a-18a1-47bf-a167-9d622d525edc&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-27T13:56:01.000Z"
-        },
-        {
-          "title": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
-          "link": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html",
+          "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+          "link": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
           "source": "CNBC",
-          "published": "2026-12-23T13:51:38.000Z"
+          "published": "2026-12-28T13:00:41.000Z"
+        },
+        {
+          "title": "U.S. closes Cuba airspace to commercial flights after attack",
+          "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+          "source": "CNBC",
+          "published": "2026-12-28T13:00:02.000Z"
+        },
+        {
+          "title": "Economic calendar: Trade-gap and business-inventories data on tap",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=15d00f01-ba67-4c7c-a187-46296b27db15&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-28T12:43:32.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "TV Technica: Our picks for best 2026 shows",
-          "link": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/",
+          "title": "2026 was the year that AI changed security forever",
+          "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
           "source": "Ars Technica",
-          "published": "2026-12-28T12:00:05.000Z"
+          "published": "2026-12-28T13:00:38.000Z"
         },
         {
-          "title": "The Pixel Tag is almost the best Android tracker around",
-          "link": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+          "title": "I’m ready to hand my inbox over to AI",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
           "source": "The Verge",
-          "published": "2026-12-28T12:00:00.000Z"
+          "published": "2026-12-28T13:00:00.000Z"
         },
         {
-          "title": "The AI race to where?",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+          "title": "The year AI broke our faith in the written world",
+          "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
           "source": "The Verge",
-          "published": "2026-12-28T12:00:00.000Z"
+          "published": "2026-12-28T12:30:00.000Z"
         }
       ]
     }
