@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T20:20:52.786Z",
+  "updated": "2026-12-29T20:51:32.206Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
+          "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+          "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-29T20:40:58.000Z"
+        },
+        {
+          "title": "Spacewalk to replace faulty pump on ISS successful",
+          "link": "https://www.npr.org/2026/12/29/nx-s1-6095121/spacewalk-to-replace-faulty-pump-on-iss-successful",
+          "source": "NPR",
+          "published": "2026-12-29T20:40:14.000Z"
+        },
+        {
           "title": "8,000-year-old cave art under threat from mining boom in Turkey",
           "link": "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art",
           "source": "NPR",
           "published": "2026-12-29T20:01:21.000Z"
-        },
-        {
-          "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-          "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-29T19:53:33.000Z"
-        },
-        {
-          "title": "Why has the US struck Cuba and what do we know so far?",
-          "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-29T19:26:38.000Z"
         }
       ]
     },
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
+          "title": "Dow turns positive in final hour, Nasdaq and S&P 500 down as tech stocks retreat",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=3ce1e6ae-78ee-4bda-8514-aad6debb7855&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-29T20:33:27.000Z"
+        },
+        {
           "title": "Dow and S&P 500 on track for their first ‘death crosses’ since April 2025",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5d2c98e8-718e-4825-b356-07b2948cfab1&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-29T19:59:15.000Z"
-        },
-        {
-          "title": "U.S. GDP could show no growth at the end of 2026 — but don’t be fooled",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=3a6dfe6d-cea5-4728-868e-732e3cdeabf8&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-29T19:10:18.000Z"
         },
         {
           "title": "Starbucks to test new food items in 2027 as turnaround gains steam",
@@ -55,6 +55,12 @@
       "name": "Tech",
       "items": [
         {
+          "title": "RFK Jr. may have exacerbated partisan polarization on antidepressants",
+          "link": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+          "source": "Ars Technica",
+          "published": "2026-12-29T20:41:40.000Z"
+        },
+        {
           "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
           "link": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
           "source": "Ars Technica",
@@ -65,12 +71,6 @@
           "link": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
           "source": "The Verge",
           "published": "2026-12-29T16:30:00.000Z"
-        },
-        {
-          "title": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
-          "link": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
-          "source": "The Verge",
-          "published": "2026-12-29T16:04:50.000Z"
         }
       ]
     }
