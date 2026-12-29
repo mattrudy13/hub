@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-29T13:21:12.958Z",
+  "updated": "2026-12-29T14:20:50.210Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+          "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-29T13:52:30.000Z"
+        },
         {
           "title": "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down",
           "link": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
@@ -17,12 +23,6 @@
           "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-29T11:22:35.000Z"
-        },
-        {
-          "title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
-          "link": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
-          "source": "NPR",
-          "published": "2026-12-29T11:20:54.000Z"
         }
       ]
     },
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
+          "title": "Starbucks to test new food items in 2027 as turnaround gains steam",
+          "link": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
+          "source": "CNBC",
+          "published": "2026-12-29T14:03:05.000Z"
+        },
+        {
+          "title": "Stocks bounce back from premarket lows as Treasury yields retreat — follow live",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d5639afd-7f11-42b7-8be1-d379ad96c072&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-29T13:43:04.000Z"
+        },
+        {
           "title": "Economic calendar: Stay tuned for the latest on house prices in top metro areas",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=43964de9-21a3-4db5-a4de-f8a513a5a4eb&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-29T13:06:52.000Z"
-        },
-        {
-          "title": "OpenAI is the headliner as Wall Street anticipates a new wave of IPOs in 2027",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f9683a98-4b08-4061-8419-fffa5d5ce122&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-29T12:41:48.000Z"
-        },
-        {
-          "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
-          "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
-          "source": "CNBC",
-          "published": "2026-12-29T11:19:30.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
+          "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
+          "link": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
+          "source": "The Verge",
+          "published": "2026-12-29T14:00:00.000Z"
+        },
+        {
+          "title": "A new app tries to redefine your relationship with phone calls",
+          "link": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
+          "source": "The Verge",
+          "published": "2026-12-29T14:00:00.000Z"
+        },
+        {
           "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
           "link": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
           "source": "Ars Technica",
           "published": "2026-12-29T13:00:18.000Z"
-        },
-        {
-          "title": "Claude’s office suite is a logical step toward workplace slopification",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-          "source": "The Verge",
-          "published": "2026-12-29T13:00:00.000Z"
-        },
-        {
-          "title": "A guide to Congress’ big plans for Big Tech",
-          "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-          "source": "The Verge",
-          "published": "2026-12-29T13:00:00.000Z"
         }
       ]
     }
