@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T00:20:52.883Z",
+  "updated": "2026-12-29T01:20:51.180Z",
   "failed": [],
   "sections": [
     {
@@ -31,6 +31,12 @@
       "name": "Business",
       "items": [
         {
+          "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
+          "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+          "source": "CNBC",
+          "published": "2026-12-29T01:13:25.000Z"
+        },
+        {
           "title": "The big retirement cost that families aren’t talking about",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b1d1d903-657b-40e3-8af6-219dc3ab4e89&mod=mw_rss_bulletins",
           "source": "MarketWatch",
@@ -41,12 +47,6 @@
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=3bc1cdec-60e9-4061-954f-9b3e479ccf50&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-28T22:58:27.000Z"
-        },
-        {
-          "title": "FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted",
-          "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
-          "source": "CNBC",
-          "published": "2026-12-28T16:52:31.000Z"
         }
       ]
     },
