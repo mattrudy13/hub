@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T12:48:42.220Z",
+  "updated": "2026-12-29T13:21:12.958Z",
   "failed": [],
   "sections": [
     {
@@ -31,6 +31,12 @@
       "name": "Business",
       "items": [
         {
+          "title": "Economic calendar: Stay tuned for the latest on house prices in top metro areas",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=43964de9-21a3-4db5-a4de-f8a513a5a4eb&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-29T13:06:52.000Z"
+        },
+        {
           "title": "OpenAI is the headliner as Wall Street anticipates a new wave of IPOs in 2027",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f9683a98-4b08-4061-8419-fffa5d5ce122&mod=mw_rss_bulletins",
           "source": "MarketWatch",
@@ -41,12 +47,6 @@
           "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
           "source": "CNBC",
           "published": "2026-12-29T11:19:30.000Z"
-        },
-        {
-          "title": "The big retirement cost that families aren’t talking about",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b1d1d903-657b-40e3-8af6-219dc3ab4e89&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-29T00:06:22.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Film Technica: Our top picks for the best films of 2026",
-          "link": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
+          "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
+          "link": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
           "source": "Ars Technica",
-          "published": "2026-12-29T12:00:15.000Z"
+          "published": "2026-12-29T13:00:18.000Z"
         },
         {
-          "title": "The movies we couldn’t stop talking about in 2026",
-          "link": "https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important",
+          "title": "Claude’s office suite is a logical step toward workplace slopification",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
           "source": "The Verge",
-          "published": "2026-12-29T12:00:00.000Z"
+          "published": "2026-12-29T13:00:00.000Z"
         },
         {
-          "title": "Anthropic removes Claude feature that silently scanned your devices",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "title": "A guide to Congress’ big plans for Big Tech",
+          "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
           "source": "The Verge",
-          "published": "2026-12-29T11:11:29.000Z"
+          "published": "2026-12-29T13:00:00.000Z"
         }
       ]
     }
