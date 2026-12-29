@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T05:20:51.760Z",
+  "updated": "2026-12-29T11:20:50.359Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Why has the US struck Cuba and what do we know so far?",
-          "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-29T05:18:53.000Z"
-        },
-        {
-          "title": "How Canada is turning its cultural hits into a soft power play",
-          "link": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-29T00:08:40.000Z"
-        },
-        {
-          "title": "Cubans in Florida rejoice, see glimmer of hope in US strike",
-          "link": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
+          "title": "Red Cross deal renews scrutiny over Trump's presidential library foundation donations",
+          "link": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny",
           "source": "NPR",
-          "published": "2026-12-28T23:12:47.000Z"
+          "published": "2026-12-29T10:00:00.000Z"
+        },
+        {
+          "title": "In Memoriam 2026: The Musicians We Lost",
+          "link": "https://www.npr.org/2026/12/29/g-s1-158938/in-memoriam-2026-the-musicians-we-lost",
+          "source": "NPR",
+          "published": "2026-12-29T10:00:00.000Z"
+        },
+        {
+          "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+          "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-29T09:13:04.000Z"
         }
       ]
     },
@@ -34,7 +34,7 @@
           "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
           "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
           "source": "CNBC",
-          "published": "2026-12-29T01:13:25.000Z"
+          "published": "2026-12-29T11:19:30.000Z"
         },
         {
           "title": "The big retirement cost that families aren’t talking about",
@@ -55,6 +55,12 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Anthropic removes Claude feature that silently scanned your devices",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "source": "The Verge",
+          "published": "2026-12-29T11:11:29.000Z"
+        },
+        {
           "title": "Trump's attempts to prop up coal aren't working",
           "link": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
           "source": "Ars Technica",
@@ -65,12 +71,6 @@
           "link": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
           "source": "Ars Technica",
           "published": "2026-12-28T19:35:02.000Z"
-        },
-        {
-          "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
-          "link": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
-          "source": "The Verge",
-          "published": "2026-12-28T17:16:06.000Z"
         }
       ]
     }
