@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T15:20:52.545Z",
+  "updated": "2026-12-29T16:20:50.291Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
+          "title": "'Bigger than Barack Obama's election': Scholars reflect on Mississippi Senate race",
+          "link": "https://www.npr.org/2026/12/29/nx-s1-6094020/bigger-than-barack-obamas-election-scholars-reflect-on-mississippi-senate-race",
+          "source": "NPR",
+          "published": "2026-12-29T15:52:49.000Z"
+        },
+        {
+          "title": "How the rivalry between the US and Cuba began",
+          "link": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-29T15:02:48.000Z"
+        },
+        {
           "title": "One dead and five injured after California Sikh temple shooting",
           "link": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-29T14:27:41.000Z"
-        },
-        {
-          "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-          "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-29T13:52:30.000Z"
-        },
-        {
-          "title": "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down",
-          "link": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
-          "source": "NPR",
-          "published": "2026-12-29T12:28:58.000Z"
         }
       ]
     },
@@ -55,14 +55,14 @@
       "name": "Tech",
       "items": [
         {
-          "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
-          "link": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
+          "title": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
+          "link": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
           "source": "The Verge",
-          "published": "2026-12-29T14:00:00.000Z"
+          "published": "2026-12-29T16:04:50.000Z"
         },
         {
-          "title": "A new app tries to redefine your relationship with phone calls",
-          "link": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
+          "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
+          "link": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
           "source": "The Verge",
           "published": "2026-12-29T14:00:00.000Z"
         },
