@@ -1,11 +1,34 @@
 {
-  "updated": "2026-12-29T20:51:32.981Z",
+  "updated": "2026-12-29T21:20:51.969Z",
   "minLine": 7,
   "days": [
     "2026-12-28",
     "2026-12-29"
   ],
-  "upsets": [],
+  "upsets": [
+    {
+      "league": "cbb",
+      "date": "2026-12-29",
+      "id": "401919855",
+      "line": 7.5,
+      "details": "DART -7.5",
+      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401919855/stonehill-dartmouth",
+      "winner": {
+        "id": "284",
+        "name": "Stonehill",
+        "abbr": "STO",
+        "rank": null,
+        "score": 55
+      },
+      "loser": {
+        "id": "159",
+        "name": "Dartmouth",
+        "abbr": "DART",
+        "rank": null,
+        "score": 47
+      }
+    }
+  ],
   "lines": {
     "cfb:401874423": {
       "date": "2026-12-28",
@@ -322,8 +345,8 @@
     "cbb:401928839": {
       "date": "2026-12-29",
       "fav": "222",
-      "line": 27.5,
-      "details": "VILL -27.5"
+      "line": 28.5,
+      "details": "VILL -28.5"
     },
     "cbb:401924864": {
       "date": "2026-12-29",
@@ -554,6 +577,21 @@
       "details": "ALA -25.5"
     },
     "cbb:401923451": {
+      "date": "2026-12-29",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401922295": {
+      "date": "2026-12-29",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401920911": {
+      "date": "2026-12-29",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401920875": {
       "date": "2026-12-29",
       "fav": null,
       "line": null

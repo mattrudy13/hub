@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T20:51:32.206Z",
+  "updated": "2026-12-29T21:20:51.343Z",
   "failed": [],
   "sections": [
     {
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
+          "title": "Stocks end lower, as Dow and S&P 500 log first 'death crosses' since April 2025",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=790d976c-d4bd-4b8b-a1ef-5f166674eae3&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-29T21:07:08.000Z"
+        },
+        {
           "title": "Dow turns positive in final hour, Nasdaq and S&P 500 down as tech stocks retreat",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=3ce1e6ae-78ee-4bda-8514-aad6debb7855&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-29T20:33:27.000Z"
-        },
-        {
-          "title": "Dow and S&P 500 on track for their first ‘death crosses’ since April 2025",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5d2c98e8-718e-4825-b356-07b2948cfab1&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-29T19:59:15.000Z"
         },
         {
           "title": "Starbucks to test new food items in 2027 as turnaround gains steam",
@@ -55,7 +55,7 @@
       "name": "Tech",
       "items": [
         {
-          "title": "RFK Jr. may have exacerbated partisan polarization on antidepressants",
+          "title": "Politics overrules personal experience: partisanship and antidepressants",
           "link": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
           "source": "Ars Technica",
           "published": "2026-12-29T20:41:40.000Z"
