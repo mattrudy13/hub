@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-29T14:20:50.210Z",
+  "updated": "2026-12-29T15:20:52.545Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "One dead and five injured after California Sikh temple shooting",
+          "link": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-29T14:27:41.000Z"
+        },
         {
           "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
           "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
@@ -17,12 +23,6 @@
           "link": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
           "source": "NPR",
           "published": "2026-12-29T12:28:58.000Z"
-        },
-        {
-          "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-          "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-29T11:22:35.000Z"
         }
       ]
     },
@@ -30,6 +30,12 @@
       "key": "business",
       "name": "Business",
       "items": [
+        {
+          "title": "Tentative start for stocks as investors warily eye Treasury yields — follow live",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b932ded4-f3f0-4b5b-a04c-6a3d936c9dd9&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-29T14:36:12.000Z"
+        },
         {
           "title": "Starbucks to test new food items in 2027 as turnaround gains steam",
           "link": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
@@ -41,12 +47,6 @@
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d5639afd-7f11-42b7-8be1-d379ad96c072&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-29T13:43:04.000Z"
-        },
-        {
-          "title": "Economic calendar: Stay tuned for the latest on house prices in top metro areas",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=43964de9-21a3-4db5-a4de-f8a513a5a4eb&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-29T13:06:52.000Z"
         }
       ]
     },
