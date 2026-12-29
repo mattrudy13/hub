@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T11:20:50.359Z",
+  "updated": "2026-12-29T12:20:51.714Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Red Cross deal renews scrutiny over Trump's presidential library foundation donations",
-          "link": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny",
-          "source": "NPR",
-          "published": "2026-12-29T10:00:00.000Z"
-        },
-        {
-          "title": "In Memoriam 2026: The Musicians We Lost",
-          "link": "https://www.npr.org/2026/12/29/g-s1-158938/in-memoriam-2026-the-musicians-we-lost",
-          "source": "NPR",
-          "published": "2026-12-29T10:00:00.000Z"
-        },
-        {
-          "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-          "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+          "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+          "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-29T09:13:04.000Z"
+          "published": "2026-12-29T11:22:35.000Z"
+        },
+        {
+          "title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
+          "link": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+          "source": "NPR",
+          "published": "2026-12-29T11:20:54.000Z"
+        },
+        {
+          "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+          "link": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-29T11:19:52.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Film Technica: Our top picks for the best films of 2026",
+          "link": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
+          "source": "Ars Technica",
+          "published": "2026-12-29T12:00:15.000Z"
+        },
+        {
+          "title": "The movies we couldn’t stop talking about in 2026",
+          "link": "https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important",
+          "source": "The Verge",
+          "published": "2026-12-29T12:00:00.000Z"
+        },
+        {
           "title": "Anthropic removes Claude feature that silently scanned your devices",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
           "source": "The Verge",
           "published": "2026-12-29T11:11:29.000Z"
-        },
-        {
-          "title": "Trump's attempts to prop up coal aren't working",
-          "link": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
-          "source": "Ars Technica",
-          "published": "2026-12-28T21:06:04.000Z"
-        },
-        {
-          "title": "Scientists turned fish cells into lasers",
-          "link": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
-          "source": "Ars Technica",
-          "published": "2026-12-28T19:35:02.000Z"
         }
       ]
     }

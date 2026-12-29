@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T11:20:52.227Z",
+  "updated": "2026-12-29T12:20:53.429Z",
   "failed": [],
   "channels": [
     {
@@ -8,6 +8,13 @@
       "name": "Squeex VODs",
       "thumb": "https://yt3.ggpht.com/wKlKj0Xf1dGiQX6cdNQ4GYlTi_Mkkq-fT3s3Pqd2Qy_PKAKB2V6hROocAQHfLtXsI8puC_Aorg=s88-c-k-c0x00ffffff-no-rj",
       "videos": [
+        {
+          "id": "LAs1RttDOsQ",
+          "title": "I became a doctor... lives were lost (Squeex plays Two Point Hospital)",
+          "published": "2026-12-29T12:00:03Z",
+          "thumb": "https://i.ytimg.com/vi/LAs1RttDOsQ/mqdefault.jpg",
+          "seen": "2026-12-29T12:20:52.593Z"
+        },
         {
           "id": "Gj5vWge_Xm4",
           "title": "Hello Kitty Island Adventure is a Christmas Miracle!",
@@ -35,13 +42,6 @@
           "published": "2026-12-22T06:45:44Z",
           "thumb": "https://i.ytimg.com/vi/cgWipZa8-0s/mqdefault.jpg",
           "seen": "2026-12-22T09:10:49.682Z"
-        },
-        {
-          "id": "UvINO1U7VJo",
-          "title": "I'm too old for this... (Krillion, Daily Games, Chat Recap 2026)",
-          "published": "2026-12-21T23:37:28Z",
-          "thumb": "https://i.ytimg.com/vi/UvINO1U7VJo/mqdefault.jpg",
-          "seen": "2026-12-22T00:20:51.469Z"
         }
       ]
     },
