@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-30T23:20:50.010Z",
+  "updated": "2026-12-30T23:47:16.560Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "The 'quiet' Indian films that made a mark in 2026",
+          "link": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-30T23:17:53.000Z"
+        },
         {
           "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
           "link": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch",
@@ -17,12 +23,6 @@
           "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-30T21:03:27.000Z"
-        },
-        {
-          "title": "Watch: On the ground in Cuba after US strikes",
-          "link": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-30T19:59:03.000Z"
         }
       ]
     },
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
+          "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=627bdb84-84a2-4c60-ae39-36d95b618d0b&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-30T23:30:25.000Z"
+        },
+        {
           "title": "Why cybersecurity stocks look poised to soar again in 2027",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=793d0000-997b-469e-ac27-8d156b483e26&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-30T22:47:05.000Z"
-        },
-        {
-          "title": "U.S. stocks close lower as Fed minutes suggest more hawkish rate policy in 2027",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e6cf6e69-819e-4677-a604-296375cc1116&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-30T21:04:45.000Z"
         },
         {
           "title": "Restaurant bankruptcies hit record high in 2026",
