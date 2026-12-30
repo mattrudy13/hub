@@ -1,11 +1,33 @@
 {
-  "updated": "2026-12-30T05:21:05.670Z",
+  "updated": "2026-12-30T09:34:09.432Z",
   "minLine": 7,
   "days": [
     "2026-12-29",
     "2026-12-30"
   ],
   "upsets": [
+    {
+      "league": "cbb",
+      "date": "2026-12-29",
+      "id": "401911344",
+      "line": 11.5,
+      "details": "UTAH -11.5",
+      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911344/air-force-utah",
+      "winner": {
+        "id": "2005",
+        "name": "Air Force",
+        "abbr": "AF",
+        "rank": null,
+        "score": 98
+      },
+      "loser": {
+        "id": "254",
+        "name": "Utah",
+        "abbr": "UTAH",
+        "rank": null,
+        "score": 95
+      }
+    },
     {
       "league": "cbb",
       "date": "2026-12-29",
@@ -535,8 +557,8 @@
     "cfb:401874427": {
       "date": "2026-12-30",
       "fav": "2",
-      "line": 14,
-      "details": "AUB -14"
+      "line": 14.5,
+      "details": "AUB -14.5"
     },
     "cfb:401874428": {
       "date": "2026-12-30",
@@ -553,8 +575,8 @@
     "cbb:401925736": {
       "date": "2026-12-30",
       "fav": "130",
-      "line": 23.5,
-      "details": "MICH -23.5"
+      "line": 24.5,
+      "details": "MICH -24.5"
     },
     "cbb:401911837": {
       "date": "2026-12-30",
@@ -600,9 +622,9 @@
     },
     "cbb:401921248": {
       "date": "2026-12-30",
-      "fav": "2426",
+      "fav": "322",
       "line": 1.5,
-      "details": "NAVY -1.5"
+      "details": "LAF -1.5"
     },
     "cbb:401920580": {
       "date": "2026-12-30",
@@ -673,14 +695,14 @@
     "cbb:401927338": {
       "date": "2026-12-30",
       "fav": "2244",
-      "line": 8.5,
-      "details": "GMU -8.5"
+      "line": 9.5,
+      "details": "GMU -9.5"
     },
     "cbb:401927337": {
       "date": "2026-12-30",
       "fav": "2603",
-      "line": 6.5,
-      "details": "JOES -6.5"
+      "line": 7.5,
+      "details": "JOES -7.5"
     },
     "cbb:401927336": {
       "date": "2026-12-30",
@@ -709,8 +731,8 @@
     "cbb:401919218": {
       "date": "2026-12-30",
       "fav": "2750",
-      "line": 10.5,
-      "details": "WRST -10.5"
+      "line": 11.5,
+      "details": "WRST -11.5"
     },
     "cbb:401919217": {
       "date": "2026-12-30",
@@ -793,8 +815,8 @@
     "cbb:401911577": {
       "date": "2026-12-30",
       "fav": "2630",
-      "line": 9.5,
-      "details": "UTM -9.5"
+      "line": 10.5,
+      "details": "UTM -10.5"
     },
     "cbb:401911563": {
       "date": "2026-12-30",
