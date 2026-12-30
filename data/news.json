@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-30T20:20:51.857Z",
+  "updated": "2026-12-30T21:20:50.594Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+          "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-30T21:03:27.000Z"
+        },
         {
           "title": "California will ring in the New Year with heavy rain and snow",
           "link": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather",
@@ -17,12 +23,6 @@
           "link": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-30T19:17:46.000Z"
-        },
-        {
-          "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-          "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-30T18:49:24.000Z"
         }
       ]
     },
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
+          "title": "U.S. stocks close lower as Fed minutes suggest more hawkish rate policy in 2027",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e6cf6e69-819e-4677-a604-296375cc1116&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-30T21:04:45.000Z"
+        },
+        {
           "title": "Stocks down sharply in final hour as Fed minutes reveal hawish approach to rates",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=598b81c3-3ace-416c-8df1-d272ec90fbbd&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-30T20:15:56.000Z"
-        },
-        {
-          "title": "Fed officials backed future rate hikes after inflation fight ‘stalled’: minutes",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e3dd5504-9086-425a-a035-6758547c2489&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-30T19:46:42.000Z"
         },
         {
           "title": "Restaurant bankruptcies hit record high in 2026",
@@ -55,6 +55,12 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+          "link": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
+          "source": "Ars Technica",
+          "published": "2026-12-30T21:07:58.000Z"
+        },
+        {
           "title": "The Trump Administration doesn't have a science policy; it has four",
           "link": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
           "source": "Ars Technica",
@@ -65,12 +71,6 @@
           "link": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
           "source": "The Verge",
           "published": "2026-12-30T18:25:25.000Z"
-        },
-        {
-          "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
-          "link": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
-          "source": "The Verge",
-          "published": "2026-12-30T15:23:46.000Z"
         }
       ]
     }
