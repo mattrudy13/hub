@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T21:20:53.121Z",
+  "updated": "2026-12-30T22:20:51.318Z",
   "failed": [],
   "channels": [
     {
@@ -8,6 +8,13 @@
       "name": "Squeex VODs",
       "thumb": "https://yt3.ggpht.com/wKlKj0Xf1dGiQX6cdNQ4GYlTi_Mkkq-fT3s3Pqd2Qy_PKAKB2V6hROocAQHfLtXsI8puC_Aorg=s88-c-k-c0x00ffffff-no-rj",
       "videos": [
+        {
+          "id": "OGhlomGSWqI",
+          "title": "My counter-strike demons came out",
+          "published": "2026-12-30T21:27:31Z",
+          "thumb": "https://i.ytimg.com/vi/OGhlomGSWqI/mqdefault.jpg",
+          "seen": "2026-12-30T22:20:49.352Z"
+        },
         {
           "id": "LAs1RttDOsQ",
           "title": "I became a doctor... lives were lost (Squeex plays Two Point Hospital)",
@@ -35,13 +42,6 @@
           "published": "2026-12-24T04:21:34Z",
           "thumb": "https://i.ytimg.com/vi/felSrccvSKE/mqdefault.jpg",
           "seen": "2026-12-24T05:20:50.375Z"
-        },
-        {
-          "id": "cgWipZa8-0s",
-          "title": "Squeex plays Detroit: Become Human (2/3)",
-          "published": "2026-12-22T06:45:44Z",
-          "thumb": "https://i.ytimg.com/vi/cgWipZa8-0s/mqdefault.jpg",
-          "seen": "2026-12-22T09:10:49.682Z"
         }
       ]
     },
