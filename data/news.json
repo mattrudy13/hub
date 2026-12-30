@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T15:20:50.126Z",
+  "updated": "2026-12-30T16:20:52.856Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-          "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-30T15:10:12.000Z"
-        },
-        {
           "title": "Bishop says more than 30 Christians beheaded in Mozambique",
           "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-30T15:01:36.000Z"
+          "published": "2026-12-30T15:35:16.000Z"
         },
         {
-          "title": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
-          "link": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
+          "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+          "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-30T15:32:19.000Z"
+        },
+        {
+          "title": "27 ways to change your life in 2027",
+          "link": "https://www.npr.org/2026/12/30/nx-s1-6095450/27-ways-to-change-your-life-in-2027",
           "source": "NPR",
-          "published": "2026-12-30T12:46:19.000Z"
+          "published": "2026-12-30T15:18:47.000Z"
         }
       ]
     },
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
+          "title": "Restaurant bankruptcies hit record high in 2026",
+          "link": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
+          "source": "CNBC",
+          "published": "2026-12-30T16:05:16.000Z"
+        },
+        {
+          "title": "The unlikely driver of value stocks’ dramatic outperformance this year",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=009271b0-0459-4c9f-af6a-85bb1f4bcc89&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-30T15:43:18.000Z"
+        },
+        {
           "title": "Treasury yields ease as market waits to learn what’s been on Fed minds",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=732cbe5f-2bd5-4d77-8ab9-17cb7495219b&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-30T14:52:35.000Z"
-        },
-        {
-          "title": "Restaurant bankruptcies hit record high in 2026",
-          "link": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
-          "source": "CNBC",
-          "published": "2026-12-30T14:42:56.000Z"
-        },
-        {
-          "title": "S&P and Nasdaq open higher as chip and cybersecurity stocks rally — follow live",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=af5e23d5-2dad-43c1-aa9a-d812ae0393fc&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-30T14:32:25.000Z"
         }
       ]
     },
@@ -55,16 +55,16 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+          "link": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+          "source": "The Verge",
+          "published": "2026-12-30T15:23:46.000Z"
+        },
+        {
           "title": "Google’s Gemini AI code breach is being investigated by the FBI",
           "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
           "source": "The Verge",
           "published": "2026-12-30T14:28:47.000Z"
-        },
-        {
-          "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
-          "link": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
-          "source": "The Verge",
-          "published": "2026-12-30T14:00:00.000Z"
         },
         {
           "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
