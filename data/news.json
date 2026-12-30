@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T23:20:49.694Z",
+  "updated": "2026-12-30T00:21:11.574Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
+          "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
+          "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-29T23:46:29.000Z"
+        },
+        {
+          "title": "UN Condemns U.S. Strikes while Miami cheers",
+          "link": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
+          "source": "NPR",
+          "published": "2026-12-29T22:11:00.000Z"
+        },
+        {
           "title": "Report says New Jersey organ transplant organization's practices put patients at risk",
           "link": "https://www.npr.org/2026/12/29/nx-s1-6095295/report-says-new-jersey-organ-transplant-organizations-practices-put-patients-at-risk",
           "source": "NPR",
           "published": "2026-12-29T22:08:49.000Z"
-        },
-        {
-          "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
-          "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-29T22:06:58.000Z"
-        },
-        {
-          "title": "Life goes on in Havana the day after",
-          "link": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes",
-          "source": "NPR",
-          "published": "2026-12-29T21:41:24.000Z"
         }
       ]
     },
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
+          "title": "AI CEOs set to face off with Congress. Why more safety rules could help Big Tech",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=37311e4f-e732-4261-8bb2-7dcbad494daf&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-29T23:20:35.000Z"
+        },
+        {
           "title": "Want to work less but not ready to retire? Here’s how to make the shift.",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=86e01421-e9fc-4afd-9ba0-08868aaf2b4f&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-29T22:02:54.000Z"
-        },
-        {
-          "title": "Stocks end lower, as Dow and S&P 500 log first 'death crosses' since April 2025",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=790d976c-d4bd-4b8b-a1ef-5f166674eae3&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-29T21:07:08.000Z"
         },
         {
           "title": "Starbucks to test new food items in 2027 as turnaround gains steam",
@@ -55,6 +55,12 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+          "link": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+          "source": "The Verge",
+          "published": "2026-12-29T23:24:45.000Z"
+        },
+        {
           "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
           "source": "The Verge",
@@ -65,12 +71,6 @@
           "link": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
           "source": "Ars Technica",
           "published": "2026-12-29T20:41:40.000Z"
-        },
-        {
-          "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
-          "link": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
-          "source": "Ars Technica",
-          "published": "2026-12-29T18:10:01.000Z"
         }
       ]
     }
