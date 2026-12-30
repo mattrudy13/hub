@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T00:21:11.574Z",
+  "updated": "2026-12-30T01:21:05.955Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
-          "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+          "title": "The end of the world? Why some experts are worried - and others aren't",
+          "link": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-29T23:46:29.000Z"
+          "published": "2026-12-30T01:03:49.000Z"
+        },
+        {
+          "title": "Adoption rights campaigner Philomena Lee dies aged 93",
+          "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-30T00:47:02.000Z"
         },
         {
           "title": "UN Condemns U.S. Strikes while Miami cheers",
           "link": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
           "source": "NPR",
           "published": "2026-12-29T22:11:00.000Z"
-        },
-        {
-          "title": "Report says New Jersey organ transplant organization's practices put patients at risk",
-          "link": "https://www.npr.org/2026/12/29/nx-s1-6095295/report-says-new-jersey-organ-transplant-organizations-practices-put-patients-at-risk",
-          "source": "NPR",
-          "published": "2026-12-29T22:08:49.000Z"
         }
       ]
     },

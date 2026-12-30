@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T00:21:12.513Z",
+  "updated": "2026-12-30T01:21:08.151Z",
   "minLine": 7,
   "days": [
     "2026-12-28",
@@ -26,6 +26,28 @@
         "abbr": "DART",
         "rank": null,
         "score": 47
+      }
+    },
+    {
+      "league": "cbb",
+      "date": "2026-12-29",
+      "id": "401921092",
+      "line": 7.5,
+      "details": "UMBC -7.5",
+      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921092/coppin-st-umbc",
+      "winner": {
+        "id": "2154",
+        "name": "Coppin St",
+        "abbr": "COPP",
+        "rank": null,
+        "score": 75
+      },
+      "loser": {
+        "id": "2378",
+        "name": "UMBC",
+        "abbr": "UMBC",
+        "rank": null,
+        "score": 63
       }
     }
   ],
@@ -537,8 +559,8 @@
     "cbb:401926140": {
       "date": "2026-12-29",
       "fav": "26",
-      "line": 9.5,
-      "details": "UCLA -9.5"
+      "line": 8.5,
+      "details": "UCLA -8.5"
     },
     "cbb:401921070": {
       "date": "2026-12-29",
@@ -602,6 +624,26 @@
       "line": null
     },
     "cbb:401911068": {
+      "date": "2026-12-29",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401929416": {
+      "date": "2026-12-29",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401911285": {
+      "date": "2026-12-29",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401911065": {
+      "date": "2026-12-29",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401925070": {
       "date": "2026-12-29",
       "fav": null,
       "line": null
