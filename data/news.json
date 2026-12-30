@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T19:20:51.694Z",
+  "updated": "2026-12-30T20:20:51.857Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
+          "title": "California will ring in the New Year with heavy rain and snow",
+          "link": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather",
+          "source": "NPR",
+          "published": "2026-12-30T19:57:31.000Z"
+        },
+        {
+          "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+          "link": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-30T19:17:46.000Z"
+        },
+        {
           "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
           "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-30T18:49:24.000Z"
-        },
-        {
-          "title": "Ukrainians hope for respite ahead of new year ceasefire",
-          "link": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-30T18:33:47.000Z"
-        },
-        {
-          "title": "Greetings from Iraq's central marshes, where water is returning after drought",
-          "link": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
-          "source": "NPR",
-          "published": "2026-12-30T17:31:40.000Z"
         }
       ]
     },
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
+          "title": "Stocks down sharply in final hour as Fed minutes reveal hawish approach to rates",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=598b81c3-3ace-416c-8df1-d272ec90fbbd&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-30T20:15:56.000Z"
+        },
+        {
+          "title": "Fed officials backed future rate hikes after inflation fight ‘stalled’: minutes",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e3dd5504-9086-425a-a035-6758547c2489&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-30T19:46:42.000Z"
+        },
+        {
           "title": "Restaurant bankruptcies hit record high in 2026",
           "link": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
           "source": "CNBC",
           "published": "2026-12-30T17:39:28.000Z"
-        },
-        {
-          "title": "Tesla's SpaceX ‘safety net’ is gone. Now it has to turn hype into reality.",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=39dc6963-9f80-47b6-9d13-2945b8f16fcc&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-30T17:30:57.000Z"
-        },
-        {
-          "title": "Watch the Fed minutes for insight into the last rate decision. And the next.",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=16916aae-7071-4526-8b89-0de8a87f9891&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-30T16:55:58.000Z"
         }
       ]
     },
@@ -54,6 +54,12 @@
       "key": "tech",
       "name": "Tech",
       "items": [
+        {
+          "title": "The Trump Administration doesn't have a science policy; it has four",
+          "link": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
+          "source": "Ars Technica",
+          "published": "2026-12-30T20:12:33.000Z"
+        },
         {
           "title": "Trump signs ban on prediction market gambling involving war and death",
           "link": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
@@ -65,12 +71,6 @@
           "link": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
           "source": "The Verge",
           "published": "2026-12-30T15:23:46.000Z"
-        },
-        {
-          "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
-          "link": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
-          "source": "Ars Technica",
-          "published": "2026-12-30T13:00:27.000Z"
         }
       ]
     }
