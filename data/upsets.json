@@ -1,11 +1,33 @@
 {
-  "updated": "2026-12-30T02:21:13.159Z",
+  "updated": "2026-12-30T03:20:52.626Z",
   "minLine": 7,
   "days": [
     "2026-12-28",
     "2026-12-29"
   ],
   "upsets": [
+    {
+      "league": "cbb",
+      "date": "2026-12-29",
+      "id": "401925082",
+      "line": 8.5,
+      "details": "SFA -8.5",
+      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401925082/nwestern-st-sf-austin",
+      "winner": {
+        "id": "2466",
+        "name": "N'Western St",
+        "abbr": "NWST",
+        "rank": null,
+        "score": 74
+      },
+      "loser": {
+        "id": "2617",
+        "name": "SF Austin",
+        "abbr": "SFA",
+        "rank": null,
+        "score": 73
+      }
+    },
     {
       "league": "cbb",
       "date": "2026-12-29",
@@ -684,6 +706,16 @@
       "line": null
     },
     "cbb:401911479": {
+      "date": "2026-12-29",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401917593": {
+      "date": "2026-12-29",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401911355": {
       "date": "2026-12-29",
       "fav": null,
       "line": null
