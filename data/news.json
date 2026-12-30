@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T12:20:49.817Z",
+  "updated": "2026-12-30T13:20:50.083Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
-          "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+          "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+          "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2026-12-30T12:01:59.000Z"
+          "published": "2026-12-30T13:14:06.000Z"
         },
         {
-          "title": "In 2026, filmmaking turned to the artifice of storytelling",
-          "link": "https://www.npr.org/2026/12/30/nx-s1-6095111/2026-in-review-you-can-see-everything-reality-tv-movies-digger",
+          "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
+          "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-30T13:03:45.000Z"
+        },
+        {
+          "title": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
+          "link": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
           "source": "NPR",
-          "published": "2026-12-30T12:00:00.000Z"
-        },
-        {
-          "title": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
-          "link": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-30T11:56:25.000Z"
+          "published": "2026-12-30T12:46:19.000Z"
         }
       ]
     },
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
+          "title": "U.S. dollar hits 2026 high — follow MarketWatch’s live markets coverage",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=16baf2e8-6839-419c-aeca-01468cc8839d&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-30T12:56:10.000Z"
+        },
+        {
           "title": "AI CEOs set to face off with Congress. Why more safety rules could help Big Tech",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=37311e4f-e732-4261-8bb2-7dcbad494daf&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-29T23:20:35.000Z"
-        },
-        {
-          "title": "Want to work less but not ready to retire? Here’s how to make the shift.",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=86e01421-e9fc-4afd-9ba0-08868aaf2b4f&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-29T22:02:54.000Z"
         },
         {
           "title": "Starbucks to test new food items in 2027 as turnaround gains steam",
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Smart gadget vendors made dumb devices feel smart in 2026",
+          "link": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
+          "source": "Ars Technica",
+          "published": "2026-12-30T13:00:27.000Z"
+        },
+        {
+          "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+          "source": "The Verge",
+          "published": "2026-12-30T13:00:00.000Z"
+        },
+        {
           "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
           "link": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
           "source": "Ars Technica",
           "published": "2026-12-30T12:00:04.000Z"
-        },
-        {
-          "title": "The year AI hacked it all",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
-          "source": "The Verge",
-          "published": "2026-12-30T12:00:00.000Z"
-        },
-        {
-          "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
-          "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
-          "source": "The Verge",
-          "published": "2026-12-30T11:00:48.000Z"
         }
       ]
     }
