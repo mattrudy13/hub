@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T13:20:50.083Z",
+  "updated": "2026-12-30T14:20:50.975Z",
   "failed": [],
   "sections": [
     {
@@ -7,16 +7,16 @@
       "name": "US & World",
       "items": [
         {
+          "title": "Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'",
+          "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-30T13:27:36.000Z"
+        },
+        {
           "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
           "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-30T13:14:06.000Z"
-        },
-        {
-          "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
-          "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-30T13:03:45.000Z"
         },
         {
           "title": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
-          "title": "U.S. dollar hits 2026 high — follow MarketWatch’s live markets coverage",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=16baf2e8-6839-419c-aeca-01468cc8839d&mod=mw_rss_bulletins",
+          "title": "Economic calendar: We’ll learn at 2 p.m. what’s been on Fed minds",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=cfe16571-490d-4f7c-aa96-d46d557c1a35&mod=mw_rss_bulletins",
           "source": "MarketWatch",
-          "published": "2026-12-30T12:56:10.000Z"
+          "published": "2026-12-30T13:52:06.000Z"
         },
         {
-          "title": "AI CEOs set to face off with Congress. Why more safety rules could help Big Tech",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=37311e4f-e732-4261-8bb2-7dcbad494daf&mod=mw_rss_bulletins",
+          "title": "Gold falls to six-week low — follow MarketWatch’s minute-by-minute live coverage",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=41db513c-2b1e-449c-94a8-2b79bccc9331&mod=mw_rss_bulletins",
           "source": "MarketWatch",
-          "published": "2026-12-29T23:20:35.000Z"
+          "published": "2026-12-30T13:43:29.000Z"
         },
         {
           "title": "Starbucks to test new food items in 2027 as turnaround gains steam",
@@ -55,7 +55,13 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Smart gadget vendors made dumb devices feel smart in 2026",
+          "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
+          "link": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
+          "source": "The Verge",
+          "published": "2026-12-30T14:00:00.000Z"
+        },
+        {
+          "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
           "link": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
           "source": "Ars Technica",
           "published": "2026-12-30T13:00:27.000Z"
@@ -65,12 +71,6 @@
           "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
           "source": "The Verge",
           "published": "2026-12-30T13:00:00.000Z"
-        },
-        {
-          "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
-          "link": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
-          "source": "Ars Technica",
-          "published": "2026-12-30T12:00:04.000Z"
         }
       ]
     }
