@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-31T13:20:51.556Z",
+  "updated": "2026-12-31T14:20:51.681Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+          "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-31T13:29:33.000Z"
+        },
         {
           "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
           "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
@@ -17,12 +23,6 @@
           "link": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
           "source": "NPR",
           "published": "2026-12-31T12:23:21.000Z"
-        },
-        {
-          "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
-          "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-31T11:25:36.000Z"
         }
       ]
     },
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
-          "title": "What you need to know about stock and bond trading on New Year’s Eve",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f5242350-c3d4-4023-831f-d84c4379d567&mod=mw_rss_bulletins",
+          "title": "Economic calendar: Weekly jobless claims are year’s final major data point",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b2dccedb-c494-40b4-88e9-cdd4dd921048&mod=mw_rss_bulletins",
           "source": "MarketWatch",
-          "published": "2026-12-31T12:37:38.000Z"
+          "published": "2026-12-31T13:35:07.000Z"
         },
         {
-          "title": "Oil prices jump over 5% on reports Trump is considering new strikes on Iran",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=1e9fd77d-b989-46db-a716-46287e336438&mod=mw_rss_bulletins",
+          "title": "U.S. stocks have declined in five straight New Year’s Eve trading sessions",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=8c1e203f-53b8-49ed-9f70-704a99e76d91&mod=mw_rss_bulletins",
           "source": "MarketWatch",
-          "published": "2026-12-31T09:37:14.000Z"
+          "published": "2026-12-31T13:27:58.000Z"
         },
         {
           "title": "Restaurant bankruptcies hit record high in 2026",
