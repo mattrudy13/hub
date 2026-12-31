@@ -1,11 +1,34 @@
 {
-  "updated": "2026-12-31T19:20:48.785Z",
+  "updated": "2026-12-31T20:21:04.862Z",
   "minLine": 7,
   "days": [
     "2026-12-30",
     "2026-12-31"
   ],
-  "upsets": [],
+  "upsets": [
+    {
+      "league": "cbb",
+      "date": "2026-12-31",
+      "id": "401911957",
+      "line": 8.5,
+      "details": "APP -8.5",
+      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911957/troy-app-state",
+      "winner": {
+        "id": "2653",
+        "name": "Troy",
+        "abbr": "TROY",
+        "rank": null,
+        "score": 85
+      },
+      "loser": {
+        "id": "2026",
+        "name": "App State",
+        "abbr": "APP",
+        "rank": null,
+        "score": 75
+      }
+    }
+  ],
   "lines": {
     "cfb:401874427": {
       "date": "2026-12-30",
@@ -482,8 +505,8 @@
     "cbb:401911962": {
       "date": "2026-12-31",
       "fav": "276",
-      "line": 8.5,
-      "details": "MRSH -8.5"
+      "line": 9.5,
+      "details": "MRSH -9.5"
     },
     "cbb:401905603": {
       "date": "2026-12-31",
@@ -506,8 +529,8 @@
     "cbb:401920582": {
       "date": "2026-12-31",
       "fav": "156",
-      "line": 2.5,
-      "details": "CREI -2.5"
+      "line": 1.5,
+      "details": "CREI -1.5"
     },
     "cbb:401917387": {
       "date": "2026-12-31",
@@ -530,8 +553,8 @@
     "cbb:401905604": {
       "date": "2026-12-31",
       "fav": "55",
-      "line": 2.5,
-      "details": "JXST -2.5"
+      "line": 1.5,
+      "details": "JXST -1.5"
     },
     "cbb:401927752": {
       "date": "2026-12-31",
@@ -592,6 +615,21 @@
       "fav": "2540",
       "line": 9.5,
       "details": "UCSB -9.5"
+    },
+    "cbb:401932056": {
+      "date": "2026-12-31",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401926829": {
+      "date": "2026-12-31",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401924709": {
+      "date": "2026-12-31",
+      "fav": null,
+      "line": null
     }
   }
 }
