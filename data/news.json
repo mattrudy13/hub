@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T11:21:02.316Z",
+  "updated": "2026-12-31T12:21:05.320Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
+          "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
+          "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-31T11:25:36.000Z"
+        },
+        {
           "title": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
           "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-31T11:19:18.000Z"
         },
         {
-          "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
-          "link": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-31T11:08:35.000Z"
-        },
-        {
-          "title": "Jazz historian Kevin Whitehead remembers a few musicians who died in 2026",
-          "link": "https://www.npr.org/2026/12/31/nx-s1-6088781/fa-kevin-whitehead-jazz-remembrance-2026",
+          "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+          "link": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
           "source": "NPR",
-          "published": "2026-12-31T10:00:00.000Z"
+          "published": "2026-12-31T11:13:35.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "The EPA won’t pull the plug on its online archive just yet",
-          "link": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+          "title": "The best cars Ars Technica drove in 2026",
+          "link": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
+          "source": "Ars Technica",
+          "published": "2026-12-31T12:00:03.000Z"
+        },
+        {
+          "title": "2026’s biggest power play",
+          "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
           "source": "The Verge",
-          "published": "2026-12-30T22:59:07.000Z"
+          "published": "2026-12-31T12:00:00.000Z"
         },
         {
-          "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
-          "link": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
-          "source": "Ars Technica",
-          "published": "2026-12-30T21:07:58.000Z"
-        },
-        {
-          "title": "The Trump Administration doesn't have a science policy; it has four",
-          "link": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
-          "source": "Ars Technica",
-          "published": "2026-12-30T20:12:33.000Z"
+          "title": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
+          "link": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas",
+          "source": "The Verge",
+          "published": "2026-12-31T12:00:00.000Z"
         }
       ]
     }
