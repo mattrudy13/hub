@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T20:21:04.862Z",
+  "updated": "2026-12-31T21:20:46.676Z",
   "minLine": 7,
   "days": [
     "2026-12-30",
@@ -26,6 +26,28 @@
         "abbr": "APP",
         "rank": null,
         "score": 75
+      }
+    },
+    {
+      "league": "cbb",
+      "date": "2026-12-31",
+      "id": "401917947",
+      "line": 7.5,
+      "details": "CARK -7.5",
+      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917947/fgcu-c-arkansas",
+      "winner": {
+        "id": "526",
+        "name": "FGCU",
+        "abbr": "FGCU",
+        "rank": null,
+        "score": 67
+      },
+      "loser": {
+        "id": "2110",
+        "name": "C Arkansas",
+        "abbr": "CARK",
+        "rank": null,
+        "score": 64
       }
     }
   ],
@@ -565,8 +587,8 @@
     "cbb:401917388": {
       "date": "2026-12-31",
       "fav": "300",
-      "line": 10.5,
-      "details": "UCI -10.5"
+      "line": 9.5,
+      "details": "UCI -9.5"
     },
     "cbb:401913428": {
       "date": "2026-12-31",
@@ -577,8 +599,8 @@
     "cbb:401905605": {
       "date": "2026-12-31",
       "fav": "98",
-      "line": 2.5,
-      "details": "WKU -2.5"
+      "line": 1.5,
+      "details": "WKU -1.5"
     },
     "cbb:401920583": {
       "date": "2026-12-31",
@@ -627,6 +649,16 @@
       "line": null
     },
     "cbb:401924709": {
+      "date": "2026-12-31",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401929398": {
+      "date": "2026-12-31",
+      "fav": null,
+      "line": null
+    },
+    "cbb:401929393": {
       "date": "2026-12-31",
       "fav": null,
       "line": null

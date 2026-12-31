@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T20:21:04.249Z",
+  "updated": "2026-12-31T21:20:45.808Z",
   "failed": [],
   "sections": [
     {
@@ -7,16 +7,16 @@
       "name": "US & World",
       "items": [
         {
+          "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+          "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-31T21:12:28.000Z"
+        },
+        {
           "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
           "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-31T20:15:31.000Z"
-        },
-        {
-          "title": "California's Rose Parade postponed for first time ever over relentless storm",
-          "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-31T18:59:27.000Z"
         },
         {
           "title": "2026 was the year that AI became impossible to ignore",
@@ -31,22 +31,22 @@
       "name": "Business",
       "items": [
         {
+          "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+          "link": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+          "source": "CNBC",
+          "published": "2026-12-31T21:18:13.000Z"
+        },
+        {
+          "title": "Dow, S&P 500 and Nasdaq close lower, as stocks end turbulent 2026 on a down note",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=9835d84e-1938-4831-85b4-ea82574cedfa&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-31T21:04:53.000Z"
+        },
+        {
           "title": "Stocks down sharply in final hour of 2026 as inflation fears push up bond yields",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=07d7dff2-ac3a-4f79-8ba0-02578534941c&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-31T20:07:43.000Z"
-        },
-        {
-          "title": "After a rough year-end selloff, why Micron’s stock could regain its mojo in 2027",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=8cfa566b-a287-4c90-b9b4-0d886f69323a&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-31T19:38:31.000Z"
-        },
-        {
-          "title": "Restaurant bankruptcies hit record high in 2026",
-          "link": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
-          "source": "CNBC",
-          "published": "2026-12-30T17:39:28.000Z"
         }
       ]
     },
