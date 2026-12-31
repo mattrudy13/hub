@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T12:21:05.320Z",
+  "updated": "2026-12-31T13:20:51.556Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
+          "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+          "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2026-12-31T12:33:17.000Z"
+        },
+        {
+          "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
+          "link": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
+          "source": "NPR",
+          "published": "2026-12-31T12:23:21.000Z"
+        },
+        {
           "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
           "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-31T11:25:36.000Z"
-        },
-        {
-          "title": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
-          "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-31T11:19:18.000Z"
-        },
-        {
-          "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
-          "link": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
-          "source": "NPR",
-          "published": "2026-12-31T11:13:35.000Z"
         }
       ]
     },
@@ -31,16 +31,16 @@
       "name": "Business",
       "items": [
         {
+          "title": "What you need to know about stock and bond trading on New Year’s Eve",
+          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f5242350-c3d4-4023-831f-d84c4379d567&mod=mw_rss_bulletins",
+          "source": "MarketWatch",
+          "published": "2026-12-31T12:37:38.000Z"
+        },
+        {
           "title": "Oil prices jump over 5% on reports Trump is considering new strikes on Iran",
           "link": "https://www.marketwatch.com/bulletins/redirect/go?g=1e9fd77d-b989-46db-a716-46287e336438&mod=mw_rss_bulletins",
           "source": "MarketWatch",
           "published": "2026-12-31T09:37:14.000Z"
-        },
-        {
-          "title": "Should I dip into my 401(k) to pay my credit-card debt?",
-          "link": "https://www.marketwatch.com/bulletins/redirect/go?g=732d58b1-638b-40c6-a0f0-ed661163befa&mod=mw_rss_bulletins",
-          "source": "MarketWatch",
-          "published": "2026-12-31T00:28:36.000Z"
         },
         {
           "title": "Restaurant bankruptcies hit record high in 2026",
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
+          "link": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+          "source": "Ars Technica",
+          "published": "2026-12-31T13:00:55.000Z"
+        },
+        {
+          "title": "2026: a year in art on The Verge",
+          "link": "https://www.theverge.com/tech/1063368/art-2026-best",
+          "source": "The Verge",
+          "published": "2026-12-31T13:00:00.000Z"
+        },
+        {
           "title": "The best cars Ars Technica drove in 2026",
           "link": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
           "source": "Ars Technica",
           "published": "2026-12-31T12:00:03.000Z"
-        },
-        {
-          "title": "2026’s biggest power play",
-          "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
-          "source": "The Verge",
-          "published": "2026-12-31T12:00:00.000Z"
-        },
-        {
-          "title": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
-          "link": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas",
-          "source": "The Verge",
-          "published": "2026-12-31T12:00:00.000Z"
         }
       ]
     }
