@@ -1,23 +1,9 @@
 {
-  "updated": "2026-12-31T00:20:56.105Z",
-  "from": "2026-12-31T00:20:55Z",
-  "to": "2027-01-14T00:20:55Z",
+  "updated": "2026-12-31T01:20:53.381Z",
+  "from": "2026-12-31T01:20:52Z",
+  "to": "2027-01-14T01:20:52Z",
   "radiusMiles": 25,
   "events": [
-    {
-      "id": "vv1AvZkfwGkemXShx",
-      "name": "Dave Matthews Tribute Band",
-      "date": "2026-12-30",
-      "time": "20:00",
-      "status": "onsale",
-      "kind": "Music",
-      "genre": null,
-      "venue": "Elevation 27",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/dave-matthews-tribute-band-virginia-beach-virginia-12-30-2026/event/01006532AEFB36E2",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/e/d04/9c3a569c-12bf-4186-aa60-479eaaab9d04_RETINA_PORTRAIT_16_9.jpg"
-    },
     {
       "id": "vv1k7Z_KQKG7W1ga",
       "name": "BayPort Credit Union Holiday Trail of Lights",
