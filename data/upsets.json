@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T23:20:46.510Z",
+  "updated": "2026-12-31T23:43:52.792Z",
   "minLine": 7,
   "days": [
     "2026-12-30",
@@ -75,28 +75,6 @@
     {
       "league": "cbb",
       "date": "2026-12-31",
-      "id": "401917975",
-      "line": 7.5,
-      "details": "ACU -7.5",
-      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917975/north-florida-abilene-chrstn",
-      "winner": {
-        "id": "2454",
-        "name": "North Florida",
-        "abbr": "UNF",
-        "rank": null,
-        "score": 76
-      },
-      "loser": {
-        "id": "2000",
-        "name": "Abilene Chrstn",
-        "abbr": "ACU",
-        "rank": null,
-        "score": 69
-      }
-    },
-    {
-      "league": "cbb",
-      "date": "2026-12-31",
       "id": "401917947",
       "line": 7.5,
       "details": "CARK -7.5",
@@ -114,6 +92,28 @@
         "abbr": "CARK",
         "rank": null,
         "score": 64
+      }
+    },
+    {
+      "league": "cbb",
+      "date": "2026-12-31",
+      "id": "401917975",
+      "line": 7.5,
+      "details": "ACU -7.5",
+      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917975/north-florida-abilene-chrstn",
+      "winner": {
+        "id": "2454",
+        "name": "North Florida",
+        "abbr": "UNF",
+        "rank": null,
+        "score": 76
+      },
+      "loser": {
+        "id": "2000",
+        "name": "Abilene Chrstn",
+        "abbr": "ACU",
+        "rank": null,
+        "score": 69
       }
     }
   ],
