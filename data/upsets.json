@@ -1,11 +1,55 @@
 {
-  "updated": "2026-12-31T22:20:55.107Z",
+  "updated": "2026-12-31T23:20:46.510Z",
   "minLine": 7,
   "days": [
     "2026-12-30",
     "2026-12-31"
   ],
   "upsets": [
+    {
+      "league": "cbb",
+      "date": "2026-12-31",
+      "id": "401905606",
+      "line": 13.5,
+      "details": "SHSU -13.5",
+      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401905606/missouri-st-sam-houston",
+      "winner": {
+        "id": "2623",
+        "name": "Missouri St",
+        "abbr": "MOST",
+        "rank": null,
+        "score": 76
+      },
+      "loser": {
+        "id": "2534",
+        "name": "Sam Houston",
+        "abbr": "SHSU",
+        "rank": null,
+        "score": 70
+      }
+    },
+    {
+      "league": "cbb",
+      "date": "2026-12-31",
+      "id": "401911962",
+      "line": 9.5,
+      "details": "MRSH -9.5",
+      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911962/south-alabama-marshall",
+      "winner": {
+        "id": "6",
+        "name": "South Alabama",
+        "abbr": "USA",
+        "rank": null,
+        "score": 73
+      },
+      "loser": {
+        "id": "276",
+        "name": "Marshall",
+        "abbr": "MRSH",
+        "rank": null,
+        "score": 70
+      }
+    },
     {
       "league": "cbb",
       "date": "2026-12-31",
@@ -26,6 +70,28 @@
         "abbr": "APP",
         "rank": null,
         "score": 75
+      }
+    },
+    {
+      "league": "cbb",
+      "date": "2026-12-31",
+      "id": "401917975",
+      "line": 7.5,
+      "details": "ACU -7.5",
+      "link": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917975/north-florida-abilene-chrstn",
+      "winner": {
+        "id": "2454",
+        "name": "North Florida",
+        "abbr": "UNF",
+        "rank": null,
+        "score": 76
+      },
+      "loser": {
+        "id": "2000",
+        "name": "Abilene Chrstn",
+        "abbr": "ACU",
+        "rank": null,
+        "score": 69
       }
     },
     {
@@ -605,8 +671,8 @@
     "cbb:401920583": {
       "date": "2026-12-31",
       "fav": "41",
-      "line": 9.5,
-      "details": "CONN -9.5"
+      "line": 10.5,
+      "details": "CONN -10.5"
     },
     "cbb:401927753": {
       "date": "2026-12-31",
@@ -629,8 +695,8 @@
     "cbb:401911711": {
       "date": "2026-12-31",
       "fav": "2634",
-      "line": 9.5,
-      "details": "TNST -9.5"
+      "line": 8.5,
+      "details": "TNST -8.5"
     },
     "cbb:401917389": {
       "date": "2026-12-31",

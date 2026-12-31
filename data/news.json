@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-31T22:20:54.608Z",
+  "updated": "2026-12-31T23:20:45.882Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
+          "link": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
+          "source": "NPR",
+          "published": "2026-12-31T22:50:49.000Z"
+        },
         {
           "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
           "link": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
@@ -17,12 +23,6 @@
           "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2026-12-31T21:46:27.000Z"
-        },
-        {
-          "title": "2026 was the year that AI became impossible to ignore",
-          "link": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
-          "source": "NPR",
-          "published": "2026-12-31T17:31:03.000Z"
         }
       ]
     },
