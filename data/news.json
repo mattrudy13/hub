@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T12:21:08.477Z",
+  "updated": "2027-01-01T13:20:51.002Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
+          "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
+          "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2027-01-01T13:10:09.000Z"
+        },
+        {
+          "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+          "link": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
+          "source": "NPR",
+          "published": "2027-01-01T12:23:19.000Z"
+        },
+        {
           "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
           "link": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2027-01-01T12:16:53.000Z"
-        },
-        {
-          "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
-          "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2027-01-01T11:53:42.000Z"
-        },
-        {
-          "title": "Pope urges peace and salvation for world dominated by 'worship of power'",
-          "link": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
-          "source": "NPR",
-          "published": "2027-01-01T11:50:49.000Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Tech",
       "items": [
         {
-          "title": "Physical AI’s big year came with warning signs of a possible slowdown",
-          "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
-          "source": "Ars Technica",
-          "published": "2027-01-01T12:00:59.000Z"
-        },
-        {
-          "title": "What made California storms bad enough to postpone the Rose Parade",
-          "link": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+          "title": "Meet the new tech laws of 2027",
+          "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
           "source": "The Verge",
-          "published": "2026-12-31T19:24:54.000Z"
+          "published": "2027-01-01T13:00:00.000Z"
         },
         {
-          "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
-          "link": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+          "title": "What to expect at CES 2027",
+          "link": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+          "source": "The Verge",
+          "published": "2027-01-01T13:00:00.000Z"
+        },
+        {
+          "title": "Strange prehistoric squid was the chunkiest of its kind",
+          "link": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
           "source": "Ars Technica",
-          "published": "2026-12-31T13:00:55.000Z"
+          "published": "2027-01-01T13:00:00.000Z"
         }
       ]
     }
