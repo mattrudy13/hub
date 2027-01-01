@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T13:20:51.002Z",
+  "updated": "2027-01-01T14:21:01.130Z",
   "failed": [],
   "sections": [
     {
@@ -55,21 +55,21 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Disney rings in the new year with full trailer for Ahsoka S2",
+          "link": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
+          "source": "Ars Technica",
+          "published": "2027-01-01T14:11:07.000Z"
+        },
+        {
+          "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+          "link": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+          "source": "The Verge",
+          "published": "2027-01-01T14:00:00.000Z"
+        },
+        {
           "title": "Meet the new tech laws of 2027",
           "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
           "source": "The Verge",
-          "published": "2027-01-01T13:00:00.000Z"
-        },
-        {
-          "title": "What to expect at CES 2027",
-          "link": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
-          "source": "The Verge",
-          "published": "2027-01-01T13:00:00.000Z"
-        },
-        {
-          "title": "Strange prehistoric squid was the chunkiest of its kind",
-          "link": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
-          "source": "Ars Technica",
           "published": "2027-01-01T13:00:00.000Z"
         }
       ]
