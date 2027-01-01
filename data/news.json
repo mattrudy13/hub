@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T11:20:48.188Z",
+  "updated": "2027-01-01T12:21:08.477Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
-          "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+          "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
+          "link": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2027-01-01T11:03:29.000Z"
+          "published": "2027-01-01T12:16:53.000Z"
         },
         {
-          "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-          "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+          "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+          "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2027-01-01T10:41:37.000Z"
+          "published": "2027-01-01T11:53:42.000Z"
         },
         {
-          "title": "Planning commission advances Trump projects in a marathon New Year's Eve meeting",
-          "link": "https://www.npr.org/2027/01/01/nx-s1-6097410/federal-planning-panel-approves-trumps-d-c-golf-course-plans",
+          "title": "Pope urges peace and salvation for world dominated by 'worship of power'",
+          "link": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
           "source": "NPR",
-          "published": "2027-01-01T09:17:40.000Z"
+          "published": "2027-01-01T11:50:49.000Z"
         }
       ]
     },
@@ -55,6 +55,12 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+          "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+          "source": "Ars Technica",
+          "published": "2027-01-01T12:00:59.000Z"
+        },
+        {
           "title": "What made California storms bad enough to postpone the Rose Parade",
           "link": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
           "source": "The Verge",
@@ -65,12 +71,6 @@
           "link": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
           "source": "Ars Technica",
           "published": "2026-12-31T13:00:55.000Z"
-        },
-        {
-          "title": "2026: a year in art on The Verge",
-          "link": "https://www.theverge.com/tech/1063368/art-2026-best",
-          "source": "The Verge",
-          "published": "2026-12-31T13:00:00.000Z"
         }
       ]
     }
