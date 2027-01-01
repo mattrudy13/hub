@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T14:21:01.130Z",
+  "updated": "2027-01-01T15:20:44.726Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
+          "title": "Reporter's Notebook: Looking back at the year that upended the Kennedy Center",
+          "link": "https://www.npr.org/2027/01/01/nx-s1-6098035/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center",
+          "source": "NPR",
+          "published": "2027-01-01T14:44:40.000Z"
+        },
+        {
+          "title": "As war drags on, what are Russians' hopes and fears for 2027?",
+          "link": "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2027-01-01T14:39:55.000Z"
+        },
+        {
           "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
           "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2027-01-01T13:10:09.000Z"
-        },
-        {
-          "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
-          "link": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
-          "source": "NPR",
-          "published": "2027-01-01T12:23:19.000Z"
-        },
-        {
-          "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
-          "link": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2027-01-01T12:16:53.000Z"
         }
       ]
     },
