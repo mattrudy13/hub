@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T20:20:46.311Z",
+  "updated": "2027-01-01T21:20:44.980Z",
   "failed": [],
   "sections": [
     {
@@ -7,16 +7,16 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-          "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+          "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+          "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2027-01-01T20:09:27.000Z"
+          "published": "2027-01-01T20:52:08.000Z"
         },
         {
-          "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
-          "link": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+          "title": "Truck explosion in New York City injures eight people",
+          "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2027-01-01T19:52:32.000Z"
+          "published": "2027-01-01T20:38:39.000Z"
         },
         {
           "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
@@ -55,6 +55,12 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+          "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "source": "The Verge",
+          "published": "2027-01-01T21:08:31.000Z"
+        },
+        {
           "title": "Exotic quantum vortexes can be modeled with soap bubbles",
           "link": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
           "source": "Ars Technica",
@@ -65,12 +71,6 @@
           "link": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
           "source": "The Verge",
           "published": "2027-01-01T18:03:32.000Z"
-        },
-        {
-          "title": "Bacterial debris can reset cells' internal clocks",
-          "link": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
-          "source": "Ars Technica",
-          "published": "2027-01-01T17:01:02.000Z"
         }
       ]
     }
