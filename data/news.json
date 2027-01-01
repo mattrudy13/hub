@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T07:16:35.305Z",
+  "updated": "2027-01-01T11:20:48.188Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "California high court rejects governor's request to commute hundreds of death row sentences",
-          "link": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences",
-          "source": "NPR",
-          "published": "2027-01-01T05:22:10.000Z"
-        },
-        {
-          "title": "The year ahead: What the world can expect in 2027",
-          "link": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
-          "source": "NPR",
-          "published": "2027-01-01T05:00:00.000Z"
-        },
-        {
-          "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-          "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+          "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+          "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2027-01-01T04:10:27.000Z"
+          "published": "2027-01-01T11:03:29.000Z"
+        },
+        {
+          "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+          "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2027-01-01T10:41:37.000Z"
+        },
+        {
+          "title": "Planning commission advances Trump projects in a marathon New Year's Eve meeting",
+          "link": "https://www.npr.org/2027/01/01/nx-s1-6097410/federal-planning-panel-approves-trumps-d-c-golf-course-plans",
+          "source": "NPR",
+          "published": "2027-01-01T09:17:40.000Z"
         }
       ]
     },
