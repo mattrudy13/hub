@@ -1,11 +1,17 @@
 {
-  "updated": "2027-01-01T05:20:44.483Z",
+  "updated": "2027-01-01T07:16:35.305Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "California high court rejects governor's request to commute hundreds of death row sentences",
+          "link": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences",
+          "source": "NPR",
+          "published": "2027-01-01T05:22:10.000Z"
+        },
         {
           "title": "The year ahead: What the world can expect in 2027",
           "link": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
@@ -17,12 +23,6 @@
           "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2027-01-01T04:10:27.000Z"
-        },
-        {
-          "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
-          "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2027-01-01T02:52:11.000Z"
         }
       ]
     },
