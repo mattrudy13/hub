@@ -1,23 +1,9 @@
 {
-  "updated": "2027-01-01T04:20:51.478Z",
-  "from": "2027-01-01T04:20:50Z",
-  "to": "2027-01-15T04:20:50Z",
+  "updated": "2027-01-01T05:20:47.397Z",
+  "from": "2027-01-01T05:20:47Z",
+  "to": "2027-01-15T05:20:47Z",
   "radiusMiles": 25,
   "events": [
-    {
-      "id": "vv1k7Z_KQKG7HQVB",
-      "name": "BayPort Credit Union Holiday Trail of Lights",
-      "date": "2026-12-31",
-      "time": null,
-      "status": "offsale",
-      "kind": "Other",
-      "genre": "Holiday",
-      "venue": "Virginia Aquarium",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/bayport-credit-union-holiday-trail-of-virginia-beach-virginia-12-31-2026/event/0100653693F1AD3A",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/a/cfd/a9f98386-edad-4051-94f7-f1d811ea1cfd_RETINA_PORTRAIT_16_9.jpg"
-    },
     {
       "id": "vv177Z_3GkmRcsWD",
       "name": "Last Fair Deal: New Year's Day Night 2 w/ The Dirty Grass Players",

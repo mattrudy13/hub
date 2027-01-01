@@ -1,11 +1,17 @@
 {
-  "updated": "2027-01-01T04:20:48.625Z",
+  "updated": "2027-01-01T05:20:44.483Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "The year ahead: What the world can expect in 2027",
+          "link": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
+          "source": "NPR",
+          "published": "2027-01-01T05:00:00.000Z"
+        },
         {
           "title": "Trump raises US auto tariffs on Canada in trade war escalation",
           "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
@@ -17,12 +23,6 @@
           "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2027-01-01T02:52:11.000Z"
-        },
-        {
-          "title": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
-          "link": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
-          "source": "NPR",
-          "published": "2026-12-31T23:16:36.000Z"
         }
       ]
     },
