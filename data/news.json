@@ -1,11 +1,17 @@
 {
-  "updated": "2027-01-01T00:21:05.317Z",
+  "updated": "2027-01-01T01:20:48.363Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+          "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2027-01-01T01:08:55.000Z"
+        },
         {
           "title": "Trump raises US auto tariffs on Canada in trade war escalation",
           "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
@@ -17,12 +23,6 @@
           "link": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
           "source": "NPR",
           "published": "2026-12-31T23:16:36.000Z"
-        },
-        {
-          "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
-          "link": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
-          "source": "NPR",
-          "published": "2026-12-31T22:50:49.000Z"
         }
       ]
     },
