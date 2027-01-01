@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T18:20:46.839Z",
+  "updated": "2027-01-01T19:20:49.194Z",
   "failed": [],
   "channels": [
     {
@@ -95,6 +95,13 @@
       "thumb": "https://yt3.ggpht.com/ytc/AIdro_nfDvwu14-iN5YZcaLIomwno1_3oFcYTmG5_kn7SMj_nec=s88-c-k-c0x00ffffff-no-rj",
       "videos": [
         {
+          "id": "-Hq69UW8nBc",
+          "title": "RIDING THE MOON | Moon Sweepers - Part 2",
+          "published": "2027-01-01T18:31:20Z",
+          "thumb": "https://i.ytimg.com/vi/-Hq69UW8nBc/mqdefault.jpg",
+          "seen": "2027-01-01T19:20:45.199Z"
+        },
+        {
           "id": "DP8_I-5DsDc",
           "title": "TIME to WAKE UP",
           "published": "2026-12-22T21:00:40Z",
@@ -117,17 +124,10 @@
         },
         {
           "id": "dti-ViT1FxI",
-          "title": "WE LOVE THE MOON | Moon Sweepers",
+          "title": "WE LOVE THE MOON | Moon Sweepers - Part 1",
           "published": "2026-12-19T21:04:13Z",
           "thumb": "https://i.ytimg.com/vi/dti-ViT1FxI/mqdefault.jpg",
           "seen": "2026-12-19T21:20:50.743Z"
-        },
-        {
-          "id": "ljgHEV8Jyog",
-          "title": "ACTUALLY SCARY | Bodycam: Zombies",
-          "published": "2026-12-11T19:57:09Z",
-          "thumb": "https://i.ytimg.com/vi/ljgHEV8Jyog/mqdefault.jpg",
-          "seen": "2026-12-11T20:20:53.394Z"
         }
       ]
     },

@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T18:20:44.997Z",
+  "updated": "2027-01-01T19:20:44.867Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
-          "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-          "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+          "title": "Truck explosion in New York City injures eight people",
+          "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2027-01-01T17:37:50.000Z"
+          "published": "2027-01-01T19:12:43.000Z"
+        },
+        {
+          "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+          "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2027-01-01T19:10:11.000Z"
         },
         {
           "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
           "link": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california",
           "source": "NPR",
           "published": "2027-01-01T17:24:12.000Z"
-        },
-        {
-          "title": "Powerful storm threatens second tornado near Los Angeles",
-          "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2027-01-01T16:37:30.000Z"
         }
       ]
     },
@@ -55,6 +55,12 @@
       "name": "Tech",
       "items": [
         {
+          "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+          "link": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+          "source": "Ars Technica",
+          "published": "2027-01-01T19:01:50.000Z"
+        },
+        {
           "title": "Google raises Pixel 11 prices by up to $350",
           "link": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
           "source": "The Verge",
@@ -65,12 +71,6 @@
           "link": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
           "source": "Ars Technica",
           "published": "2027-01-01T17:01:02.000Z"
-        },
-        {
-          "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
-          "source": "The Verge",
-          "published": "2027-01-01T16:56:47.000Z"
         }
       ]
     }
