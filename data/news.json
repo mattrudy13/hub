@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T01:20:48.363Z",
+  "updated": "2027-01-01T02:20:45.445Z",
   "failed": [],
   "sections": [
     {
@@ -7,16 +7,16 @@
       "name": "US & World",
       "items": [
         {
+          "title": "At least 60 dead after avalanche buries Kashmir village",
+          "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2027-01-01T01:43:18.000Z"
+        },
+        {
           "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
           "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2027-01-01T01:08:55.000Z"
-        },
-        {
-          "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-          "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2026-12-31T23:49:15.000Z"
         },
         {
           "title": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
