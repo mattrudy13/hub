@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T06:47:19.502Z",
+  "updated": "2027-01-02T11:20:54.798Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
+          "title": "Why have the US and Israel launched fresh strikes on Iran?",
+          "link": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2027-01-02T11:15:04.000Z"
+        },
+        {
           "title": "What we know about US and Israel's latest strikes on Iran",
           "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "published": "2027-01-02T06:21:36.000Z"
+          "published": "2027-01-02T11:13:58.000Z"
         },
         {
-          "title": "David Miliband says 2027 'shaping up to be year of living dangerously'",
-          "link": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2027-01-02T06:01:22.000Z"
-        },
-        {
-          "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
-          "link": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
+          "title": "The FDA says estrogen patches are available. Women hunting for them beg to differ",
+          "link": "https://www.npr.org/2027/01/02/nx-s1-6097375/estrogen-patch-estradiol-menopause-fda-shortage",
           "source": "NPR",
-          "published": "2027-01-02T03:38:24.000Z"
+          "published": "2027-01-02T10:00:00.000Z"
         }
       ]
     },
