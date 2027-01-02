@@ -1,23 +1,9 @@
 {
-  "updated": "2027-01-02T04:20:48.505Z",
-  "from": "2027-01-02T04:20:48Z",
-  "to": "2027-01-16T04:20:48Z",
+  "updated": "2027-01-02T05:20:48.511Z",
+  "from": "2027-01-02T05:20:48Z",
+  "to": "2027-01-16T05:20:48Z",
   "radiusMiles": 25,
   "events": [
-    {
-      "id": "vv1k7Z_KQKG7TBgX",
-      "name": "BayPort Credit Union Holiday Trail of Lights",
-      "date": "2027-01-01",
-      "time": null,
-      "status": "offsale",
-      "kind": "Other",
-      "genre": "Holiday",
-      "venue": "Virginia Aquarium",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/bayport-credit-union-holiday-trail-of-virginia-beach-virginia-01-01-2027/event/0100653693FFAD7E",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/a/cfd/a9f98386-edad-4051-94f7-f1d811ea1cfd_RETINA_PORTRAIT_16_9.jpg"
-    },
     {
       "id": "Z7r9jZ1AA7doe",
       "name": "Old Dominion Monarchs Mens Basketball vs. Louisiana Tech Bulldogs Mens Basketball",
