@@ -1,11 +1,17 @@
 {
-  "updated": "2027-01-02T00:20:45.073Z",
+  "updated": "2027-01-02T01:21:06.992Z",
   "failed": [],
   "sections": [
     {
       "key": "world",
       "name": "US & World",
       "items": [
+        {
+          "title": "Rose Bowl Game postponed as severe weather pummels Southern California",
+          "link": "https://www.npr.org/2027/01/01/nx-s1-6099053/rose-bowl-postponed-storm-california",
+          "source": "NPR",
+          "published": "2027-01-02T01:13:46.000Z"
+        },
         {
           "title": "The U.S. and Israel have launched new strikes against Iran",
           "link": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
@@ -17,12 +23,6 @@
           "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
           "published": "2027-01-01T23:42:46.000Z"
-        },
-        {
-          "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
-          "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2027-01-01T22:20:53.000Z"
         }
       ]
     },

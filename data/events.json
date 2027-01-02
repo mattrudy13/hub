@@ -1,23 +1,9 @@
 {
-  "updated": "2027-01-02T00:20:47.426Z",
-  "from": "2027-01-02T00:20:47Z",
-  "to": "2027-01-16T00:20:47Z",
+  "updated": "2027-01-02T01:21:09.565Z",
+  "from": "2027-01-02T01:21:09Z",
+  "to": "2027-01-16T01:21:09Z",
   "radiusMiles": 25,
   "events": [
-    {
-      "id": "vv177Z_3GkmRcsWD",
-      "name": "Last Fair Deal: New Year's Day Night 2 w/ The Dirty Grass Players",
-      "date": "2027-01-01",
-      "time": "20:00",
-      "status": "onsale",
-      "kind": "Music",
-      "genre": "Rock",
-      "venue": "Elevation 27",
-      "city": "Virginia Beach",
-      "url": "https://www.ticketmaster.com/last-fair-deal-new-years-day-virginia-beach-virginia-01-01-2027/event/0100652BAFB71F7B",
-      "priceMin": null,
-      "image": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_RETINA_PORTRAIT_16_9.jpg"
-    },
     {
       "id": "vv1k7Z_KQKG7TBgX",
       "name": "BayPort Credit Union Holiday Trail of Lights",
@@ -479,6 +465,34 @@
       "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7dod",
       "priceMin": null,
       "image": "https://s1.ticketm.net/dam/c/8d5/f95bdd17-1d94-4e98-9295-641e4db558d5_105621_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "vv1AvZk4FGkeVvLkj",
+      "name": "Wannabe: The Spice Girls Tribute",
+      "date": "2027-01-15",
+      "time": "20:00",
+      "status": "onsale",
+      "kind": "Arts",
+      "genre": "Theatre",
+      "venue": "Elevation 27",
+      "city": "Virginia Beach",
+      "url": "https://www.ticketmaster.com/wannabe-the-spice-girls-tribute-virginia-beach-virginia-01-15-2027/event/01006548B405F19C",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/e/67f/dfb2e312-8896-4b79-b7ba-0e22c6a7967f_RETINA_PORTRAIT_16_9.jpg"
+    },
+    {
+      "id": "vv177Z_KGkMqBbzs",
+      "name": "Legends Of Laughter",
+      "date": "2027-01-15",
+      "time": "20:00",
+      "status": "onsale",
+      "kind": "Comedy",
+      "genre": "Comedy",
+      "venue": "Scope Arena",
+      "city": "Norfolk",
+      "url": "https://www.ticketmaster.com/legends-of-laughter-norfolk-virginia-01-15-2027/event/0100653DDDE98E31",
+      "priceMin": null,
+      "image": "https://s1.ticketm.net/dam/e/264/1707e583-d1c5-4aa4-9365-504fab8e8264_RETINA_PORTRAIT_16_9.jpg"
     }
   ]
 }
