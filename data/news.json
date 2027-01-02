@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T05:20:45.472Z",
+  "updated": "2027-01-02T06:47:19.502Z",
   "failed": [],
   "sections": [
     {
@@ -7,22 +7,22 @@
       "name": "US & World",
       "items": [
         {
+          "title": "What we know about US and Israel's latest strikes on Iran",
+          "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2027-01-02T06:21:36.000Z"
+        },
+        {
+          "title": "David Miliband says 2027 'shaping up to be year of living dangerously'",
+          "link": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "published": "2027-01-02T06:01:22.000Z"
+        },
+        {
           "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
           "link": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
           "source": "NPR",
           "published": "2027-01-02T03:38:24.000Z"
-        },
-        {
-          "title": "Rose Bowl Game postponed as severe weather pummels Southern California",
-          "link": "https://www.npr.org/2027/01/01/nx-s1-6099053/rose-bowl-postponed-storm-california",
-          "source": "NPR",
-          "published": "2027-01-02T01:13:46.000Z"
-        },
-        {
-          "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-          "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "published": "2027-01-01T23:42:46.000Z"
         }
       ]
     },
